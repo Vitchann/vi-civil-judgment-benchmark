@@ -1,0 +1,267 @@
+{
+ "document_id": "1095200",
+ "scope": "Sơ thẩm52/2022/DS-ST TP Sơn La, đất và tài sản kèm yêu cầu hủy văn bản; đọc614 dòng.",
+ "sections": [
+  [
+   1,
+   57,
+   "header"
+  ],
+  [
+   58,
+   88,
+   "plaintiff_statement"
+  ],
+  [
+   89,
+   96,
+   "other"
+  ],
+  [
+   97,
+   101,
+   "defendant_statement"
+  ],
+  [
+   102,
+   167,
+   "other_statement"
+  ],
+  [
+   168,
+   175,
+   "plaintiff_statement"
+  ],
+  [
+   176,
+   181,
+   "other_statement"
+  ],
+  [
+   182,
+   186,
+   "other"
+  ],
+  [
+   187,
+   206,
+   "prosecutor_opinion"
+  ],
+  [
+   207,
+   469,
+   "court_reasoning"
+  ],
+  [
+   470,
+   526,
+   "court_decision"
+  ],
+  [
+   527,
+   614,
+   "other"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff_and_counsel",
+   [
+    29,
+    42
+   ]
+  ],
+  [
+   "defendants",
+   [
+    48,
+    50
+   ]
+  ],
+  [
+   "related",
+   [
+    51,
+    56
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Bà Nguyễn Thị B và đại diện",
+   [
+    58,
+    88
+   ]
+  ],
+  [
+   "Đại diện bà B có văn bản tại phiên tòa",
+   [
+    169,
+    175
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Đơn anh Lê Nguyên H, tường thuật qua xác minh/tài liệu nguyên đơn, không phải lời tại tòa",
+   [
+    97,
+    101
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Chị Nguyễn Thị N",
+   [
+    102,
+    116
+   ]
+  ],
+  [
+   "UBND TP Sơn La",
+   [
+    117,
+    167
+   ]
+  ],
+  [
+   "Luật sư Đàm Mạnh H bảo vệ nguyên đơn",
+   [
+    176,
+    181
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    70,
+    75
+   ],
+   "content_described"
+  ],
+  [
+   "Tường thuật đơn anh H",
+   [
+    97,
+    101
+   ],
+   "content_described"
+  ],
+  [
+   "Chị N",
+   [
+    104,
+    116
+   ],
+   "content_described"
+  ],
+  [
+   "UBND TP Sơn La",
+   [
+    142,
+    164
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Bà Nguyễn Thị B",
+    "respondents": [
+     "Anh Lê Nguyên H",
+     "Chị Trương Thị B"
+    ],
+    "claim_type": "main_claim",
+    "text": "Trả toàn bộ đất theo đo133,2m², tháo dỡ công trình và di dời tài sản; luật sư đề nghị131,5m².",
+    "condition": "Tiếp tục để chị N thuê theo thỏa thuận đến hết hạn.",
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     77,
+     82
+    ],
+    [
+     169,
+     181
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "scope_and_temporary_allocation_uncertain"
+   },
+   "decision": [
+    [
+     477,
+     493
+    ]
+   ],
+   "mapping": "Tuyên tạm giao 131,5m² và tháo dỡ; yêu cầu trước cutoff có hai diện tích và điều kiện giữ thuê, chưa rõ phạm vi công nhận cuối, đểnull."
+  },
+  {
+   "request": {
+    "claimant": "Bà Nguyễn Thị B",
+    "respondents": [
+     "UBND thành phố Sơn La"
+    ],
+    "claim_type": "main_claim",
+    "text": "Hủy văn bản1516/UBND-TTr17/6/2019.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     83,
+     88
+    ],
+    [
+     169,
+     175
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "no_separate_operative_mapping"
+   },
+   "decision": [],
+   "mapping": "Không có khoản tuyên quyết định riêng; nhận định nói tách yêu cầu hủy/không xét thuê, không chuyển thành bác nội dung."
+  },
+  {
+   "request": {
+    "claimant": "Chị Nguyễn Thị N",
+    "respondents": [
+     "Bên cho thuê (chị N xác định anh Lê Nguyên H)"
+    ],
+    "claim_type": "unknown",
+    "text": "Bồi thường100.000.000 đồng nếu hủy hợp đồng thuê; không yêu cầu tính gian quán đã sửa.",
+    "condition": "Chỉ nếu bên cho thuê hủy hợp đồng.",
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     110,
+     116
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "conditional_request_not_triggered_or_unmapped"
+   },
+   "decision": [],
+   "mapping": "Không có khoản tuyên quyết định riêng; nhận định nói tách yêu cầu hủy/không xét thuê, không chuyển thành bác nội dung."
+  }
+ ],
+ "notes": [
+  "Hai bà Nguyễn Thị B nguyên đơn và Trương Thị B bị đơn, nhiều luật sư/đại diện cùng tên T: không gộp.",
+  "Yêu cầu 133,2m² gồm1,7m² nguồn ghi ngoài chỉ giới; luật sư trước VKS nói 131,5m². Nhận định lại ghi 1,7m² trong chỉ giới, không suy sửa số/điều kiện.",
+  "Giá thuê1,2triệu/tháng nhưng15triệu/năm là bất nhất nguồn; giữ nguyên.",
+  "Phần sau chữ ký L527–614 có kiến nghị và nhận xét lập lại; cách ly other, không coi lời đương sự/đáp án yêu cầu hủy riêng.",
+  "Lời đơn bị đơn do nguyên đơn cung cấp; giữreported context, không coi thiếu phản hồi là thừa nhận."
+ ]
+}

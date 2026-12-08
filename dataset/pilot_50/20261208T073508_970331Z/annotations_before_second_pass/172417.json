@@ -1,0 +1,324 @@
+{
+ "document_id": "172417",
+ "scope": "Sơ thẩm đất lâm nghiệp 06/2018/TCDS-ST Tuyên Hóa; đọc đủ603 dòng.",
+ "cutoff": "Trước phần NHẬN ĐỊNH L419; nguồn chỉ chép VKS bên trong nhận định L498–519, không có phát biểu VKS riêng trước đó.",
+ "sections": [
+  [
+   1,
+   55,
+   "header"
+  ],
+  [
+   56,
+   71,
+   "plaintiff_statement"
+  ],
+  [
+   72,
+   164,
+   "defendant_statement"
+  ],
+  [
+   165,
+   169,
+   "other_statement"
+  ],
+  [
+   170,
+   177,
+   "defendant_statement"
+  ],
+  [
+   178,
+   186,
+   "other"
+  ],
+  [
+   187,
+   236,
+   "other_statement"
+  ],
+  [
+   237,
+   242,
+   "plaintiff_statement"
+  ],
+  [
+   243,
+   245,
+   "other"
+  ],
+  [
+   246,
+   331,
+   "other_statement"
+  ],
+  [
+   332,
+   340,
+   "other"
+  ],
+  [
+   341,
+   350,
+   "defendant_statement"
+  ],
+  [
+   351,
+   356,
+   "other"
+  ],
+  [
+   357,
+   365,
+   "defendant_statement"
+  ],
+  [
+   366,
+   403,
+   "other"
+  ],
+  [
+   404,
+   409,
+   "plaintiff_statement"
+  ],
+  [
+   410,
+   413,
+   "other_statement"
+  ],
+  [
+   414,
+   497,
+   "court_reasoning"
+  ],
+  [
+   498,
+   519,
+   "prosecutor_opinion"
+  ],
+  [
+   520,
+   536,
+   "court_reasoning"
+  ],
+  [
+   537,
+   603,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiffs_and_rep",
+   [
+    28,
+    39
+   ]
+  ],
+  [
+   "defendant_and_rep",
+   [
+    40,
+    48
+   ]
+  ],
+  [
+   "related",
+   [
+    49,
+    54
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Chị Nguyễn Thị Bích Q đại diện các con ông Nguyễn Đình Q",
+   [
+    56,
+    71
+   ]
+  ],
+  [
+   "Chị Q bổ sung diện tích",
+   [
+    237,
+    242
+   ]
+  ],
+  [
+   "Chị Q tại phiên tòa",
+   [
+    404,
+    409
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Ông Võ Hữu C qua bà Hoàng Thị P",
+   [
+    72,
+    100
+   ]
+  ],
+  [
+   "Ông C qua ông Vũ Xuân H",
+   [
+    101,
+    164
+   ]
+  ],
+  [
+   "Ông Vũ Xuân H xin sửa quyết định và hủy giấy",
+   [
+    170,
+    177
+   ]
+  ],
+  [
+   "Ông Võ Hữu C yêu cầu sửa quyết định và hủy giấy",
+   [
+    357,
+    365
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Nhóm nhân chứng chỉ xác nhận thời gian sử dụng đất theo tường thuật",
+   [
+    165,
+    169
+   ]
+  ],
+  [
+   "UBND huyện T qua ông Hồ Duy P",
+   [
+    246,
+    331
+   ]
+  ],
+  [
+   "UBND huyện T tại phiên tòa",
+   [
+    410,
+    413
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    58,
+    61
+   ],
+   "content_described"
+  ],
+  [
+   "Đại diện bị đơn",
+   [
+    132,
+    153
+   ],
+   "content_described"
+  ],
+  [
+   "Đại diện bị đơn",
+   [
+    161,
+    164
+   ],
+   "content_described"
+  ],
+  [
+   "Tường thuật thẩm định trước nhận định",
+   [
+    187,
+    236
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Các con ông Nguyễn Đình Q qua chị Nguyễn Thị Bích Q",
+    "respondents": [
+     "Ông Võ Hữu C"
+    ],
+    "claim_type": "main_claim",
+    "text": "Trả 4.715,9m² đất thuộc thửa138 tờ35 thay diện tích khởi kiện khoảng325,94m²; nhận cây keo và thanh toán9.447.800 đồng.",
+    "condition": null,
+    "status": "modified"
+   },
+   "refs": [
+    [
+     237,
+     242
+    ],
+    [
+     404,
+     409
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     538,
+     540
+    ],
+    [
+     545,
+     565
+    ]
+   ],
+   "mapping": "Tuyên trả đúng4.715,9m² và giao keo với cùng giá trị hoàn trả; giữ chung yêu cầu đất và tài sản liên quan."
+  },
+  {
+   "request": {
+    "claimant": "Ông Võ Hữu C qua ông Vũ Xuân H",
+    "respondents": [
+     "UBND huyện T"
+    ],
+    "claim_type": "unknown",
+    "text": "Sửa phần Quyết định 107/QĐ-UBND 23/01/2014 và hủy giấy BQ628269/CH00879 thửa 138 tờ 35 để điều chỉnh chồng lấn.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     170,
+     177
+    ],
+    [
+     357,
+     365
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "procedural_claim_admissibility_uncertain"
+   },
+   "decision": [
+    [
+     541,
+     544
+    ]
+   ],
+   "mapping": "Tuyên bác đơn yêu cầu độc lập với căn cứ khoản6Điều72; nguồn trước cutoff kể không nhận đơn do chủ thể/quy trình. Không tự coi đây là not_accepted nội dung, không xác nhận independent_claim chỉ vì tên đơn."
+  }
+ ],
+ "notes": [
+  "Kết quả vụ án hành chính/đình chỉ phúc thẩm kể lại L373–394 được cách ly, không đưa input.",
+  "Đơn nguyên đơn ghi 4715,94 rồi 4715,9; ngày thẩm định 2016 trong nội dung khác 2017 trong quyết định; cây cao 1,2cm/0,4cm và đơn giáha có dấu hiệu lỗi, giữ nguyên.",
+  "L106 ghi năm2104, thửa13 ở L361 so138 ở các dòng khác; không sửa âm thầm.",
+  "Bị đơn xin cấp đất không đồng nghĩa phản tố công nhận; giữ một ứng viên cho tuyến sửa quyết định/hủy giấy, cần người chốt thủ tục."
+ ]
+}

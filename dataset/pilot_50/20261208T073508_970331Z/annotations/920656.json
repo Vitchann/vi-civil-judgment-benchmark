@@ -1,0 +1,176 @@
+{
+  "document_id": "920656",
+  "scope": "Sơ thẩm công nhận quyền đất/kiốt 22m2 để hợp thửa, kèm yêu cầu kiến nghị thu hồi giấy.",
+  "sections": [
+    [
+      1,
+      59,
+      "header"
+    ],
+    [
+      60,
+      93,
+      "plaintiff_statement"
+    ],
+    [
+      94,
+      113,
+      "defendant_statement"
+    ],
+    [
+      114,
+      116,
+      "other_statement"
+    ],
+    [
+      117,
+      126,
+      "prosecutor_opinion"
+    ],
+    [
+      127,
+      222,
+      "court_reasoning"
+    ],
+    [
+      223,
+      294,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_representatives",
+      [
+        36,
+        40
+      ]
+    ],
+    [
+      "defendants",
+      [
+        41,
+        45
+      ]
+    ],
+    [
+      "authority",
+      [
+        46,
+        49
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Đại diện bà Võ Thị Hồng D",
+      [
+        60,
+        93
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn T và bà Phan Hồng T",
+      [
+        94,
+        113
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "UBND thị xã T",
+      [
+        114,
+        116
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        63,
+        71
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Bị đơn thừa nhận giao dịch/đã nhận tiền và giao đất kiốt như nguyên đơn nêu",
+      [
+        94,
+        107
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Võ Thị Hồng D",
+        "respondents": [
+          "Ông Nguyễn Văn T",
+          "Bà Phan Hồng T"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận quyền quản lý sử dụng 22m2 và kiốt thuộc phần thửa 230 để hợp với thửa 1277 tờ bản đồ 19.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          78,
+          85
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "operative_contract_date_mismatch"
+      },
+      "decision": [
+        [
+          233,
+          254
+        ]
+      ],
+      "mapping": "Quyết định công nhận cùng tài sản/các bên nhưng L239 ghi hợp đồng 04/01/2012, lời trước cutoff là 04/01/2019; chưa tự sửa năm để xác nhận nhãn."
+    },
+    {
+      "request": {
+        "claimant": "Bà Võ Thị Hồng D",
+        "respondents": [
+          "Cơ quan có thẩm quyền cấp giấy"
+        ],
+        "claim_type": "main_claim",
+        "text": "Kiến nghị cơ quan có thẩm quyền thu hồi giấy H01011 cấp ngày 11/9/2006 cho ông T,bà T.",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          86,
+          93
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "administrative_recommendation_issued"
+      },
+      "decision": [
+        [
+          255,
+          258
+        ]
+      ],
+      "mapping": "Tòa có kiến nghị đúng giấy nhưng đây là kiến nghị hành chính, chưa quy thành nhãn chấp nhận yêu cầu nội dung độc lập; giữ disposition riêng."
+    }
+  ],
+  "notes": [
+    "Hai bên mô tả hướng hỗ trợ 5 triệu ngược nhau; không coi khoản này là sự kiện cùng thừa nhận.",
+    "Ngày hợp đồng trong quyết định khác năm trước VKS; giữ cờ.",
+    "Đơn giá, diện tích đo 23,6m2 và điều kiện tách thửa chỉ nêu từ nhận định; không thêm vào input."
+  ]
+}

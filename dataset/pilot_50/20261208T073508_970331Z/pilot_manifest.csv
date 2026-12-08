@@ -1,0 +1,54 @@
+﻿document_id,length_stratum,selection_status,reason,sample_count,review_status,training_ready
+43569,1,selected_agent_read,"Sơ thẩm về hủy hợp đồng chuyển nhượng đất 500m2 và hoàn tiền; có quan hệ vay nhưng yêu cầu đất đai thực tế được quyết định, không phải vay thuần túy.",2,draft,False
+124369,1,selected_agent_read,Sơ thẩm hủy hợp đồng chuyển nhượng đất và đòi 750 triệu; có người mua đấu giá yêu cầu giao đất. Nội dung đất đai được xét xử.,2,draft,False
+195009,1,selected_agent_read,"Sơ thẩm đòi đất 121,5m2 và hủy giấy chứng nhận tương ứng; cả hai yêu cầu được quyết định về nội dung.",2,draft,False
+333617,1,selected_agent_read,Bản thay 323777: nguyên đơn yêu cầu rõ tuyên vô hiệu hợp đồng cầm cố đất và hoàn vàng; đồng thời rút yêu cầu tiền thuê đất.,2,draft,False
+474640,1,selected_agent_read,"Sơ thẩm đòi lại 464m2 đất thuộc các thửa 60,61,62,110; quyết định giao trả về nội dung.",1,draft,False
+621169,1,selected_agent_read,"Sơ thẩm tranh chấp lối đi chung 42,5m2, yêu cầu tháo dỡ cổng và trả lối đi được quyết định về nội dung.",1,draft,False
+734721,1,selected_agent_read,Sơ thẩm yêu cầu di dời đường ống ra khỏi đất gia đình; tòa quyết định về phạm vi quyền sử dụng đất và việc di dời.,1,draft,False
+867264,1,selected_agent_read,Sơ thẩm công nhận hợp đồng chuyển nhượng 11.200m2; có yêu cầu người liên quan đã rút và đề nghị chuộc đất của bị đơn.,3,draft,False
+1074240,1,selected_agent_read,"Sơ thẩm yêu cầu tiếp tục hợp đồng chuyển nhượng đất, được quyết định thực hiện theo diện tích đo đạc.",1,draft,False
+1205168,1,selected_agent_read,"Sơ thẩm buộc bên mua tiếp tục hợp đồng và đăng ký sang tên 7,1m2, không có yêu cầu tiền được tách riêng.",1,draft,False
+1302416,1,selected_agent_read,"Bản thay 1310000: sơ thẩm đòi đất lấn 22,9m2 và tháo dỡ công trình, được quyết định về nội dung.",1,draft,False
+1660993,1,selected_agent_read,"Sơ thẩm yêu cầu tháo dỡ nhà trả đất đang bị cháu sử dụng, có quyết định giao trả đất về nội dung.",1,draft,False
+1818880,1,selected_agent_read,Bản thay thế 1838721: sơ thẩm về hủy đặt cọc chuyển nhượng đất 102m2 và hoàn tiền đặt cọc; được giải quyết một phần.,1,draft,False
+67425,2,selected_agent_read,Sơ thẩm tranh chấp đất vườn rừng với ba bị đơn sử dụng các khoảnh khác nhau; có yêu cầu trồng lại cây và một phần thỏa thuận riêng.,4,draft,False
+276513,2,selected_agent_read,Sơ thẩm công nhận quyền sử dụng đất và hủy giấy chứng nhận cấp trùng; hai yêu cầu nội dung được quyết định.,2,draft,False
+441681,2,selected_agent_read,"Sơ thẩm tuyên vô hiệu giao dịch chuyển nhượng đất và yêu cầu công nhận quyền sử dụng hai thửa, có quyết định riêng từng yêu cầu.",2,draft,False
+568465,2,selected_agent_read,"Sơ thẩm công nhận hợp đồng chuyển nhượng thửa 52, có người con chưa thành niên và đề nghị mua lại đất của bị đơn.",2,draft,False
+710369,2,selected_agent_read,"Sơ thẩm công nhận hợp đồng năm 1991, đòi đất và tháo công trình; có yêu cầu hủy giao dịch khác đã rút.",3,draft,False
+920656,2,selected_agent_read,"Sơ thẩm công nhận quyền đất/kiốt 22m2 để hợp thửa, kèm yêu cầu kiến nghị thu hồi giấy.",2,draft,False
+1097553,2,selected_agent_read,"Sơ thẩm tranh chấp 226m2 đất và rút yêu cầu 7,6m2 đối với hai chủ thể khác; quyết định chấp nhận phần đất chính.",2,draft,False
+1209825,2,selected_agent_read,Sơ thẩm yêu cầu vô hiệu hợp đồng chuyển nhượng đất và chuyển tên lại cho người chuyển nhượng; tòa giải quyết về nội dung.,1,draft,False
+1315969,2,selected_agent_read,Sơ thẩm đất đai 01/2023/DS-ST; đọc toàn văn 377 dòng.,4,draft,False
+1403024,2,selected_agent_read,Sơ thẩm 63/2023/DS-ST Đắk Mil về thực hiện hợp đồng chuyển nhượng đất; đọc 309 dòng.,1,draft,False
+1555809,2,selected_agent_read,Sơ thẩm đất đai 36/2024/DS-ST Sóc Trăng; đọc 306 dòng.,2,draft,False
+1705376,2,selected_agent_read,"Sơ thẩm đất đai 61/2024/DS-ST Trà Vinh; đọc 363 dòng, có yêu cầu độc lập.",5,draft,False
+1906864,2,selected_agent_read,"Sơ thẩm đất đai 82/2025/DS-ST Thới Lai; đọc đủ 428 dòng, gồm nhiều trang trống cuối.",3,draft,False
+233473,3,selected_agent_read,Sơ thẩm 18/2018/DS-ST Mường Ảng: góp vốn bằng quyền sử dụng đất; đọc 429 dòng.,3,draft,False
+408401,3,selected_agent_read,Sơ thẩm 11/2019/DS-ST Lâm Hà về chuyển nhượng đất; đọc 358 dòng.,2,draft,False
+477520,3,selected_agent_read,Sơ thẩm 07/2020/DS-ST Minh Hóa về đòi đất; đọc 346 dòng.,1,draft,False
+658768,3,selected_agent_read,"Sơ thẩm đất đai 19/2020/DS-ST Tiền Giang, ở nhờ và phản tố; đọc 434 dòng.",3,draft,False
+851105,3,selected_agent_read,"Sơ thẩm đất đai 06/2021/DS-ST Bình Giang, kèm sơ đồ và quyết định sửa chữa; đọc đủ 470 dòng.",1,draft,False
+1030001,3,selected_agent_read,"Sơ thẩm đất đai 39/2022/DS-ST Hải Hậu, ranh giới và công nhận đất; đọc 410 dòng.",3,draft,False
+1155296,3,selected_agent_read,Sơ thẩm đất đai 184/2022/DS-ST Đức Hòa; đọc 431 dòng.,1,draft,False
+1310801,3,selected_agent_read,"Sơ thẩm 40/2023/DS-ST Gò Dầu, lối đi qua bất động sản; đọc đủ 449 dòng.",1,draft,False
+1368464,3,selected_agent_read,"Sơ thẩm đất đai 113/2023/DS-ST Thới Bình, đường lung và bồi thường; đọc 389 dòng.",2,draft,False
+1480161,3,selected_agent_read,"Sơ thẩm đất đai 62/2023/DSST huyện N, Cà Mau; đọc 409 dòng.",3,draft,False
+1660704,3,selected_agent_read,"Sơ thẩm đất đai 55/2024/DS-ST Mỹ Xuyên; đọc 446 dòng, đổi vị trí tố tụng sau rút yêu cầu.",2,draft,False
+1846401,3,selected_agent_read,"Sơ thẩm đất đai 16/2025/DS-ST Duyên Hải, có phản tố và rút hủy giấy; đọc 428 dòng.",3,draft,False
+172417,4,selected_agent_read,Sơ thẩm đất lâm nghiệp 06/2018/TCDS-ST Tuyên Hóa; đọc đủ603 dòng.,2,draft,False
+605793,4,selected_agent_read,Sơ thẩm đất đai và bồi thường06/2020/TCDS-ST Thạch An; đọc647 dòng.,2,draft,False
+813152,4,selected_agent_read,"Sơ thẩm02/2021/DS-ST huyện ST Quảng Ngãi, vô hiệu chuyển nhượng đất rừng; đọc 507 dòng.",2,draft,False
+947872,4,selected_agent_read,Sơ thẩm đất đai18/2022/DS-ST Sóc Trăng; đọc551 dòng.,3,draft,False
+1050609,4,selected_agent_read,Sơ thẩm đất đai06/2022/DS-ST Sơn Động; đọc491 dòng.,1,draft,False
+1095200,4,selected_agent_read,"Sơ thẩm52/2022/DS-ST TP Sơn La, đất và tài sản kèm yêu cầu hủy văn bản; đọc614 dòng.",3,draft,False
+1164272,4,selected_agent_read,Sơ thẩm22/2022/DS-ST Vĩnh Tường về vô hiệu tặng cho đất; đọc656 dòng.,2,draft,False
+1315344,4,selected_agent_read,Sơ thẩm đất đai65/2023/DSST Tánh Linh; đọc439 dòng.,2,draft,False
+1498065,4,selected_agent_read,"Sơ thẩm đất đai15/2024/DS-ST Hải Dương, ranh ao và hủy giấy; đọc499 dòng.",2,draft,False
+1653777,4,selected_agent_read,"Sơ thẩm đất đai89/2024/DS-ST Hải Hậu, công nhận tặng cho và chia di sản đất; đọc620 dòng.",3,draft,False
+1829392,4,selected_agent_read,"Sơ thẩm26/2025/DS-ST TPĐ tỉnh L, thuê đất/góp vốn; đọc 577 dòng, giải quyết bằng thỏa thuận riêng và rút yêu cầu.",4,draft,False
+2038640,4,selected_agent_read,Sơ thẩm đất đai84/2025/DS-ST Khánh Hòa; đọc653 dòng.,4,draft,False
+1838721,1,excluded,"Đọc toàn bộ L1–L73: đây là Quyết định 18/2025/QĐ-PT của TAND cấp cao tại Đà Nẵng giải quyết kháng cáo quá hạn, không phải bản án sơ thẩm giải quyết nội dung; metadata First-instance không đúng loại tài liệu. Thay bằng 1818880. (Lý do được viết lại bằng tiếng Việt vì bản gốc trong manifest bị lỗi mã hóa thành dấu ?.)",0,draft,False
+323777,1,excluded,"L60–L62 chỉ yêu cầu hoàn vàng, không yêu cầu hủy/công nhận/giao đất. Tòa tuyên vô hiệu hợp đồng đất nhưng chưa có yêu cầu đất đai của đương sự trong prediction_cutoff; loại khỏi danh sách chính, giữ tài liệu đã đọc ở ngoài danh sách. Thay bằng 333617. (Lý do được viết lại vì bản gốc bị lỗi mã hóa.)",0,draft,False
+1310000,1,excluded,"Đọc toàn bộ: chỉ đòi khoản 52.810.000 đồng; đất đã được trả về các bên, nội dung không tranh chấp đất/hợp đồng đất. Ngoài phạm vi yêu cầu đất đai của pilot chính, không loại vì từ khóa vay. Thay bằng 1302416. (Lý do được viết lại vì bản gốc bị lỗi mã hóa.)",0,draft,False

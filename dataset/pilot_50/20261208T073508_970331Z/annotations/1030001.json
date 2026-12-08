@@ -1,0 +1,229 @@
+{
+  "document_id": "1030001",
+  "scope": "Sơ thẩm đất đai 39/2022/DS-ST Hải Hậu, ranh giới và công nhận đất; đọc 410 dòng.",
+  "sections": [
+    [
+      1,
+      56,
+      "header"
+    ],
+    [
+      57,
+      107,
+      "plaintiff_statement"
+    ],
+    [
+      108,
+      110,
+      "other"
+    ],
+    [
+      111,
+      157,
+      "defendant_statement"
+    ],
+    [
+      158,
+      160,
+      "other"
+    ],
+    [
+      161,
+      172,
+      "other_statement"
+    ],
+    [
+      173,
+      190,
+      "prosecutor_opinion"
+    ],
+    [
+      191,
+      349,
+      "court_reasoning"
+    ],
+    [
+      350,
+      410,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        29,
+        30
+      ]
+    ],
+    [
+      "defendants",
+      [
+        31,
+        33
+      ]
+    ],
+    [
+      "related_and_witness",
+      [
+        34,
+        55
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Anh Đỗ Văn Tr",
+      [
+        57,
+        107
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Xuân Tr1, đại diện bà Nhâm",
+      [
+        111,
+        157
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Nhóm bà Đoàn Thị Th, ông Đỗ Đức T, Đỗ Văn T1, anh H, chị H1, chị Q",
+      [
+        161,
+        172
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        64,
+        71
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        86,
+        95
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        144,
+        148
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Anh Đỗ Văn Tr",
+        "respondents": [
+          "Ông Nguyễn Xuân Tr1",
+          "Bà Lê Thị Nhâm"
+        ],
+        "claim_type": "main_claim",
+        "text": "Dỡ công trình, trả 5m² đất hộ cụ Nấng và 11m² đất hộ ông Hanh.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          101,
+          104
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          353,
+          357
+        ]
+      ],
+      "mapping": "Quyết định bác cả yêu cầu tranh chấp ranh giới nguyên đơn và bị đơn; hai diện tích cùng tuyến đòi trả đất giữ chung mẫu."
+    },
+    {
+      "request": {
+        "claimant": "Anh Đỗ Văn Tr",
+        "respondents": [
+          "Ông Nguyễn Xuân Tr1",
+          "Bà Lê Thị Nhâm"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận chiều cạnh và tứ cận đất hộ cụ Nấng theo hiện trạng trước và sau chuyển nhượng của cụ Lan.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          72,
+          78
+        ],
+        [
+          105,
+          107
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "boundary_scope_uncertain"
+      },
+      "decision": [
+        [
+          358,
+          365
+        ]
+      ],
+      "mapping": "Tuyên chấp nhận công nhận đất nhưng một số chiều cạnh khác đề nghị chỉ được kể ở nhận định; cần đối chiếu phạm vi yêu cầu cuối trước khi chọn accepted/partially_accepted."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Xuân Tr1 và bà Lê Thị Nhâm",
+        "respondents": [
+          "Bà Đoàn Thị Th và những người thừa kế cụ Hựu, cụ Nấng"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Trả diện tích đang sử dụng 17m² S3+S4 theo sơ đồ 18/11/2021.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          144,
+          148
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          353,
+          357
+        ]
+      ],
+      "mapping": "Quyết định bác cả yêu cầu tranh chấp ranh giới nguyên đơn và bị đơn; hai diện tích cùng tuyến đòi trả đất giữ chung mẫu."
+    }
+  ],
+  "notes": [
+    "Yêu cầu ban đầu nêu 20m² S3+S6 nhưng phần đòi đất cụ thể 5m² S6 và 11m² S5; giữ yêu cầu cụ thể, không tách từng câu.",
+    "Độ dài ranh trong nhận định 25,1m khác quyết định 31,3m. Không sửa.",
+    "Số đo chi tiết mà nguyên đơn được kể là đã yêu cầu chỉ xuất hiện trong nhận định L290–298; không đưa về input để suy nhãn partial.",
+    "Lời ông Đỗ Văn Cơ chỉ là tên nhân chứng, không có lời khai trước cutoff; agreed_facts không lấy từ nhận định. Chi phí tố tụng tách khỏi input."
+  ]
+}

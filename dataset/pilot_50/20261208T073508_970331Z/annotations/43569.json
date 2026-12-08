@@ -1,0 +1,183 @@
+{
+  "document_id": "43569",
+  "scope": "Sơ thẩm về hủy hợp đồng chuyển nhượng đất 500m2 và hoàn tiền; có quan hệ vay nhưng yêu cầu đất đai thực tế được quyết định, không phải vay thuần túy.",
+  "sections": [
+    [
+      1,
+      46,
+      "header"
+    ],
+    [
+      47,
+      48,
+      "plaintiff_statement"
+    ],
+    [
+      49,
+      58,
+      "header"
+    ],
+    [
+      59,
+      77,
+      "plaintiff_statement"
+    ],
+    [
+      78,
+      80,
+      "other"
+    ],
+    [
+      81,
+      88,
+      "other_statement"
+    ],
+    [
+      89,
+      92,
+      "other"
+    ],
+    [
+      93,
+      107,
+      "prosecutor_opinion"
+    ],
+    [
+      108,
+      109,
+      "mixed_unknown"
+    ],
+    [
+      110,
+      207,
+      "court_reasoning"
+    ],
+    [
+      208,
+      262,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representative",
+      [
+        31,
+        35
+      ]
+    ],
+    [
+      "defendant",
+      [
+        36,
+        37
+      ]
+    ],
+    [
+      "related_parties_and_witness_name",
+      [
+        38,
+        45
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Lê Thành Đ đại diện bà Phan Thị Thu H",
+      [
+        59,
+        77
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [
+    [
+      "Bà Nguyễn Thị Tuyết M",
+      [
+        81,
+        88
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Đại diện nguyên đơn",
+      [
+        59,
+        65
+      ],
+      "content_described"
+    ],
+    [
+      "Đại diện nguyên đơn",
+      [
+        75,
+        77
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Phan Thị Thu H",
+        "respondents": [
+          "Bà Lê Hồng P"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy hợp đồng chuyển nhượng quyền sử dụng đất ngày 11/7/2016 và trả 340.000.000 đồng khi án có hiệu lực; không yêu cầu lãi hoặc thiệt hại. Bà H trả lại bản chính giấy chứng nhận sau khi bà P trả hết tiền.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          68,
+          77
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          214,
+          225
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận, hủy đúng hợp đồng, buộc trả đủ tiền và ghi điều kiện hoàn giấy; giữ một mẫu yêu cầu tổng, không tự thêm lãi chậm thi hành."
+    },
+    {
+      "request": {
+        "claimant": "Bà Nguyễn Thị Tuyết M",
+        "respondents": [
+          "Bà Lê Hồng P"
+        ],
+        "claim_type": "unknown",
+        "text": "Đề nghị trả 400m2 để thờ cúng mẹ; đồng thời bà nói không có ý kiến về phần đất đang tranh chấp trong vụ này.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          81,
+          88
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "not_mapped_to_separate_operative_ruling"
+      },
+      "decision": [],
+      "mapping": "Có lời đề nghị nhưng chưa rõ là yêu cầu độc lập trong vụ này; quyết định không có phần tuyên riêng. Nhận định nói không yêu cầu giải quyết tại vụ này, không ép thành nhãn bác."
+    }
+  ],
+  "notes": [
+    "Bị đơn và nhân chứng không có lời khai; không coi vắng mặt là thừa nhận, agreed_facts để [].",
+    "Nguồn trước VKS ghi mẹ bà M là Ngô Thị C, nhận định L136 lại Nguyễn Thị C; không sửa tên hoặc lấy nhận định thay lời khai.",
+    "L108–L109 trộn phần tiếp lời VKS với kết luận phù hợp nhận định, loại toàn bộ khỏi input.",
+    "L181–L190 nói không yêu cầu xử lý hậu quả vô hiệu nhưng đồng thời chấp nhận đòi 340 triệu; giữ cách tuyên, chưa diễn giải bản chất hoàn trả thành kết luận pháp lý khác."
+  ]
+}

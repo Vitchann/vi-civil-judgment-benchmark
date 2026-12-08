@@ -1,0 +1,148 @@
+{
+  "document_id": "333617",
+  "scope": "Bản thay 323777: nguyên đơn yêu cầu rõ tuyên vô hiệu hợp đồng cầm cố đất và hoàn vàng; đồng thời rút yêu cầu tiền thuê đất.",
+  "sections": [
+    [
+      1,
+      44,
+      "header"
+    ],
+    [
+      45,
+      66,
+      "plaintiff_statement"
+    ],
+    [
+      67,
+      68,
+      "other"
+    ],
+    [
+      69,
+      78,
+      "prosecutor_opinion"
+    ],
+    [
+      79,
+      144,
+      "court_reasoning"
+    ],
+    [
+      145,
+      195,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representative",
+      [
+        29,
+        32
+      ]
+    ],
+    [
+      "defendants",
+      [
+        33,
+        36
+      ]
+    ],
+    [
+      "witness_name_only",
+      [
+        37,
+        39
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Kim Điền P đại diện ông Phạm Văn C",
+      [
+        45,
+        66
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [],
+  "e": [
+    [
+      "Đại diện nguyên đơn",
+      [
+        47,
+        55
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Phạm Văn C",
+        "respondents": [
+          "Ông Nguyễn Văn A",
+          "Bà Nguyễn Thị L"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu hợp đồng cầm cố quyền sử dụng đất ngày 17/02/2008 và hoàn 1,5 cây vàng 24K.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          62,
+          66
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          152,
+          156
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận tuyên vô hiệu đúng ngày và hoàn giá trị tương đương 1,5 cây vàng; không đưa mức quy đổi tiền vào input."
+    },
+    {
+      "request": {
+        "claimant": "Ông Phạm Văn C",
+        "respondents": [
+          "Ông Nguyễn Văn A",
+          "Bà Nguyễn Thị L"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả tiền thuê lại đất; nguyên đơn rút phần yêu cầu này tại phiên tòa, phần nguồn trước VKS chưa nêu tổng tiền đòi.",
+        "condition": null,
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          53,
+          66
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          162,
+          164
+        ]
+      ],
+      "mapping": "Quyết định đình chỉ sau rút phần tiền thuê; số tiền chỉ nêu trong phần tuyên, không điền ngược vào request."
+    }
+  ],
+  "notes": [
+    "Nhận định L94–L97 ghi tiền thuê 7.800.000 đồng, quyết định L162–L164 ghi 15.600.000 đồng. Không tự sửa; phần trước VKS chưa nêu tổng tiền.",
+    "Nhận định L103 có ngày hợp đồng 25/3/2008 khác 17/02/2008 trong lời và quyết định; giữ cờ.",
+    "Chỉ có tên nhân chứng Lê Thanh H ở đầu bản, nội dung xác nhận của ông chỉ xuất hiện trong nhận định; other_statements và agreed_facts để []."
+  ]
+}

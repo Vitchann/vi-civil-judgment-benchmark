@@ -1,0 +1,321 @@
+{
+ "document_id": "2038640",
+ "scope": "Sơ thẩm đất đai84/2025/DS-ST Khánh Hòa; đọc653 dòng.",
+ "sections": [
+  [
+   1,
+   89,
+   "header"
+  ],
+  [
+   90,
+   136,
+   "plaintiff_statement"
+  ],
+  [
+   137,
+   190,
+   "defendant_statement"
+  ],
+  [
+   191,
+   248,
+   "other_statement"
+  ],
+  [
+   249,
+   287,
+   "plaintiff_statement"
+  ],
+  [
+   288,
+   318,
+   "defendant_statement"
+  ],
+  [
+   319,
+   335,
+   "other_statement"
+  ],
+  [
+   336,
+   356,
+   "prosecutor_opinion"
+  ],
+  [
+   357,
+   556,
+   "court_reasoning"
+  ],
+  [
+   557,
+   653,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff_and_counsel",
+   [
+    39,
+    43
+   ]
+  ],
+  [
+   "defendants_and_successors",
+   [
+    44,
+    53
+   ]
+  ],
+  [
+   "related_and_witnesses",
+   [
+    54,
+    88
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Bà Trần Thị Ngọc H",
+   [
+    90,
+    136
+   ]
+  ],
+  [
+   "Nguyên đơn và ông Trần Không N tại phiên tòa",
+   [
+    249,
+    287
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Bà Trần Thị Ngọc H2",
+   [
+    137,
+    190
+   ]
+  ],
+  [
+   "Bà Trần Thị Q và bà H2 kế thừa bà S",
+   [
+    288,
+    318
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Bà Nguyễn Thị L",
+   [
+    191,
+    221
+   ]
+  ],
+  [
+   "Ông Trần Không N và bà Đặng Thị B",
+   [
+    222,
+    248
+   ]
+  ],
+  [
+   "Luật sư nguyên đơn",
+   [
+    319,
+    335
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    94,
+    103
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn",
+   [
+    122,
+    124
+   ],
+   "content_described"
+  ],
+  [
+   "Bị đơn",
+   [
+    155,
+    157
+   ],
+   "content_described"
+  ],
+  [
+   "Bị đơn",
+   [
+    164,
+    190
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [
+  [
+   "Nguyên đơn và ông N chỉđồngý tài sản gắn liền đất theo bên được giao đất",
+   [
+    282,
+    285
+   ]
+  ],
+  [
+   "Bị đơn đồngý tài sản theo bên có quyền đất, khôngđồngýgiaotrá",
+   [
+    316,
+    318
+   ]
+  ]
+ ],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Bà Trần Thị Ngọc H",
+    "respondents": [
+     "Bà Trần Thị Q",
+     "Bà Trần Thị Thu T",
+     "Bà Trần Thị Ngọc H2"
+    ],
+    "claim_type": "main_claim",
+    "text": "Trả 445,2m² thuộc thửa 271 tờ 6, để bị đơn 200m² gồm125m² đã cho và phần cho thêm; tài sản theo bên được đất.",
+    "condition": null,
+    "status": "modified"
+   },
+   "refs": [
+    [
+     122,
+     131
+    ],
+    [
+     277,
+     287
+    ]
+   ],
+   "target": {
+    "label": "not_accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     569,
+     574
+    ]
+   ],
+   "mapping": "Tuyên bác yêu cầu cuối 445,2m², không dùng 520,2m² làmphạmviđápán."
+  },
+  {
+   "request": {
+    "claimant": "Bà Trần Thị Ngọc H2 và người kế thừa bà Lê Thị S",
+    "respondents": [
+     "Bà Trần Thị Ngọc H"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Công nhận 645,2m² thửa 271 tờ 6 cho bà H2 và các người kế thừa bà S, tài sản trên đất theo bên có quyền.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     183,
+     185
+    ],
+    [
+     306,
+     318
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     575,
+     590
+    ]
+   ],
+   "mapping": "Công nhận đúng 645,2m² choba người kế thừa và tài sản theo đất; nhà/câykhôngtáchmỗimụcthànhmẫu."
+  },
+  {
+   "request": {
+    "claimant": "Bà Trần Thị Ngọc H2",
+    "respondents": [
+     "Bà Trần Thị Ngọc H",
+     "Ông Trần Không N",
+     "Bà Đặng Thị B"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Hủy hai giấy BE661906/CH00550 ngày 03/4/2012 và CR628667/CS01476 ngày 22/4/2019.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     186,
+     190
+    ],
+    [
+     307,
+     317
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     591,
+     595
+    ]
+   ],
+   "mapping": "Tuyên hủy đúng hai giấy, giữ một mẫu cho tu yến quyết định chung."
+  },
+  {
+   "request": {
+    "claimant": "Bà Trần Thị Ngọc H",
+    "respondents": [
+     "Người kế thừa bà Lê Thị S",
+     "Bà Trần Thị Ngọc H2"
+    ],
+    "claim_type": "main_claim",
+    "text": "Hợp tác tạo điều kiện lập thủ tục tách thửa phần đất nguyên đơn sở hữu.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     128,
+     131
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "no_separate_operative_mapping"
+   },
+   "decision": [],
+   "mapping": "Khôngcókhoảntuyênriêng, tại phiên tòa không rõ còn duy trì độc lập hay phụ thuộc đòi đất; đểnull, cầnngườichốtđơnvị."
+  }
+ ],
+ "notes": [
+  "520,2m² ban đầu,500m² có đoạn kể lại,445,2m² tại phiên tòa; dùng 445,2m² là yêu cầu cuối rõ trước VKS, giữ lịch sử.",
+  "Trần Không N/Trần K1Nhớ biếnthểgọitrongnguồn, khôngtựgộptênmớikhác; H1992 khác H2 1990.",
+  "Quyết định chi phí 40.452.000.000 đồng khác nhận định 40.452.000; không sửa OCR, không đưa chi phí vàoinput.",
+  "1998 đến 2019 nguồn ghi 26 năm;22/4/2018 trong nhận định khác 2019; giữ cờ bất nhất, không ảnh hưởng xác định khoản tuyên đất.",
+  "Nghĩa vụ hợp tác tách thửa nêu ban đầu L128–129 khôngnhắclạirõởyêucầucuối, khôngcókhoảntuyênriêng: cầnràsoátmộtyêucầuứngviên."
+ ]
+}

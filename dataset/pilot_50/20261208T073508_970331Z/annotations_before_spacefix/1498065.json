@@ -1,0 +1,268 @@
+{
+  "document_id": "1498065",
+  "scope": "Sơ thẩm đất đai15/2024/DS-ST Hải Dương, ranh ao và hủy giấy; đọc499 dòng.",
+  "sections": [
+    [
+      1,
+      69,
+      "header"
+    ],
+    [
+      70,
+      126,
+      "plaintiff_statement"
+    ],
+    [
+      127,
+      161,
+      "defendant_statement"
+    ],
+    [
+      162,
+      260,
+      "other_statement"
+    ],
+    [
+      261,
+      266,
+      "plaintiff_statement"
+    ],
+    [
+      267,
+      269,
+      "defendant_statement"
+    ],
+    [
+      270,
+      273,
+      "other_statement"
+    ],
+    [
+      274,
+      286,
+      "prosecutor_opinion"
+    ],
+    [
+      287,
+      432,
+      "court_reasoning"
+    ],
+    [
+      433,
+      499,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        33,
+        34
+      ]
+    ],
+    [
+      "defendants_and_rep",
+      [
+        35,
+        38
+      ]
+    ],
+    [
+      "related_and_witnesses",
+      [
+        39,
+        68
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Huy T đồng thời đại diện nhóm đồngthừa kế",
+      [
+        70,
+        126
+      ]
+    ],
+    [
+      "Ông T tại phiên tòa",
+      [
+        262,
+        266
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn N tênkhác L, đại diện bàH",
+      [
+        127,
+        161
+      ]
+    ],
+    [
+      "Ông N tại phiên tòa",
+      [
+        267,
+        269
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "UBND huyện K",
+      [
+        162,
+        188
+      ]
+    ],
+    [
+      "UBND xã T",
+      [
+        189,
+        232
+      ]
+    ],
+    [
+      "Ông Nguyễn Đức T2",
+      [
+        233,
+        241
+      ]
+    ],
+    [
+      "Ông Nguyễn Văn N1",
+      [
+        242,
+        252
+      ]
+    ],
+    [
+      "Bà Đỗ Thị C và hai nhân chứng giữ ý kiến",
+      [
+        270,
+        273
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        79,
+        113
+      ],
+      "content_described"
+    ],
+    [
+      "UBND huyện",
+      [
+        168,
+        184
+      ],
+      "content_described"
+    ],
+    [
+      "UBND xã",
+      [
+        210,
+        223
+      ],
+      "content_described"
+    ],
+    [
+      "Tường thuật thẩm định trước VKS",
+      [
+        253,
+        255
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Bị đơn thừa nhận5hộgốc và tỷphần4/3, khôngthừanhậnranhgiớiphươngánnguyênđơn",
+      [
+        134,
+        142
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Huy T đại diện các đồngthừa kế",
+        "respondents": [
+          "Ông Nguyễn Văn N (L)",
+          "Bà Nguyễn Thị H"
+        ],
+        "claim_type": "main_claim",
+        "text": "Xác định diện tích, ranh giới phần ao gia đình ông theo hồ sơ đo2007, thay yêu cầu trả45,6m².",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          121,
+          126
+        ],
+        [
+          262,
+          266
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          440,
+          456
+        ]
+      ],
+      "mapping": "Tuyên157m² phíaĐông theo yêu cầu xácđịnh theo hồsơ2007; phần ao còn lại273,1m² theo hiệntrạng. Khôngtáchphântừngcạnhthànhmẫu."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Huy T đại diện các đồngthừa kế",
+        "respondents": [
+          "Ông Nguyễn Văn N (L)",
+          "Bà Nguyễn Thị H",
+          "UBND huyện K"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy giấy cấp18/3/1997 mang tênNguyễn Văn L đối với thửa263/1 tờ3 diện tích321m².",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          119,
+          121
+        ],
+        [
+          262,
+          266
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          457,
+          460
+        ]
+      ],
+      "mapping": "Tuyên hủy đúng phần giấy liênquan thửa263/1diệntích321m²."
+    }
+  ],
+  "notes": [
+    "N/Ltênkhácđượcnguồnchỉrõ; khônggộp ôngN1nhânchứng. BàĐỗThịC cóchỗgọiNguyễnThịC2.",
+    "Bịđơnbanđầunhấttrí157m² nhưngđềnghịchiaBắc/Nam; tạiphiêntòaphảnđốitoànbộ. Giữdiễnbiến, khôngđưaagreed_facts157m²nếucòntranhluậnphạmvi.",
+    "Phần ao2007 422m², hiệntrạng430,1m²; 3phần/4phần làtỷphầnhistoric khôngtựtính3/7củahiệntrạng.",
+    "ĐềnghịchiaBắc/Nam củaN làphảnđốiphươngánranh, khôngtựtạophảntốkhichưathấyđơnyêucầuriêng."
+  ]
+}

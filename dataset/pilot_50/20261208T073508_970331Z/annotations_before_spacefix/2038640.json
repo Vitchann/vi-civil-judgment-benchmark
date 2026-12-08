@@ -1,0 +1,321 @@
+{
+  "document_id": "2038640",
+  "scope": "Sơ thẩm đất đai84/2025/DS-ST Khánh Hòa; đọc653 dòng.",
+  "sections": [
+    [
+      1,
+      89,
+      "header"
+    ],
+    [
+      90,
+      136,
+      "plaintiff_statement"
+    ],
+    [
+      137,
+      190,
+      "defendant_statement"
+    ],
+    [
+      191,
+      248,
+      "other_statement"
+    ],
+    [
+      249,
+      287,
+      "plaintiff_statement"
+    ],
+    [
+      288,
+      318,
+      "defendant_statement"
+    ],
+    [
+      319,
+      335,
+      "other_statement"
+    ],
+    [
+      336,
+      356,
+      "prosecutor_opinion"
+    ],
+    [
+      357,
+      556,
+      "court_reasoning"
+    ],
+    [
+      557,
+      653,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_counsel",
+      [
+        39,
+        43
+      ]
+    ],
+    [
+      "defendants_and_successors",
+      [
+        44,
+        53
+      ]
+    ],
+    [
+      "related_and_witnesses",
+      [
+        54,
+        88
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Trần Thị Ngọc H",
+      [
+        90,
+        136
+      ]
+    ],
+    [
+      "Nguyên đơn và ông Trần Không N tại phiên tòa",
+      [
+        249,
+        287
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Trần Thị Ngọc H2",
+      [
+        137,
+        190
+      ]
+    ],
+    [
+      "Bà Trần Thị Q và bà H2 kế thừa bàS",
+      [
+        288,
+        318
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Nguyễn Thị L",
+      [
+        191,
+        221
+      ]
+    ],
+    [
+      "Ông Trần Không N và bà Đặng Thị B",
+      [
+        222,
+        248
+      ]
+    ],
+    [
+      "Luật sư nguyên đơn",
+      [
+        319,
+        335
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        94,
+        103
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        122,
+        124
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        155,
+        157
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        164,
+        190
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Nguyên đơn và ôngN chỉđồngý tàisảngắnliềnđấttheobênđượcgiaođất",
+      [
+        282,
+        285
+      ]
+    ],
+    [
+      "Bị đơn đồngý tàisảntheobêncóquyềnđất, khôngđồngýgiaotrá",
+      [
+        316,
+        318
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Trần Thị Ngọc H",
+        "respondents": [
+          "Bà Trần Thị Q",
+          "Bà Trần Thị Thu T",
+          "Bà Trần Thị Ngọc H2"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả445,2m² thuộc thửa271tờ6, đểbịđơn200m² gồm125m²đãcho vàphầnchothêm; tàisảntheobênđượcđất.",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          122,
+          131
+        ],
+        [
+          277,
+          287
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          569,
+          574
+        ]
+      ],
+      "mapping": "Tuyênbácyêucầucuối445,2m²,khôngdùng520,2m²làmphạmviđápán."
+    },
+    {
+      "request": {
+        "claimant": "Bà Trần Thị Ngọc H2 và người kếthừa bàLêThịS",
+        "respondents": [
+          "Bà Trần Thị Ngọc H"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Công nhận645,2m²thửa271tờ6chobàH2vàcácngườikếthừabàS,tàisảntrênđấttheobêncóquyền.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          183,
+          185
+        ],
+        [
+          306,
+          318
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          575,
+          590
+        ]
+      ],
+      "mapping": "Côngnhậnđúng645,2m²choba ngườikếthừavàtàisảntheođất;nhà/câykhôngtáchmỗimụcthànhmẫu."
+    },
+    {
+      "request": {
+        "claimant": "Bà Trần Thị Ngọc H2",
+        "respondents": [
+          "Bà Trần Thị Ngọc H",
+          "Ông Trần Không N",
+          "Bà Đặng Thị B"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Hủyhai giấyBE661906/CH00550 ngày03/4/2012 vàCR628667/CS01476 ngày22/4/2019.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          186,
+          190
+        ],
+        [
+          307,
+          317
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          591,
+          595
+        ]
+      ],
+      "mapping": "Tuyênhủyđúnghaigiấy,giữmộtmẫuchotuyếnquyếtđịnhchung."
+    },
+    {
+      "request": {
+        "claimant": "Bà Trần Thị Ngọc H",
+        "respondents": [
+          "Người kếthừa bà LêThịS",
+          "Bà Trần Thị Ngọc H2"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hợp tác tạođiềukiện lập thủtục táchthửa phầnđất nguyênđơn sởhữu.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          128,
+          131
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "no_separate_operative_mapping"
+      },
+      "decision": [],
+      "mapping": "Khôngcókhoảntuyênriêng,tạiphiêntòa khôngrõcònduytrìđộclậphayphụthuộcđòiđất;đểnull,cầnngườichốtđơnvị."
+    }
+  ],
+  "notes": [
+    "520,2m² banđầu,500m² cóđoạnkểlại,445,2m² tạiphiêntòa; dùng445,2m² làyêucầucuối rõtrướcVKS, giữlịchsử.",
+    "TrầnKhôngN/TrầnK1Nhớ biếnthểgọitrongnguồn, khôngtựgộptênmớikhác; H1992khácH2 1990.",
+    "Quyết địnhchiphí40.452.000.000đồng khácnhậnđịnh40.452.000; khôngsửaOCR, khôngđưachi phí vàoinput.",
+    "1998đến2019nguồnghi26năm;22/4/2018trongnhậnđịnhkhác2019; giữcờbất nhất,khôngảnhhưởngxácđịnhkhoảntuyênđất.",
+    "NghĩavụhợptáctáchthửanêubanđầuL128–129khôngnhắclạirõởyêucầucuối,khôngcókhoảntuyênriêng:cầnràsoátmộtyêucầuứngviên."
+  ]
+}

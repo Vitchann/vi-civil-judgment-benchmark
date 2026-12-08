@@ -1,0 +1,207 @@
+{
+  "document_id": "276513",
+  "scope": "Sơ thẩm công nhận quyền sử dụng đất và hủy giấy chứng nhận cấp trùng; hai yêu cầu nội dung được quyết định.",
+  "sections": [
+    [
+      1,
+      81,
+      "header"
+    ],
+    [
+      82,
+      133,
+      "plaintiff_statement"
+    ],
+    [
+      134,
+      158,
+      "defendant_statement"
+    ],
+    [
+      159,
+      208,
+      "other_statement"
+    ],
+    [
+      209,
+      229,
+      "prosecutor_opinion"
+    ],
+    [
+      230,
+      302,
+      "court_reasoning"
+    ],
+    [
+      303,
+      357,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representative",
+      [
+        38,
+        43
+      ]
+    ],
+    [
+      "defendant_and_representative",
+      [
+        44,
+        49
+      ]
+    ],
+    [
+      "related_parties_and_representatives",
+      [
+        51,
+        79
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Ngọc H đại diện bà Nguyễn Thị Y",
+      [
+        82,
+        133
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Nguyễn Thị H đại diện bà Nguyễn Thị V",
+      [
+        134,
+        158
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "UBND thành phố B qua ông Hồ Bá M",
+      [
+        159,
+        196
+      ]
+    ],
+    [
+      "Ông Nguyễn Ngọc H đại diện ông Đoàn H",
+      [
+        197,
+        200
+      ]
+    ],
+    [
+      "Bà Nguyễn Thị H đại diện nhóm con ông Đ, bà V",
+      [
+        201,
+        208
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        86,
+        108
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        129,
+        133
+      ],
+      "content_described"
+    ],
+    [
+      "UBND thành phố B",
+      [
+        161,
+        178
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Bị đơn thừa nhận đã chuyển nhượng, nhận đủ và giao đất như lời nguyên đơn",
+      [
+        146,
+        158
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Nguyễn Thị Y",
+        "respondents": [
+          "Bà Nguyễn Thị V"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận quyền sử dụng 513,2m2 thuộc thửa xx tờ bản đồ yy tại phường C2, thành phố B.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          120,
+          124
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "acceptance_heading_with_area_scope_mismatch"
+      },
+      "decision": [
+        [
+          313,
+          320
+        ]
+      ],
+      "mapping": "Quyết định công nhận thửa với 589,8m2, trong khi yêu cầu trước VKS 513,2m2. Đầu vào có đồng ý bản vẽ nhưng không nêu số đo 589,8m2; giữ nhãn null để rà quan hệ phạm vi."
+    },
+    {
+      "request": {
+        "claimant": "Bà Nguyễn Thị Y",
+        "respondents": [
+          "Bà Nguyễn Thị V",
+          "UBND thành phố B"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy giấy chứng nhận W730xx cấp ngày 02/01/2003 cho ông Nguyễn Văn Đ, bà Nguyễn Thị V đối với phần đất 513,2m2 nêu trong yêu cầu.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          125,
+          128
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          321,
+          329
+        ]
+      ],
+      "mapping": "Quyết định hủy đúng giấy W730xx và ngày cấp/người đứng tên. Giữ cờ khác biệt diện tích và ký hiệu số giấy ở các lời, không tự phục dựng phần đã ẩn."
+    }
+  ],
+  "notes": [
+    "Yêu cầu 513,2m2 nhưng quyết định công nhận 589,8m2; không sửa yêu cầu bằng số đo chỉ được tuyên cuối.",
+    "Số giấy có các dạng W730xx/W730xxx/W7306xx; thửa/tờ bị ẩn xx/yy. Không tạo số thật hoặc suy các ký hiệu hoàn toàn tương đương.",
+    "UBND thuật ngày đề nghị cấp 11/8/2007 rồi tờ trình năm 2002/cấp năm 2003; giữ bất nhất thời gian.",
+    "Đồng ý giao dịch/đơn giá không biến quan điểm UBND về tính đúng pháp luật thành agreed_facts. Chưa có xác nhận duy trì tại phiên tòa trong phần lời đầu nên status unknown."
+  ]
+}

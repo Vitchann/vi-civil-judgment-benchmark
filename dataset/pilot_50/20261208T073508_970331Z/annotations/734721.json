@@ -1,0 +1,139 @@
+{
+  "document_id": "734721",
+  "scope": "Sơ thẩm yêu cầu di dời đường ống ra khỏi đất gia đình; tòa quyết định về phạm vi quyền sử dụng đất và việc di dời.",
+  "sections": [
+    [
+      1,
+      50,
+      "header"
+    ],
+    [
+      51,
+      73,
+      "plaintiff_statement"
+    ],
+    [
+      74,
+      86,
+      "defendant_statement"
+    ],
+    [
+      87,
+      89,
+      "other"
+    ],
+    [
+      90,
+      117,
+      "prosecutor_opinion"
+    ],
+    [
+      118,
+      204,
+      "court_reasoning"
+    ],
+    [
+      205,
+      246,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representatives",
+      [
+        32,
+        36
+      ]
+    ],
+    [
+      "defendant_company_and_representatives",
+      [
+        37,
+        40
+      ]
+    ],
+    [
+      "related_party",
+      [
+        41,
+        43
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Vũ Xuân H, bà Phạm Thị Huyền Tr đại diện ông Hoàng Quốc B",
+      [
+        51,
+        73
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông T đại diện Công ty C",
+      [
+        74,
+        86
+      ]
+    ]
+  ],
+  "o": [],
+  "e": [
+    [
+      "Đại diện nguyên đơn",
+      [
+        57,
+        61
+      ],
+      "content_described"
+    ],
+    [
+      "Đại diện bị đơn",
+      [
+        75,
+        79
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Hoàng Quốc B",
+        "respondents": [
+          "Công ty C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Di dời toàn bộ hệ thống đường ống dài khoảng 20,4m rộng 1,2m ra khỏi đất mà ông B cho rằng thuộc quyền sử dụng gia đình.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          68,
+          73
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          209,
+          215
+        ]
+      ],
+      "mapping": "Quyết định bác trực tiếp yêu cầu di dời đúng chiều dài/rộng và các bên. Không đưa kết quả đo vị trí ống hoặc đánh giá bản cam kết từ VKS/nhận định vào input."
+    }
+  ],
+  "notes": [
+    "Số thửa và tờ bản đồ trong lời trước VKS bị khuyết; không điền 21/02 từ nhận định.",
+    "L62 ghi từ 2002 đến nay gần 10 năm dù bản án năm 2021; giữ bất nhất, không sửa OCR.",
+    "L31 và L134–L138 có mốc quyết định hoãn/ngày xét xử không khớp nhau; không sửa theo suy đoán.",
+    "Bà H không có ý kiến, không suy ra cùng thừa nhận yêu cầu; agreed_facts để []."
+  ]
+}

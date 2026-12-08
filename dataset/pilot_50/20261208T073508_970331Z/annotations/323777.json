@@ -1,0 +1,132 @@
+{
+  "document_id": "323777",
+  "scope": "Sơ thẩm tranh chấp hợp đồng cầm cố quyền sử dụng đất; tòa tuyên vô hiệu hợp đồng đất và hoàn vàng, không phải vay vàng thuần túy.",
+  "sections": [
+    [
+      1,
+      36,
+      "header"
+    ],
+    [
+      37,
+      62,
+      "plaintiff_statement"
+    ],
+    [
+      63,
+      66,
+      "other"
+    ],
+    [
+      67,
+      69,
+      "other_statement"
+    ],
+    [
+      70,
+      77,
+      "prosecutor_opinion"
+    ],
+    [
+      78,
+      120,
+      "court_reasoning"
+    ],
+    [
+      121,
+      164,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        28,
+        29
+      ]
+    ],
+    [
+      "defendants",
+      [
+        30,
+        32
+      ]
+    ],
+    [
+      "related_party",
+      [
+        33,
+        35
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Lê Văn H",
+      [
+        37,
+        62
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [
+    [
+      "Bà Lê Thị C",
+      [
+        67,
+        69
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Ông Lê Văn H",
+      [
+        40,
+        57
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Lê Văn H",
+        "respondents": [
+          "Ông Nguyễn Ngọc A",
+          "Bà Nguyễn Thị H"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả lại cho vợ chồng ông 20 chỉ vàng 24K đã giao cố hai công đất.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          58,
+          62
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          129,
+          131
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận toàn bộ và trả đúng 20 chỉ vàng cho H/C. Không tự tạo yêu cầu tuyên vô hiệu chỉ vì tòa tuyên thêm tại L127–L128."
+    }
+  ],
+  "notes": [
+    "Bị đơn không có ý kiến, không coi im lặng là thừa nhận; agreed_facts để [].",
+    "L69 ghi bà C thống nhất yêu cầu của chồng nhưng lại gọi chồng là Ngọc A thay vì Lê Văn H; giữ nguyên quote và ghi bất nhất, không sửa tên âm thầm.",
+    "Tòa tuyên thêm vô hiệu hợp đồng trong quyết định, phần trước VKS không có yêu cầu hủy/vô hiệu độc lập; không thêm vào request.",
+    "Không suy ra bị đơn thiếu chứng cứ từ lời tòa ở L87–L97, và không tự bổ sung tiền thuê hoặc lãi vào yêu cầu."
+  ]
+}

@@ -1,0 +1,342 @@
+{
+ "document_id": "1829392",
+ "scope": "Sơ thẩm26/2025/DS-ST TPĐ tỉnh L, thuê đất/góp vốn; đọc 577 dòng, giải quyết bằng thỏa thuận riêng và rút yêu cầu.",
+ "sections": [
+  [
+   1,
+   67,
+   "header"
+  ],
+  [
+   68,
+   115,
+   "plaintiff_statement"
+  ],
+  [
+   116,
+   154,
+   "defendant_statement"
+  ],
+  [
+   155,
+   172,
+   "other_statement"
+  ],
+  [
+   173,
+   180,
+   "other"
+  ],
+  [
+   181,
+   199,
+   "plaintiff_statement"
+  ],
+  [
+   200,
+   203,
+   "other"
+  ],
+  [
+   204,
+   229,
+   "defendant_statement"
+  ],
+  [
+   230,
+   233,
+   "other"
+  ],
+  [
+   234,
+   260,
+   "prosecutor_opinion"
+  ],
+  [
+   261,
+   404,
+   "court_reasoning"
+  ],
+  [
+   405,
+   577,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff_and_rep",
+   [
+    37,
+    41
+   ]
+  ],
+  [
+   "defendant_company",
+   [
+    42,
+    53
+   ]
+  ],
+  [
+   "related",
+   [
+    54,
+    66
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Đỗ Minh T qua ông Lê Văn N",
+   [
+    68,
+    115
+   ]
+  ],
+  [
+   "Đại diện ông T tại phiên tòa",
+   [
+    181,
+    199
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Công ty TNHH C qua ông Nguyễn Huy C",
+   [
+    116,
+    154
+   ]
+  ],
+  [
+   "Công ty tại phiên tòa",
+   [
+    204,
+    229
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Bà Phạm Đan H qua đại diện",
+   [
+    155,
+    167
+   ]
+  ],
+  [
+   "Bà Nguyễn Thị Huyền T",
+   [
+    168,
+    172
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    80,
+    98
+   ],
+   "content_described"
+  ],
+  [
+   "Bị đơn",
+   [
+    121,
+    146
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn mô tả chứng thư thẩm định giá không liệt kê tài sản cụ thể",
+   [
+    189,
+    191
+   ],
+   "mentioned_only"
+  ]
+ ],
+ "a": [
+  [
+   "Thỏa thuận riêng: Pnhận 1,5 tỷ hoàn đầu tư và giao mặt bằng, côngtychưađượctrảtiềnvẫnkinhdoanh",
+   [
+    181,
+    196
+   ]
+  ],
+  [
+   "Thỏa thuận riêng: côngtyđồngýhủy, chấm dứt và nhận 1,5 tỷ",
+   [
+    204,
+    215
+   ]
+  ],
+  [
+   "Thời hạn thỏa thuận riêng 1 năm, không bi ến thành kết quả tòa",
+   [
+    227,
+    229
+   ]
+  ]
+ ],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Đỗ Minh T",
+    "respondents": [
+     "Công ty TNHH C"
+    ],
+    "claim_type": "main_claim",
+    "text": "Hủy hợp đồng thuê đất 01 ngày 09/11/2018, chấm dứt hợp tác miệng, giao lại đất 565,566 tờ 29 và tài sản; đồngýtrả 1,5 tỷ đầu tư.",
+    "condition": "Thực hiện trong 1 năm20/5/2025–20/5/2026; chưa trả xong công ty vẫn kinh doanh.",
+    "status": "modified"
+   },
+   "refs": [
+    [
+     102,
+     115
+    ],
+    [
+     181,
+     196
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "settlement_recorded"
+   },
+   "decision": [
+    [
+     429,
+     433
+    ],
+    [
+     436,
+     452
+    ]
+   ],
+   "mapping": "Tòa ghi nhận thỏa thuận riêng, khônggánnhãnnộidung 3 mức."
+  },
+  {
+   "request": {
+    "claimant": "Ông Đỗ Minh T",
+    "respondents": [
+     "Công ty TNHH C"
+    ],
+    "claim_type": "main_claim",
+    "text": "Thanh toán tiền thuê và lãi tổng 574.770.000 đồng; đã rút.",
+    "condition": null,
+    "status": "withdrawn"
+   },
+   "refs": [
+    [
+     102,
+     108
+    ],
+    [
+     196,
+     199
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "discontinued_after_withdrawal"
+   },
+   "decision": [
+    [
+     415,
+     418
+    ]
+   ],
+   "mapping": "Rút rõ trước VKS, quyết định đình chỉ."
+  },
+  {
+   "request": {
+    "claimant": "Công ty TNHH C",
+    "respondents": [
+     "Ông Đỗ Minh T"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Hoàn đầu tư ban đầu 2.483.896.800 đồng; thỏa thuận nhận 1,5 tỷ và rút 983.896.800 đồng.",
+    "condition": "Thời hạn 1 năm, tiếp tục kinh doanh đến khi nhận đủ 1,5 tỷ.",
+    "status": "modified"
+   },
+   "refs": [
+    [
+     147,
+     154
+    ],
+    [
+     204,
+     218
+    ],
+    [
+     227,
+     229
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "settlement_and_partial_withdrawal"
+   },
+   "decision": [
+    [
+     419,
+     422
+    ],
+    [
+     434,
+     435
+    ],
+    [
+     447,
+     452
+    ]
+   ],
+   "mapping": "Cùng một phản tố đầu tư có phần thỏa thuận và phần rút; không coi giảm từ 2,483 tỷ thành 1,5 tỷ là bác một phần."
+  },
+  {
+   "request": {
+    "claimant": "Công ty TNHH C",
+    "respondents": [
+     "Ông Đỗ Minh T"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Bồi thường thu nhập bị mất 1.864.350.000 đồng do chấm dứt trước hạn; đã rút.",
+    "condition": null,
+    "status": "withdrawn"
+   },
+   "refs": [
+    [
+     150,
+     154
+    ],
+    [
+     216,
+     226
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "discontinued_after_withdrawal"
+   },
+   "decision": [
+    [
+     423,
+     426
+    ]
+   ],
+   "mapping": "Quyết định đình chỉ đúng yêu cầu bồi thường đã rút."
+  }
+ ],
+ "notes": [
+  "Nguồn ghi 20/5/20225 ở L194, các dòng khác 2025; giữ nguyên.",
+  "Tiền thuê 391 triệu+lãi 183 triệu khác tổng 574.770.000; sốchữtiềnrút L199 khác số, khôngtựtínhlạisửa.",
+  "Nguồn bản số giấy hai thửa đều giống AD802093, saucutoff AD802092 và AD802093; không bổ sung ngược.",
+  "Thỏa thuận riêng được ghi nhận không tựgánaccepted/partialnhưphánquyếtnộidung; rút 983.896.800 làmộtphầncùngphảntốđầutư, khôngtáchmẫubằngtừngkhoảntiền."
+ ]
+}

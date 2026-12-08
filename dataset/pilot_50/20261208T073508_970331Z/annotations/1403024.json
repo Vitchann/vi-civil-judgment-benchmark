@@ -1,0 +1,161 @@
+{
+ "document_id": "1403024",
+ "scope": "Sơ thẩm 63/2023/DS-ST Đắk Mil về thực hiện hợp đồng chuyển nhượng đất; đọc 309 dòng.",
+ "sections": [
+  [
+   1,
+   54,
+   "header"
+  ],
+  [
+   55,
+   75,
+   "plaintiff_statement"
+  ],
+  [
+   76,
+   81,
+   "other"
+  ],
+  [
+   82,
+   86,
+   "other_statement"
+  ],
+  [
+   87,
+   87,
+   "plaintiff_statement"
+  ],
+  [
+   88,
+   94,
+   "other"
+  ],
+  [
+   95,
+   103,
+   "prosecutor_opinion"
+  ],
+  [
+   104,
+   112,
+   "mixed_unknown"
+  ],
+  [
+   113,
+   225,
+   "court_reasoning"
+  ],
+  [
+   226,
+   309,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff_and_rep",
+   [
+    38,
+    41
+   ]
+  ],
+  [
+   "defendant",
+   [
+    42,
+    43
+   ]
+  ],
+  [
+   "related",
+   [
+    49,
+    51
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Nguyên đơn và bà Phạm Thị M đại diện",
+   [
+    55,
+    75
+   ]
+  ],
+  [
+   "Nguyên đơn qua đại diện tại phiên tòa",
+   [
+    87,
+    87
+   ]
+  ]
+ ],
+ "d": [],
+ "o": [
+  [
+   "Bà Nguyễn Thị Thu H",
+   [
+    82,
+    86
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    58,
+    71
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Trần Tuấn T và bà Mai Tuyết Phương T1",
+    "respondents": [
+     "Ông Bùi Hưng L2"
+    ],
+    "claim_type": "main_claim",
+    "text": "Tiếp tục thực hiện hợp đồng chuyển nhượng hai thửa đất 88, 89 tờ bản đồ 05 và trả 1.150.000.000 đồng còn lại.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     73,
+     75
+    ],
+    [
+     87,
+     87
+    ],
+    [
+     59,
+     60
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     239,
+     244
+    ]
+   ],
+   "mapping": "Quyết định công nhận hợp đồng và buộc trả đúng 1.150.000.000 đồng. Giữ một mẫu cho nghĩa vụ thanh toán thực hiện hợp đồng; ngày hợp đồng không thống nhất cần rà soát."
+  }
+ ],
+ "notes": [
+  "Ngày hợp đồng nguyên đơn 25/10/2022 khác lời bà H và quyết định 25/01/2022; không âm thầm sửa.",
+  "Danh mục chứng cứ L104–111 nằm sau VKS nhưng chưa vào nhận định, không xác định người cung cấp; cách ly mixed_unknown, không đưa input.",
+  "Không suy ra bị đơn thừa nhận từ việc vắng mặt; agreed_facts=[]; không thêm lãi thi hành án vào yêu cầu.",
+  "L203 ghi Bùi Hoàng L2 khác Bùi Hưng L2; thửa 88/98 tờ 03 ở danh mục khác 88/89 tờ 05 trong lời nguyên đơn."
+ ]
+}

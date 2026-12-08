@@ -1,0 +1,7 @@
+{
+ "document_id": "1368464",
+ "notes": [
+  "Lượt 2 (agent, không phải người): đối chiếu từng yêu cầu với dòng nguồn trích trong request.source_refs, đoạn quyết định và các dòng có từ yêu cầu/đề nghị chưa được ghi; số liệu chính trong request.text đã so với dòng nguồn.",
+  "R1 khớp L107–111 và quyết định L318–342 (accepted); R2 rút bồi thường 16.000.000 đồng bị đình chỉ L343–345, không phải not_accepted."
+ ]
+}

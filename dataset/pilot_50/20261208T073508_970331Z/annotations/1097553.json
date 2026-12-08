@@ -1,0 +1,178 @@
+{
+  "document_id": "1097553",
+  "scope": "Sơ thẩm tranh chấp 226m2 đất và rút yêu cầu 7,6m2 đối với hai chủ thể khác; quyết định chấp nhận phần đất chính.",
+  "sections": [
+    [
+      1,
+      55,
+      "header"
+    ],
+    [
+      56,
+      83,
+      "plaintiff_statement"
+    ],
+    [
+      84,
+      95,
+      "other_statement"
+    ],
+    [
+      96,
+      107,
+      "defendant_statement"
+    ],
+    [
+      108,
+      144,
+      "prosecutor_opinion"
+    ],
+    [
+      145,
+      244,
+      "court_reasoning"
+    ],
+    [
+      245,
+      314,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs_and_representative",
+      [
+        31,
+        35
+      ]
+    ],
+    [
+      "defendant",
+      [
+        36,
+        38
+      ]
+    ],
+    [
+      "related_party_successors",
+      [
+        39,
+        53
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Văn G và bà Lê Thị B",
+      [
+        56,
+        83
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Lê Thị O",
+      [
+        96,
+        107
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà O và nhóm kế thừa quyền/nghĩa vụ ông Nguyễn Văn A theo lời thuật chung",
+      [
+        84,
+        90
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        59,
+        65
+      ],
+      "content_described"
+    ],
+    [
+      "Bà O",
+      [
+        96,
+        103
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn G và bà Lê Thị B",
+        "respondents": [
+          "Bà Lê Thị O",
+          "Người kế thừa quyền/nghĩa vụ ông Nguyễn Văn A"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả diện tích 226m2 thuộc phần thửa 123 tờ bản đồ 24, theo phạm vi yêu cầu đã sửa và những người kế thừa ông A sau khi ông A chết.",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          73,
+          83
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          251,
+          264
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận đúng diện tích 226m2, giấy H01817 và người có nghĩa vụ kế thừa; không dùng số đo VKS khác quyết định để sửa input."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn G và bà Lê Thị B",
+        "respondents": [
+          "Bà Võ Thị Ngọc Hương",
+          "Ông Lê Quang Vũ"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả phần đất 0,38m x 20m = 7,6m2; nguyên đơn rút phần yêu cầu này.",
+        "condition": null,
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          73,
+          77
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          265,
+          268
+        ]
+      ],
+      "mapping": "Phần tuyên đình chỉ đúng hai người và 7,6m2; không gán not_accepted."
+    }
+  ],
+  "notes": [
+    "Số hiệu 138/2021, ngày đầu 02-11-2022 và ngày mở phiên tòa 02/12/2022 không thống nhất; giữ nguyên metadata nguồn chưa xác nhận.",
+    "Người kế thừa A là vai người liên quan, không tự biến họ thành nguyên đơn hay gọi đó là phản tố.",
+    "Số đo cạnh Bắc VKS 68,2m và phần tuyên 69,27m khác; không đưa số đo quyết định vào input.",
+    "Trước VKS ghi sửa yêu cầu 226m2, số ban đầu 246,62m2 chỉ kể trong nhận định; không nhập số cũ từ phần tòa vào lịch sử input."
+  ]
+}

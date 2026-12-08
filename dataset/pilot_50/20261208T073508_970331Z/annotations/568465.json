@@ -1,0 +1,178 @@
+{
+  "document_id": "568465",
+  "scope": "Sơ thẩm công nhận hợp đồng chuyển nhượng thửa 52, có người con chưa thành niên và đề nghị mua lại đất của bị đơn.",
+  "sections": [
+    [
+      1,
+      51,
+      "header"
+    ],
+    [
+      52,
+      74,
+      "plaintiff_statement"
+    ],
+    [
+      75,
+      107,
+      "defendant_statement"
+    ],
+    [
+      108,
+      109,
+      "other"
+    ],
+    [
+      110,
+      134,
+      "other_statement"
+    ],
+    [
+      135,
+      154,
+      "prosecutor_opinion"
+    ],
+    [
+      155,
+      261,
+      "court_reasoning"
+    ],
+    [
+      262,
+      349,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs_representative_and_counsel",
+      [
+        32,
+        39
+      ]
+    ],
+    [
+      "defendant_and_child_represented_by_mother",
+      [
+        40,
+        50
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Võ Văn U, bà Lê Thị Mỹ L và đại diện Nguyễn Thị Kim C",
+      [
+        52,
+        74
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Phạm Thị H, đồng thời đại diện cháu Võ Tấn Đ",
+      [
+        75,
+        107
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Luật sư Thái Hoàng D bảo vệ nguyên đơn",
+      [
+        110,
+        134
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        55,
+        64
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        70,
+        74
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        86,
+        104
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Võ Văn U và bà Lê Thị Mỹ L",
+        "respondents": [
+          "Bà Phạm Thị H"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận hợp đồng theo giấy mua bán đất ngày 29/3/2018 đối với diện tích đo 1.658,7m2 thửa 52 tờ bản đồ 7, loại LUK.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          68,
+          74
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          272,
+          299
+        ]
+      ],
+      "mapping": "Quyết định công nhận hợp đồng và quyền sử dụng đúng diện tích/ngày; giấy chứng nhận và nghĩa vụ đăng ký chỉ lấy từ phần tuyên vào đáp án, không bổ sung chi tiết mới cho input."
+    },
+    {
+      "request": {
+        "claimant": "Bà Phạm Thị H",
+        "respondents": [
+          "Ông Võ Văn U",
+          "Bà Lê Thị Mỹ L"
+        ],
+        "claim_type": "unknown",
+        "text": "Đề nghị mua lại thửa đất 52 giá 320.000.000 đồng; nói không yêu cầu đòi đất hoặc trả giấy đất.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          104,
+          107
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "buyback_proposal_no_separate_operative_ruling"
+      },
+      "decision": [],
+      "mapping": "Đề xuất mua lại bị nguyên đơn phản đối trước VKS, phần tuyên không giải quyết riêng; chưa rõ là yêu cầu tố tụng hay đề xuất thỏa thuận, không ghi thành phản tố bị bác."
+    }
+  ],
+  "notes": [
+    "Một số dòng lời bị đơn ghi ông U,bà Thủy thay cho U,L; giữ tên gốc trong quote, không âm thầm thay người.",
+    "Trích lục khai tử/nhận định về hàng thừa kế chỉ ở nhận định, không đưa vào input như căn cứ pháp lý đã xác lập.",
+    "Nhận định có ngày 29/02/2019 không hợp lịch; giữ cờ chứ không sửa mốc thời gian.",
+    "Luật sư cho rằng bà H có toàn quyền định đoạt là lập luận bảo vệ, không đưa vào agreed_facts."
+  ]
+}

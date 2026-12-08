@@ -1,0 +1,212 @@
+{
+  "document_id": "195009",
+  "scope": "Sơ thẩm đòi đất 121,5m2 và hủy giấy chứng nhận tương ứng; cả hai yêu cầu được quyết định về nội dung.",
+  "sections": [
+    [
+      1,
+      57,
+      "header"
+    ],
+    [
+      58,
+      84,
+      "plaintiff_statement"
+    ],
+    [
+      85,
+      111,
+      "defendant_statement"
+    ],
+    [
+      112,
+      142,
+      "other_statement"
+    ],
+    [
+      143,
+      155,
+      "prosecutor_opinion"
+    ],
+    [
+      156,
+      233,
+      "court_reasoning"
+    ],
+    [
+      234,
+      311,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_counsel",
+      [
+        29,
+        33
+      ]
+    ],
+    [
+      "defendant",
+      [
+        34,
+        35
+      ]
+    ],
+    [
+      "related_parties_and_authorities",
+      [
+        37,
+        56
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Phạm Thị B",
+      [
+        58,
+        84
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Lê Thị T",
+      [
+        85,
+        111
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Lê Văn Đ1",
+      [
+        112,
+        125
+      ]
+    ],
+    [
+      "Ông Võ Thành N1",
+      [
+        126,
+        127
+      ]
+    ],
+    [
+      "UBND huyện Đông H",
+      [
+        128,
+        139
+      ]
+    ],
+    [
+      "UBND xã A",
+      [
+        140,
+        142
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Bà Lê Thị T",
+      [
+        92,
+        97
+      ],
+      "content_described"
+    ],
+    [
+      "Bà Phạm Thị B",
+      [
+        72,
+        84
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Bà B và bà T thừa nhận đơn giá định giá",
+      [
+        79,
+        84
+      ]
+    ],
+    [
+      "Bà T xác nhận cùng đơn giá",
+      [
+        110,
+        111
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Phạm Thị B",
+        "respondents": [
+          "Bà Lê Thị T"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả diện tích đất 121,5m2; không tranh chấp phần 8,8m2 lộ công cộng.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          72,
+          75
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          245,
+          252
+        ]
+      ],
+      "mapping": "Quyết định bác đúng diện tích và người bị yêu cầu; không lấy đề nghị VKS làm nhãn."
+    },
+    {
+      "request": {
+        "claimant": "Bà Phạm Thị B",
+        "respondents": [
+          "Ông Lê Văn Đ1"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy giấy chứng nhận của ông Đ1 đối với 121,5m2 thửa 170 tờ bản đồ 09 để công nhận quyền sử dụng cho bà B.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          76,
+          78
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          255,
+          257
+        ]
+      ],
+      "mapping": "Phần quyết định bác riêng yêu cầu hủy giấy đối với đúng diện tích. Chủ thể bị yêu cầu theo nội dung là người đứng tên; chưa gán cơ quan cấp giấy thành bị đơn."
+    }
+  ],
+  "notes": [
+    "L253–L254 đình chỉ 28,5m2, nhưng phần trước VKS chỉ nêu đòi 121,5m2, không nêu yêu cầu ban đầu 150m2/rút 28,5m2. Ghi quyết định chưa có yêu cầu đối ứng trong cutoff; không tạo mẫu từ nhận định L220–L225.",
+    "Lời nguyên đơn nói bà T cất nhà, bị đơn nói đất trống; giữ mâu thuẫn, không dùng nhận định chọn bên đúng.",
+    "Các nhân chứng và đánh giá không cung cấp thêm tài liệu chỉ xuất hiện trong nhận định L181–L193; không đưa vào input.",
+    "Lời nguyên đơn được thuật theo đơn, chưa ghi rõ duy trì tại phiên tòa trong phần trước VKS; status để unknown. Hai mục agreed_facts dẫn hai lời đơn giá, chỉ xác nhận phạm vi đơn giá, không thừa nhận quyền đòi đất."
+  ]
+}

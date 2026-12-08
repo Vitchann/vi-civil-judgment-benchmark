@@ -1,0 +1,120 @@
+{
+  "document_id": "1205168",
+  "scope": "Sơ thẩm buộc bên mua tiếp tục hợp đồng và đăng ký sang tên 7,1m2, không có yêu cầu tiền được tách riêng.",
+  "sections": [
+    [
+      1,
+      46,
+      "header"
+    ],
+    [
+      47,
+      84,
+      "plaintiff_statement"
+    ],
+    [
+      85,
+      90,
+      "other"
+    ],
+    [
+      91,
+      96,
+      "prosecutor_opinion"
+    ],
+    [
+      97,
+      156,
+      "court_reasoning"
+    ],
+    [
+      157,
+      207,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs_and_representative",
+      [
+        32,
+        38
+      ]
+    ],
+    [
+      "defendants",
+      [
+        39,
+        42
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Cao C và bà Bùi Thị Đ theo lời nguyên đơn",
+      [
+        47,
+        84
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        48,
+        62
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        74,
+        77
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Cao C và bà Bùi Thị Đ",
+        "respondents": [
+          "Ông Vũ Hoàng Thanh V",
+          "Bà Nguyễn Thị H"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tiếp tục hợp đồng chuyển nhượng số 2560 ngày 11/12/2019 đối với 7,1m2, làm thủ tục đăng ký biến động và sang tên.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          78,
+          84
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          165,
+          177
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận và yêu cầu tiếp tục hợp đồng, sang tên đúng diện tích/ngày/số công chứng; giữ một yêu cầu, không tạo mẫu tiền chuyển nhượng đã trả."
+    }
+  ],
+  "notes": [
+    "Bị đơn không có bản tự khai hay phản đối thực chất được thuật, không suy từ vắng mặt thành thừa nhận; agreed_facts để [].",
+    "Các điều luật trong lời nguyên đơn là lập luận của nguyên đơn, không bổ sung hoặc kiểm chứng thành kiến thức luật mới.",
+    "Lời nguyên đơn được thuật theo đơn/quá trình giải quyết, chưa xác định rõ xác nhận duy trì tại phiên tòa trước cutoff; status để unknown.",
+    "Các lỗi font/OCR trong nguồn được giữ nguyên."
+  ]
+}

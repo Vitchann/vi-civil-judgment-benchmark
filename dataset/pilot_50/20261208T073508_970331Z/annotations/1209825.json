@@ -1,0 +1,174 @@
+{
+  "document_id": "1209825",
+  "scope": "Sơ thẩm yêu cầu vô hiệu hợp đồng chuyển nhượng đất và chuyển tên lại cho người chuyển nhượng; tòa giải quyết về nội dung.",
+  "sections": [
+    [
+      1,
+      55,
+      "header"
+    ],
+    [
+      56,
+      100,
+      "plaintiff_statement"
+    ],
+    [
+      101,
+      130,
+      "defendant_statement"
+    ],
+    [
+      131,
+      150,
+      "other_statement"
+    ],
+    [
+      151,
+      164,
+      "prosecutor_opinion"
+    ],
+    [
+      165,
+      250,
+      "court_reasoning"
+    ],
+    [
+      251,
+      299,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_representative_and_counsel",
+      [
+        33,
+        40
+      ]
+    ],
+    [
+      "defendant",
+      [
+        41,
+        46
+      ]
+    ],
+    [
+      "notary_office",
+      [
+        47,
+        53
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Chị Nguyễn Thị Hồng N đại diện bà Liêu Tú Q",
+      [
+        56,
+        100
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Chị Cao Thanh P",
+      [
+        101,
+        130
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Phòng công chứng số 2 Đồng Tháp",
+      [
+        131,
+        137
+      ]
+    ],
+    [
+      "Luật sư Hồ Mỹ S1",
+      [
+        138,
+        150
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Đại diện nguyên đơn",
+      [
+        75,
+        86
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        91,
+        100
+      ],
+      "content_described"
+    ],
+    [
+      "Phòng công chứng số 2",
+      [
+        131,
+        137
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Chị P thừa nhận nguồn gốc, hiện trạng và tài sản trong phạm vi lời Q",
+      [
+        102,
+        104
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Liêu Tú Q",
+        "respondents": [
+          "Chị Cao Thanh P"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu hợp đồng chuyển nhượng ngày 06/02/2020 thửa 85 tờ 18 diện tích đo 152,4m2, yêu cầu chị P làm thủ tục chuyển tên lại và chịu chi phí hậu quả vô hiệu.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          91,
+          100
+        ],
+        [
+          138,
+          141
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "operative_rejection_with_inconsistent_area"
+      },
+      "decision": [
+        [
+          259,
+          267
+        ]
+      ],
+      "mapping": "Quyết định bác toàn bộ và công nhận hợp đồng có hiệu lực nhưng cùng phần tuyên ghi 152,2m2 khi bác và 152,4m2 khi công nhận. Giữ null để rà sự tương ứng; không sửa số đo hoặc tách hậu quả phụ thuộc thành mẫu độc lập."
+    }
+  ],
+  "notes": [
+    "Phần tuyên có hai diện tích 152,2/152,4m2; ghi nhãn dự kiến chưa chốt dù câu bác yêu cầu rõ.",
+    "Hai bên không thống nhất việc được giải thích khi ký và bản chất tặng cho/chuyển nhượng. Thừa nhận hiện trạng không bao gồm thừa nhận hợp đồng hợp pháp.",
+    "Không chuyển lập luận luật sư về người cao tuổi/thị giác thành kết luận lừa dối đã chứng minh.",
+    "Nhận định gọi nguyên đơn Cao Tú Q ở L243 khác Liêu Tú Q, không sửa tên trong nguồn."
+  ]
+}

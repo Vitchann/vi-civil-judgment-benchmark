@@ -1,0 +1,259 @@
+{
+  "document_id": "1906864",
+  "scope": "Sơ thẩm đất đai 82/2025/DS-ST Thới Lai; đọc đủ 428 dòng, gồm nhiều trang trống cuối.",
+  "sections": [
+    [
+      1,
+      76,
+      "header"
+    ],
+    [
+      77,
+      106,
+      "plaintiff_statement"
+    ],
+    [
+      107,
+      136,
+      "defendant_statement"
+    ],
+    [
+      137,
+      161,
+      "other_statement"
+    ],
+    [
+      162,
+      164,
+      "other_statement"
+    ],
+    [
+      165,
+      201,
+      "prosecutor_opinion"
+    ],
+    [
+      202,
+      287,
+      "court_reasoning"
+    ],
+    [
+      288,
+      428,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_rep",
+      [
+        32,
+        36
+      ]
+    ],
+    [
+      "defendant_successors",
+      [
+        37,
+        56
+      ]
+    ],
+    [
+      "related_and_witnesses",
+      [
+        57,
+        75
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Nguyên đơn qua đại diện",
+      [
+        77,
+        106
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn Sang và những người kế thừa ông M",
+      [
+        107,
+        136
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Nguyễn Thị Thảnh vợ ông B",
+      [
+        137,
+        149
+      ]
+    ],
+    [
+      "Ông Lê Văn Lăng",
+      [
+        150,
+        157
+      ]
+    ],
+    [
+      "Ông Lê Minh Sang",
+      [
+        158,
+        161
+      ]
+    ],
+    [
+      "Tường thuật chung tại phiên tòa, không suy ra sự thừa nhận",
+      [
+        162,
+        164
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        78,
+        83
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        101,
+        106
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Sang",
+      [
+        107,
+        120
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Lăng",
+      [
+        150,
+        155
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Nguyễn Thị Cẩm L",
+        "respondents": [
+          "Những người kế thừa quyền, nghĩa vụ tố tụng ông Nguyễn Văn M"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả 300m² thửa 16 tờ 38 tại cả vị trí A và B theo trích đo 691.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          96,
+          106
+        ],
+        [
+          162,
+          164
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          296,
+          296
+        ]
+      ],
+      "mapping": "Tuyên riêng đúng yêu cầu tương ứng: bác toàn bộ yêu cầu nguyên đơn hoặc công nhận 300m² cho người kế thừa bị đơn."
+    },
+    {
+      "request": {
+        "claimant": "Những người kế thừa quyền, nghĩa vụ tố tụng ông Nguyễn Văn M",
+        "respondents": [
+          "Bà Nguyễn Thị Cẩm L"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Công nhận quyền sử dụng 300m² thửa 16 đang sử dụng.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          127,
+          129
+        ],
+        [
+          162,
+          164
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          297,
+          301
+        ]
+      ],
+      "mapping": "Tuyên riêng đúng yêu cầu tương ứng: bác toàn bộ yêu cầu nguyên đơn hoặc công nhận 300m² cho người kế thừa bị đơn."
+    },
+    {
+      "request": {
+        "claimant": "Những người kế thừa quyền, nghĩa vụ tố tụng ông Nguyễn Văn M",
+        "respondents": [
+          "Bà Nguyễn Thị Cẩm L"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Hủy giấy CH02487 cấp 24/4/2015 thửa 16 đứng tên bà L.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          127,
+          136
+        ],
+        [
+          162,
+          164
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "administrative_recommendation"
+      },
+      "decision": [
+        [
+          302,
+          304
+        ]
+      ],
+      "mapping": "Quyết định chỉ kiến nghị UBND thu hồi giấy, không trực tiếp tuyên hủy như phản tố. Không tự quy đổi thành accepted."
+    }
+  ],
+  "notes": [
+    "Nguyễn Văn S/Sang; hai bà Nguyễn Thị T khác năm sinh; không hợp nhất nhầm.",
+    "Yêu cầu hủy giấy được giải quyết bằng kiến nghị UBND thu hồi; cần người xác nhận cách biểu diễn nhãn, không gộp vào mẫu công nhận đất.",
+    "Không đưa ý kiến UBND chỉ xuất hiện trong VKS/nhận định vào input. VKS đề nghị chấp nhận nguyên đơn nhưng quyết định bác; nhãn theo quyết định.",
+    "Nguyên đơn nói ký công chứng với ông M ở L89 nhưng nguồn gốc nhận từ ông B; giữ nguyên bất nhất."
+  ]
+}

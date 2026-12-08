@@ -1,0 +1,263 @@
+{
+  "document_id": "867264",
+  "scope": "Sơ thẩm công nhận hợp đồng chuyển nhượng 11.200m2; có yêu cầu người liên quan đã rút và đề nghị chuộc đất của bị đơn.",
+  "sections": [
+    [
+      1,
+      51,
+      "header"
+    ],
+    [
+      52,
+      61,
+      "plaintiff_statement"
+    ],
+    [
+      62,
+      69,
+      "defendant_statement"
+    ],
+    [
+      70,
+      91,
+      "other_statement"
+    ],
+    [
+      92,
+      93,
+      "plaintiff_statement"
+    ],
+    [
+      94,
+      95,
+      "defendant_statement"
+    ],
+    [
+      96,
+      98,
+      "other_statement"
+    ],
+    [
+      99,
+      110,
+      "prosecutor_opinion"
+    ],
+    [
+      111,
+      199,
+      "court_reasoning"
+    ],
+    [
+      200,
+      263,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representative",
+      [
+        30,
+        34
+      ]
+    ],
+    [
+      "defendant",
+      [
+        35,
+        36
+      ]
+    ],
+    [
+      "related_parties_and_counsel",
+      [
+        37,
+        50
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Lê Thành B",
+      [
+        52,
+        61
+      ]
+    ],
+    [
+      "Ông Bùi Văn H đại diện ông B",
+      [
+        92,
+        93
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn T",
+      [
+        62,
+        69
+      ]
+    ],
+    [
+      "Ông Nguyễn Văn T tại phiên tòa",
+      [
+        94,
+        95
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Bùi Văn H với tư cách người yêu cầu",
+      [
+        70,
+        77
+      ]
+    ],
+    [
+      "Ông Bùi Văn T1 và bà Hồng Kim H",
+      [
+        78,
+        82
+      ]
+    ],
+    [
+      "Luật sư Đặng Huỳnh Q bảo vệ ông H",
+      [
+        83,
+        86
+      ]
+    ],
+    [
+      "Ông H và ông T1 tại phiên tòa",
+      [
+        96,
+        98
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Ông B",
+      [
+        53,
+        56
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Bùi Văn H",
+      [
+        70,
+        77
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Lê Thành B",
+        "respondents": [
+          "Ông Nguyễn Văn T"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận hợp đồng chuyển nhượng quyền sử dụng phần đất 11.200m2 được thiết lập khoảng năm 1990 với ông T.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          52,
+          61
+        ],
+        [
+          92,
+          93
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          208,
+          217
+        ]
+      ],
+      "mapping": "Quyết định công nhận đúng giao dịch năm 1990, diện tích và chủ thể; không dùng sự im lặng mà tòa suy luận ở nhận định làm agreed_facts."
+    },
+    {
+      "request": {
+        "claimant": "Ông Bùi Văn H",
+        "respondents": [
+          "Ông Bùi Văn T1",
+          "Bà Hồng Kim H"
+        ],
+        "claim_type": "independent_claim",
+        "text": "Công nhận hợp đồng chuyển nhượng đất ngày 21/01/1996 giữa ông H và ông T1, bà H.",
+        "condition": null,
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          70,
+          77
+        ],
+        [
+          96,
+          98
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          218,
+          220
+        ]
+      ],
+      "mapping": "Ông H rút rõ tại phiên tòa, quyết định đình chỉ tương ứng; không coi là bác yêu cầu."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn T",
+        "respondents": [
+          "Ông Lê Thành B"
+        ],
+        "claim_type": "unknown",
+        "text": "Cho ông T chuộc lại phần đất đã chuyển nhượng.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          62,
+          69
+        ],
+        [
+          94,
+          95
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "no_separate_operative_ruling"
+      },
+      "decision": [],
+      "mapping": "Có đề nghị chuộc đất được duy trì, chưa rõ phản tố được thụ lý; quyết định không có phần tuyên riêng, không lấy nhận định bác lập luận để gán nhãn."
+    }
+  ],
+  "notes": [
+    "Ông H vừa là đại diện nguyên đơn vừa có yêu cầu riêng; giữ hai vai, không nhập lời H về giao dịch 1996 vào lời nguyên đơn B.",
+    "Giá đất giao dịch 1996 ghi 24 lượng/24 cây vàng; không tự sửa thành chỉ hoặc lấy định giá khác.",
+    "Không suy ra tất cả các bên thừa nhận tự nguyện chỉ vì tòa suy luận không phản đối; agreed_facts để [].",
+    "Nhà/cây trên đất chỉ được nói các bên thỏa thuận không yêu cầu trong nhận định; không tự thêm thỏa thuận hoặc mẫu vào input."
+  ]
+}

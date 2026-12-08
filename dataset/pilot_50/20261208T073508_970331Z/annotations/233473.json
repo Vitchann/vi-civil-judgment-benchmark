@@ -1,0 +1,223 @@
+{
+  "document_id": "233473",
+  "scope": "Sơ thẩm 18/2018/DS-ST Mường Ảng: góp vốn bằng quyền sử dụng đất; đọc 429 dòng.",
+  "sections": [
+    [
+      1,
+      94,
+      "header"
+    ],
+    [
+      95,
+      146,
+      "plaintiff_statement"
+    ],
+    [
+      147,
+      159,
+      "other"
+    ],
+    [
+      160,
+      165,
+      "plaintiff_statement"
+    ],
+    [
+      166,
+      180,
+      "prosecutor_opinion"
+    ],
+    [
+      181,
+      325,
+      "court_reasoning"
+    ],
+    [
+      326,
+      429,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "three_plaintiff_households_and_rep",
+      [
+        48,
+        75
+      ]
+    ],
+    [
+      "defendant",
+      [
+        76,
+        84
+      ]
+    ],
+    [
+      "related_bank",
+      [
+        85,
+        90
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Lò Thị K đại diện ba hộ",
+      [
+        95,
+        144
+      ]
+    ],
+    [
+      "Bà Lò Thị K tại phiên tòa",
+      [
+        160,
+        165
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [],
+  "e": [
+    [
+      "Ba hộ qua đại diện",
+      [
+        100,
+        110
+      ],
+      "content_described"
+    ],
+    [
+      "Ba hộ qua đại diện",
+      [
+        134,
+        141
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ba hộ ông Quàng Văn Đ, ông Lường Văn G, ông Lò Văn M qua bà Lò Thị K",
+        "respondents": [
+          "Công ty Cổ phần cà phê T M",
+          "Ngân hàng nông nghiệp và phát triển nông thôn Việt Nam chi nhánh huyện M"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu ba hợp đồng góp vốn đất của ba hộ với Công ty cà phê T M và hoàn trả đất, giấy chứng nhận đã góp vốn.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          100,
+          110
+        ],
+        [
+          131,
+          132
+        ],
+        [
+          142,
+          144
+        ],
+        [
+          160,
+          165
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          338,
+          341
+        ],
+        [
+          355,
+          390
+        ]
+      ],
+      "mapping": "Quyết định tuyên vô hiệu đúng phạm vi các hợp đồng, hoàn trả đất và giấy; ba hợp đồng góp vốn được giải quyết chung cùng hậu quả trong một mẫu."
+    },
+    {
+      "request": {
+        "claimant": "Ba hộ ông Quàng Văn Đ, ông Lường Văn G, ông Lò Văn M qua bà Lò Thị K",
+        "respondents": [
+          "Công ty Cổ phần cà phê T M",
+          "Ngân hàng nông nghiệp và phát triển nông thôn Việt Nam chi nhánh huyện M"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu phần hợp đồng thế chấp tài sản số 09/HĐTD ngày 09/11/2009 liên quan đất ba hộ.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          134,
+          137
+        ],
+        [
+          160,
+          165
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "contract_identifier_uncertain"
+      },
+      "decision": [
+        [
+          342,
+          345
+        ]
+      ],
+      "mapping": "Số loại hợp đồng HDTD khác HDTC; cần đối chiếu tài liệu để xác nhận cùng hợp đồng, chưa tự sửa mã và chốt nhãn."
+    },
+    {
+      "request": {
+        "claimant": "Ba hộ ông Quàng Văn Đ, ông Lường Văn G, ông Lò Văn M qua bà Lò Thị K",
+        "respondents": [
+          "Công ty Cổ phần cà phê T M",
+          "Ngân hàng nông nghiệp và phát triển nông thôn Việt Nam chi nhánh huyện M"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu phần hợp đồng thế chấp tài sản hình thành tương lai số 03/HĐTC ngày 06/01/2010 liên quan đất ba hộ.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          138,
+          141
+        ],
+        [
+          160,
+          165
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          346,
+          354
+        ]
+      ],
+      "mapping": "Quyết định tuyên vô hiệu đúng phạm vi các hợp đồng, hoàn trả đất và giấy; ba hợp đồng góp vốn được giải quyết chung cùng hậu quả trong một mẫu."
+    }
+  ],
+  "notes": [
+    "Không bổ sung diện tích/số sổ từng hộ chỉ có trong quyết định vào input.",
+    "Hợp đồng 09/HĐTD ở yêu cầu khác 09/HĐTC trong quyết định; giữ nguyên và ghi cờ.",
+    "Ngân hàng/công ty không có lời khai trước cutoff; không suy ra thừa nhận. Không tạo yêu cầu trả nợ của ngân hàng chỉ vì nhận định nêu quyền khởi kiện.",
+    "Nhận định L297 ghi 10 hộ khác 03 hộ; không sửa nguồn."
+  ]
+}

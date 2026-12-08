@@ -1,0 +1,187 @@
+{
+ "document_id": "813152",
+ "scope": "Sơ thẩm02/2021/DS-ST huyện ST Quảng Ngãi, vô hiệu chuyển nhượng đất rừng; đọc 507 dòng.",
+ "sections": [
+  [
+   1,
+   66,
+   "header"
+  ],
+  [
+   67,
+   147,
+   "plaintiff_statement"
+  ],
+  [
+   148,
+   166,
+   "other_statement"
+  ],
+  [
+   167,
+   170,
+   "other"
+  ],
+  [
+   171,
+   187,
+   "prosecutor_opinion"
+  ],
+  [
+   188,
+   429,
+   "court_reasoning"
+  ],
+  [
+   430,
+   507,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiffs_and_rep",
+   [
+    34,
+    49
+   ]
+  ],
+  [
+   "defendants_OCR_unclear",
+   [
+    50,
+    52
+   ]
+  ],
+  [
+   "related",
+   [
+    53,
+    65
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Đinh Văn R, bà Đinh Thị N qua đại diện",
+   [
+    67,
+    147
+   ]
+  ]
+ ],
+ "d": [],
+ "o": [
+  [
+   "Các thành viên hộ liên quan",
+   [
+    148,
+    153
+   ]
+  ],
+  [
+   "Người bảo vệ quyền nguyên đơn",
+   [
+    154,
+    166
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    71,
+    80
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn",
+   [
+    103,
+    130
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn",
+   [
+    142,
+    147
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Đinh Văn R và bà Đinh Thị N",
+    "respondents": [
+     "Bà Huỳnh Thị H (Lạc)",
+     "Anh Bùi Bá Đ",
+     "Bà Nguyễn Thị P"
+    ],
+    "claim_type": "main_claim",
+    "text": "Tuyên vô hiệu hợp đồng 16/7/2009 và 05/3/2016, giải quyết hậu quả hợp đồng vô hiệu.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     131,
+     141
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     444,
+     455
+    ]
+   ],
+   "mapping": "Tuyên vô hiệu toàn bộ hai hợp đồng, giải quyết hậu quả; giữ chung theo đề nghị và quyết định chung, không tạo phản tố bồi thường cho bị đơn không trình bày yêu cầu."
+  },
+  {
+   "request": {
+    "claimant": "Ông Đinh Văn R và bà Đinh Thị N",
+    "respondents": [
+     "Bà Huỳnh Thị H (Lạc)",
+     "Anh Bùi Bá Đ",
+     "Bà Nguyễn Thị P"
+    ],
+    "claim_type": "main_claim",
+    "text": "Nhận toàn bộ 249.632.500 đồng bồi thường theo Quyết định 2142 ngày 13/11/2018 và quyền sử dụng 9.056m² đất còn lại chưa thu hồi thửa 456 tờ 11.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     142,
+     147
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     460,
+     464
+    ]
+   ],
+   "mapping": "Quyết định ghi đúng tiền và diện tích còn lại; không tách cùng tuyến phục hồi tài sản thành từng khoản."
+  }
+ ],
+ "notes": [
+  "Tên bị đơn phần đầu OCR mất nhiều ký tự, danh tính rõ hơn trong nội dung; giữ raw và chỉ diễn giải tên có căn cứ từ lời nguyên đơn.",
+  "Không lấy sự vắng mặt thành thừa nhận; không đưa kết luận cưỡng ép/giả tạo của tòa làm dữ kiện.",
+  "Nguyên đơn nói nhận 50 triệu, còn 500 nghìn khoản vay; tòa buộc hoàn 50,5 triệu và bồi thường 36.344.400; không tự thêm các số này thành yêu cầu input.",
+  "Ngày hợp đồng 05/3/2016 có chỗ 06/3/2016 trong nhận định; không sửa. Việc không thay đổi yêu cầu chỉ kể L216 sau cutoff nên trạng thái unknown."
+ ]
+}

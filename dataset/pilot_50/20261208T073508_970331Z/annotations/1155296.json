@@ -1,0 +1,198 @@
+{
+  "document_id": "1155296",
+  "scope": "Sơ thẩm đất đai 184/2022/DS-ST Đức Hòa; đọc 431 dòng.",
+  "sections": [
+    [
+      1,
+      57,
+      "header"
+    ],
+    [
+      58,
+      124,
+      "plaintiff_statement"
+    ],
+    [
+      125,
+      143,
+      "defendant_statement"
+    ],
+    [
+      144,
+      200,
+      "other_statement"
+    ],
+    [
+      201,
+      224,
+      "prosecutor_opinion"
+    ],
+    [
+      225,
+      313,
+      "court_reasoning"
+    ],
+    [
+      314,
+      431,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_rep",
+      [
+        35,
+        39
+      ]
+    ],
+    [
+      "defendant",
+      [
+        40,
+        41
+      ]
+    ],
+    [
+      "related",
+      [
+        42,
+        56
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Văn C qua bà Đặng Thị Thành Đ",
+      [
+        58,
+        124
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn D",
+      [
+        125,
+        143
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Nguyễn Thị C1 qua bà Đ",
+      [
+        144,
+        149
+      ]
+    ],
+    [
+      "Bà Phạm Thị H",
+      [
+        150,
+        156
+      ]
+    ],
+    [
+      "Bà Phan Thị Ngh",
+      [
+        157,
+        193
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        63,
+        89
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        90,
+        104
+      ],
+      "content_described"
+    ],
+    [
+      "Bà Phan Thị Ngh",
+      [
+        159,
+        173
+      ],
+      "content_described"
+    ],
+    [
+      "Các đương sự",
+      [
+        194,
+        200
+      ],
+      "mentioned_only"
+    ]
+  ],
+  "a": [
+    [
+      "Các đương sự: chỉ đồng ý trích đo và định giá, không phải chủ quyền",
+      [
+        194,
+        200
+      ]
+    ],
+    [
+      "Bị đơn thừa nhận anh em ruột và nguồn gốc cha mẹ, khớp lời nguyên đơn",
+      [
+        127,
+        129
+      ]
+    ],
+    [
+      "Nguyên đơn về anh em và nguồn gốc cha mẹ",
+      [
+        60,
+        62
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn C qua bà Đặng Thị Thành Đ",
+        "respondents": [
+          "Ông Nguyễn Văn D"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả 426,7m² thửa 452, 226,6m² thửa 494 và bổ sung 2.333,4m² thửa 450 tờ 15; tháo dỡ các công trình đã liệt kê, trừ mái che mộ; giữ đất san lấp, hoàn và hỗ trợ tổng 37.250.826 đồng.",
+        "condition": "Không tháo mái che mộ; giữ hiện trạng san lấp và hỗ trợ tháo dỡ theo L119–124.",
+        "status": "modified"
+      },
+      "refs": [
+        [
+          105,
+          124
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          328,
+          383
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận toàn bộ đúng các diện tích, công trình trừ phần tự nguyện giữ và hỗ trợ tổng tiền; giữ một mẫu gồm trả đất và dỡ công trình đi kèm."
+    }
+  ],
+  "notes": [
+    "Khối lượng đất san lấp trước cutoff 86,5m³ khác nhận định/quyết định 85,6m³; không âm thầm sửa; tổng hỗ trợ không đổi.",
+    "Trước cutoff nói 17.250.826 đồng là đất san lấp; sau cutoff giải thích gồm cả mái che mộ. Ghi khác biệt phân bổ, không bổ sung cơ cấu chỉ xuất hiện sau cutoff.",
+    "Bị đơn chỉ chống yêu cầu, không có phản tố công nhận được ghi trước cutoff; không tạo thêm mẫu."
+  ]
+}

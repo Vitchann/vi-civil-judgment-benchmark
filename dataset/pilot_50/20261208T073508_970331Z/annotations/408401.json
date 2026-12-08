@@ -1,0 +1,230 @@
+{
+  "document_id": "408401",
+  "scope": "Sơ thẩm 11/2019/DS-ST Lâm Hà về chuyển nhượng đất; đọc 358 dòng.",
+  "sections": [
+    [
+      1,
+      65,
+      "header"
+    ],
+    [
+      66,
+      103,
+      "plaintiff_statement"
+    ],
+    [
+      104,
+      119,
+      "defendant_statement"
+    ],
+    [
+      120,
+      134,
+      "other_statement"
+    ],
+    [
+      135,
+      140,
+      "other"
+    ],
+    [
+      141,
+      152,
+      "other_statement"
+    ],
+    [
+      153,
+      161,
+      "prosecutor_opinion"
+    ],
+    [
+      162,
+      290,
+      "court_reasoning"
+    ],
+    [
+      291,
+      358,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_rep",
+      [
+        31,
+        35
+      ]
+    ],
+    [
+      "defendants_and_counsel",
+      [
+        36,
+        46
+      ]
+    ],
+    [
+      "related_successors",
+      [
+        47,
+        64
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà K'N qua chị K'T sinh 1992",
+      [
+        66,
+        103
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông B, bà T qua chị Lê Thị Yến V",
+      [
+        104,
+        119
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Các con kế thừa ông K'Sạc",
+      [
+        120,
+        134
+      ]
+    ],
+    [
+      "Các bên giữ ý kiến tại phiên tòa",
+      [
+        141,
+        142
+      ]
+    ],
+    [
+      "Luật sư nguyên đơn",
+      [
+        143,
+        148
+      ]
+    ],
+    [
+      "Luật sư bị đơn",
+      [
+        149,
+        152
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        70,
+        78
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        105,
+        112
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Nguyên đơn thừa nhận thanh toán đủ 250 triệu trong giao dịch đất, phạm vi khớp lời bị đơn",
+      [
+        70,
+        74
+      ]
+    ],
+    [
+      "Bị đơn thừa nhận cùng giao dịch và đã thanh toán đủ 250 triệu",
+      [
+        105,
+        112
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà K'N",
+        "respondents": [
+          "Ông Nguyễn Văn B",
+          "Bà Nguyễn Thị Thanh T"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu giấy bán đất 10/5/2014 (ngang 5m sâu 37m thửa 229 tờ 80), trả đất; nguyên đơn hoàn 250 triệu và tự nguyện hỗ trợ 50 triệu.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          95,
+          103
+        ],
+        [
+          141,
+          147
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          308,
+          323
+        ]
+      ],
+      "mapping": "Quyết định bác yêu cầu vô hiệu và hoàn trả, công nhận giao dịch. Không chia hỗ trợ tự nguyện thành yêu cầu bồi thường độc lập."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn B và bà Nguyễn Thị Thanh T",
+        "respondents": [
+          "Bà K'N"
+        ],
+        "claim_type": "unknown",
+        "text": "Duy trì, công nhận hiệu lực giấy chuyển nhượng ngày 10/5/2014.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          115,
+          119
+        ],
+        [
+          149,
+          152
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "formal_claim_status_uncertain"
+      },
+      "decision": [
+        [
+          311,
+          329
+        ]
+      ],
+      "mapping": "Có tuyên công nhận nhưng trước cutoff chỉ ghi đề nghị chống yêu cầu vô hiệu; chưa rõ thụ lý phản tố hay chỉ lập luận phòng vệ. Đề xuất yêu cầu ứng viên, chưa chốt đơn vị mẫu/nhãn."
+    }
+  ],
+  "notes": [
+    "Diện tích bị đơn ghi 135m² nhưng 5×37 không tương ứng; sau cutoff ghi 244,7m² gồm 157,6+87,1; không sửa hay điền các diện tích sau vào input.",
+    "Nhiều người cùng K'S hoặc K'T, phân biệt theo năm sinh/chủ thể nguồn; các con hỗ trợ mẹ không tạo sáu mẫu độc lập.",
+    "Agreed facts chỉ ghi cùng giao dịch, giá đã trả; không suy rộng các bên thống nhất trách nhiệm làm thủ tục hoặc giá trị đất định giá sau cutoff."
+  ]
+}

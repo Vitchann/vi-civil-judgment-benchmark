@@ -1,0 +1,263 @@
+{
+  "document_id": "1315969",
+  "scope": "Sơ thẩm đất đai 01/2023/DS-ST; đọc toàn văn 377 dòng.",
+  "sections": [
+    [
+      1,
+      63,
+      "header"
+    ],
+    [
+      64,
+      94,
+      "plaintiff_statement"
+    ],
+    [
+      95,
+      96,
+      "other"
+    ],
+    [
+      97,
+      112,
+      "other_statement"
+    ],
+    [
+      113,
+      119,
+      "other"
+    ],
+    [
+      120,
+      121,
+      "plaintiff_statement"
+    ],
+    [
+      122,
+      126,
+      "other"
+    ],
+    [
+      127,
+      144,
+      "prosecutor_opinion"
+    ],
+    [
+      145,
+      242,
+      "court_reasoning"
+    ],
+    [
+      243,
+      377,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        33,
+        36
+      ]
+    ],
+    [
+      "defendant",
+      [
+        37,
+        38
+      ]
+    ],
+    [
+      "related",
+      [
+        45,
+        62
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Phí Văn H đại diện bà Kiều Thị L",
+      [
+        64,
+        94
+      ]
+    ],
+    [
+      "Ông Phí Văn H",
+      [
+        120,
+        121
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [
+    [
+      "UBND huyện T qua đại diện",
+      [
+        97,
+        112
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        69,
+        79
+      ],
+      "content_described"
+    ],
+    [
+      "UBND huyện T",
+      [
+        103,
+        112
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Kiều Thị L",
+        "respondents": [
+          "Ông Đặng Duy C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận 2.000m² thuộc một phần thửa 102 tờ 02 cho bà L",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          86,
+          87
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "merits_scope_uncertain"
+      },
+      "decision": [
+        [
+          256,
+          261
+        ]
+      ],
+      "mapping": "Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần."
+    },
+    {
+      "request": {
+        "claimant": "Bà Kiều Thị L",
+        "respondents": [
+          "Ông Đặng Duy C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy một phần giấy Q 487264",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          88,
+          89
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "merits_scope_uncertain"
+      },
+      "decision": [
+        [
+          262,
+          265
+        ]
+      ],
+      "mapping": "Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần."
+    },
+    {
+      "request": {
+        "claimant": "Bà Kiều Thị L",
+        "respondents": [
+          "Ông Đặng Duy C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy một phần giấy CM 462672",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          90,
+          91
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "merits_scope_uncertain"
+      },
+      "decision": [
+        [
+          266,
+          269
+        ]
+      ],
+      "mapping": "Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần."
+    },
+    {
+      "request": {
+        "claimant": "Bà Kiều Thị L",
+        "respondents": [
+          "Ông Đặng Duy C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy một phần văn bản phân chia di sản chứng thực ngày 05/4/2018",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          92,
+          94
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "merits_scope_uncertain"
+      },
+      "decision": [
+        [
+          270,
+          274
+        ]
+      ],
+      "mapping": "Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần."
+    }
+  ],
+  "notes": [
+    "Tên Đặng Duy/Đặng Xuân/Đặng Văn Hạnh; C/Kiều; ngày giấy Q 487264 và CM 462672 không thống nhất. Giữ nguyên, chưa chuẩn hóa danh tính/ngày.",
+    "Diện tích 2.000m² trước VKS khác 1.859,2m² trong quyết định; không đưa kết quả đo chỉ xuất hiện sau cutoff vào input.",
+    "Không coi lời nguyên đơn kể các bên không tranh chấp ranh giới là xác nhận độc lập của tất cả các bên."
+  ]
+}

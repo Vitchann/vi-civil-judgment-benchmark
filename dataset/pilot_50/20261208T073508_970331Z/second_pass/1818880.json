@@ -1,0 +1,8 @@
+{
+ "document_id": "1818880",
+ "notes": [
+  "Lượt 2 (agent, không phải người): đối chiếu từng yêu cầu với dòng nguồn trích trong request.source_refs, đoạn quyết định và các dòng có từ yêu cầu/đề nghị chưa được ghi; số liệu chính trong request.text đã so với dòng nguồn.",
+  "R1 hủy đặt cọc hoàn 230 triệu; quyết định L195–199 chấp nhận một phần (200 triệu) nên partially_accepted.",
+  "Đây là bản thay cho 1838721 (quyết định phúc thẩm kháng cáo quá hạn)."
+ ]
+}

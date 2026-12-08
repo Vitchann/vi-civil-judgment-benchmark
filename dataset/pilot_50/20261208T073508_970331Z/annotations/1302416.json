@@ -1,0 +1,120 @@
+{
+  "document_id": "1302416",
+  "scope": "Bản thay 1310000: sơ thẩm đòi đất lấn 22,9m2 và tháo dỡ công trình, được quyết định về nội dung.",
+  "sections": [
+    [
+      1,
+      41,
+      "header"
+    ],
+    [
+      42,
+      63,
+      "plaintiff_statement"
+    ],
+    [
+      64,
+      66,
+      "other"
+    ],
+    [
+      67,
+      76,
+      "prosecutor_opinion"
+    ],
+    [
+      77,
+      135,
+      "court_reasoning"
+    ],
+    [
+      136,
+      194,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        32,
+        33
+      ]
+    ],
+    [
+      "defendants",
+      [
+        34,
+        37
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Lê Thị Ngọc Y",
+      [
+        42,
+        63
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [],
+  "e": [
+    [
+      "Bà Y",
+      [
+        44,
+        48
+      ],
+      "content_described"
+    ],
+    [
+      "Bà Y",
+      [
+        57,
+        59
+      ],
+      "mentioned_only"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Lê Thị Ngọc Y",
+        "respondents": [
+          "Ông Nguyễn Minh T",
+          "Bà Lê Thị N"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tháo dỡ công trình nhà, trả diện tích lấn 22,9m2 trong thửa 943 tờ bản đồ 60, giấy CĐ093479 của bà Y.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          59,
+          63
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          149,
+          163
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận đúng diện tích và giấy; phần cho ba tháng được ghi nhận riêng, chưa nêu trước VKS nên không thêm vào input."
+    }
+  ],
+  "notes": [
+    "Không có lời khai bị đơn trong phần được phép, không nhập lời được tòa thuật trong biên bản ở L113–L120 vào defendant_statements.",
+    "L114 ghi bà Y thừa nhận xây lấn dù bà Y là người kiện; có khả năng nhầm vai nhưng không tự sửa.",
+    "VKS có tên T1 thay T; quyết định tên T. Giữ nguồn, không tạo người mới từ lỗi ghi tên.",
+    "Thời hạn ba tháng chỉ xuất hiện từ VKS trở đi; ghi cutoff_request_mismatch về điều khoản thời hạn, không suy ra yêu cầu gốc có điều kiện này."
+  ]
+}

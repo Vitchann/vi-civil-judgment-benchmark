@@ -1,0 +1,246 @@
+﻿document_id,sample_id,category,detail,review_status,training_ready
+43569,43569_R02,null_label,"Có lời đề nghị nhưng chưa rõ là yêu cầu độc lập trong vụ này; quyết định không có phần tuyên riêng. Nhận định nói không yêu cầu giải quyết tại vụ này, không ép thành nhãn bác.",draft,False
+43569,,document_note,"Bị đơn và nhân chứng không có lời khai; không coi vắng mặt là thừa nhận, agreed_facts để [].",draft,False
+43569,,document_note,"Nguồn trước VKS ghi mẹ bà M là Ngô Thị C, nhận định L136 lại Nguyễn Thị C; không sửa tên hoặc lấy nhận định thay lời khai.",draft,False
+43569,,document_note,"L108–L109 trộn phần tiếp lời VKS với kết luận phù hợp nhận định, loại toàn bộ khỏi input.",draft,False
+43569,,document_note,"L181–L190 nói không yêu cầu xử lý hậu quả vô hiệu nhưng đồng thời chấp nhận đòi 340 triệu; giữ cách tuyên, chưa diễn giải bản chất hoàn trả thành kết luận pháp lý khác.",draft,False
+124369,124369_R01,null_label,"Quyết định chấp nhận, hủy hợp đồng và buộc hoàn đủ tiền, nhưng buộc giao đất lại không nêu điều kiện trả đủ trước. Giữ null cho mẫu gộp có điều kiện để người rà soát xác định phạm vi, không bỏ điều kiện khỏi input.",draft,False
+124369,124369_R02,null_label,Phần tuyên hướng ông M liên hệ Chi cục THA thay vì buộc C giao trực tiếp cho M. Không chuyển việc hướng dẫn giải quyết sang not_accepted; chưa xác nhận thủ tục yêu cầu độc lập.,draft,False
+124369,,document_note,"L58–L61, L73–L82 và L93–L106 kể vụ ngân hàng đã được giải quyết, kê biên và kết quả đấu giá: giữ nguồn nhưng không đưa các khối này vào input.",draft,False
+124369,,document_note,"Trước VKS lúc đầu nói giá 850 triệu, cuối khối L121–L123 lại ghi giá 750 triệu; không sửa hoặc tự chọn con số giá giao dịch. Khoản đòi hoàn 750 triệu nhất quán.",draft,False
+124369,,document_note,"Nguồn dùng 30.160m2 và số đo 30.791,9m2; giữ đúng mô tả và sự thống nhất đo đạc, không tự suy toàn bộ ranh giới tương đương.",draft,False
+124369,,document_note,"Xin trả dần của C1/D là phương án thực hiện nghĩa vụ, chưa có phản tố riêng; không tự sinh mẫu phản tố.",draft,False
+195009,,document_note,"L253–L254 đình chỉ 28,5m2, nhưng phần trước VKS chỉ nêu đòi 121,5m2, không nêu yêu cầu ban đầu 150m2/rút 28,5m2. Ghi quyết định chưa có yêu cầu đối ứng trong cutoff; không tạo mẫu từ nhận định L220–L225.",draft,False
+195009,,document_note,"Lời nguyên đơn nói bà T cất nhà, bị đơn nói đất trống; giữ mâu thuẫn, không dùng nhận định chọn bên đúng.",draft,False
+195009,,document_note,Các nhân chứng và đánh giá không cung cấp thêm tài liệu chỉ xuất hiện trong nhận định L181–L193; không đưa vào input.,draft,False
+195009,,document_note,"Lời nguyên đơn được thuật theo đơn, chưa ghi rõ duy trì tại phiên tòa trong phần trước VKS; status để unknown. Hai mục agreed_facts dẫn hai lời đơn giá, chỉ xác nhận phạm vi đơn giá, không thừa nhận quyền đòi đất.",draft,False
+333617,333617_R02,null_label,"Quyết định đình chỉ sau rút phần tiền thuê; số tiền chỉ nêu trong phần tuyên, không điền ngược vào request.",draft,False
+333617,,document_note,"Nhận định L94–L97 ghi tiền thuê 7.800.000 đồng, quyết định L162–L164 ghi 15.600.000 đồng. Không tự sửa; phần trước VKS chưa nêu tổng tiền.",draft,False
+333617,,document_note,Nhận định L103 có ngày hợp đồng 25/3/2008 khác 17/02/2008 trong lời và quyết định; giữ cờ.,draft,False
+333617,,document_note,"Chỉ có tên nhân chứng Lê Thanh H ở đầu bản, nội dung xác nhận của ông chỉ xuất hiện trong nhận định; other_statements và agreed_facts để [].",draft,False
+474640,,document_note,"L85–L86 kể kết quả cưỡng chế giao đất trước đó, được giữ ngoài input; các bản án năm 2008 chỉ được kể trong VKS/nhận định, không thêm vào evidence.",draft,False
+474640,,document_note,"Bà X và bà T không cung cấp ý kiến, không tạo lời khai của họ hoặc suy ra thừa nhận chung.",draft,False
+474640,,document_note,Tòa tuyên sở hữu cây ở L207–L209 nhưng trước cutoff không có yêu cầu riêng về cây; không tự tạo mẫu.,draft,False
+474640,,document_note,"Tên đại diện có chỗ viết H, có chỗ Hùng; giữ nguồn, chưa chuẩn hóa danh tính.",draft,False
+621169,,document_note,Nguồn có tên mẹ bà L bị mất ký tự và nhiều lỗi OCR; không phục dựng tên từ nhận định.,draft,False
+621169,,document_note,Không thêm kết quả xác minh địa phương/giấy khác ở L155–L188 vào input; đây là tài liệu chỉ được thuật trong nhận định.,draft,False
+621169,,document_note,"Đầu lời P dùng cùng số CH04921/LT cho hai diện tích, danh mục L76 lại có CH06783/LT; giữ bất nhất số giấy và không tự sửa.",draft,False
+621169,,document_note,Bị đơn nói rõ không có phản tố; phản đối đòi lối đi không tạo mẫu phản tố.,draft,False
+734721,,document_note,Số thửa và tờ bản đồ trong lời trước VKS bị khuyết; không điền 21/02 từ nhận định.,draft,False
+734721,,document_note,"L62 ghi từ 2002 đến nay gần 10 năm dù bản án năm 2021; giữ bất nhất, không sửa OCR.",draft,False
+734721,,document_note,L31 và L134–L138 có mốc quyết định hoãn/ngày xét xử không khớp nhau; không sửa theo suy đoán.,draft,False
+734721,,document_note,"Bà H không có ý kiến, không suy ra cùng thừa nhận yêu cầu; agreed_facts để [].",draft,False
+867264,867264_R02,null_label,"Ông H rút rõ tại phiên tòa, quyết định đình chỉ tương ứng; không coi là bác yêu cầu.",draft,False
+867264,867264_R03,null_label,"Có đề nghị chuộc đất được duy trì, chưa rõ phản tố được thụ lý; quyết định không có phần tuyên riêng, không lấy nhận định bác lập luận để gán nhãn.",draft,False
+867264,,document_note,"Ông H vừa là đại diện nguyên đơn vừa có yêu cầu riêng; giữ hai vai, không nhập lời H về giao dịch 1996 vào lời nguyên đơn B.",draft,False
+867264,,document_note,Giá đất giao dịch 1996 ghi 24 lượng/24 cây vàng; không tự sửa thành chỉ hoặc lấy định giá khác.,draft,False
+867264,,document_note,Không suy ra tất cả các bên thừa nhận tự nguyện chỉ vì tòa suy luận không phản đối; agreed_facts để [].,draft,False
+867264,,document_note,Nhà/cây trên đất chỉ được nói các bên thỏa thuận không yêu cầu trong nhận định; không tự thêm thỏa thuận hoặc mẫu vào input.,draft,False
+1074240,,document_note,"Trước VKS chỉ ghi yêu cầu theo diện tích đo, không nêu 3.519,5m2; giữ thiếu con số này trong input.",draft,False
+1074240,,document_note,"Ngày tờ sang nhượng trước VKS là 21/9/2000, nhận định có chỗ 25/10/2000; quyết định không ghi ngày. Ghép theo cùng giao dịch/các bên nhưng giữ cờ ngày cần đối chiếu.",draft,False
+1074240,,document_note,Bà K đồng ý lời L; không suy ra cùng thừa nhận mọi thông tin số đo chỉ được tòa nhắc trong nhận định.,draft,False
+1074240,,document_note,Hai mục số diện tích/loại đất trước và sau khác nhau; không sửa hoặc bổ sung từ quyết định.,draft,False
+1205168,,document_note,"Bị đơn không có bản tự khai hay phản đối thực chất được thuật, không suy từ vắng mặt thành thừa nhận; agreed_facts để [].",draft,False
+1205168,,document_note,"Các điều luật trong lời nguyên đơn là lập luận của nguyên đơn, không bổ sung hoặc kiểm chứng thành kiến thức luật mới.",draft,False
+1205168,,document_note,"Lời nguyên đơn được thuật theo đơn/quá trình giải quyết, chưa xác định rõ xác nhận duy trì tại phiên tòa trước cutoff; status để unknown.",draft,False
+1205168,,document_note,Các lỗi font/OCR trong nguồn được giữ nguyên.,draft,False
+1302416,,document_note,"Không có lời khai bị đơn trong phần được phép, không nhập lời được tòa thuật trong biên bản ở L113–L120 vào defendant_statements.",draft,False
+1302416,,document_note,L114 ghi bà Y thừa nhận xây lấn dù bà Y là người kiện; có khả năng nhầm vai nhưng không tự sửa.,draft,False
+1302416,,document_note,"VKS có tên T1 thay T; quyết định tên T. Giữ nguồn, không tạo người mới từ lỗi ghi tên.",draft,False
+1302416,,document_note,"Thời hạn ba tháng chỉ xuất hiện từ VKS trở đi; ghi cutoff_request_mismatch về điều khoản thời hạn, không suy ra yêu cầu gốc có điều kiện này.",draft,False
+1660993,,document_note,"Số đo 112m2, thửa 986/tờ 07 chỉ xuất hiện sau cutoff; không thêm vào request/evidence.",draft,False
+1660993,,document_note,"VKS và nhận định nói R tự nguyện hỗ trợ tiền và lưu cư, trái với lời trước VKS không hoàn tiền. Gắn cutoff_request_mismatch về điều khoản hỗ trợ; không tự sửa lời R ở input.",draft,False
+1660993,,document_note,"Đầu bản là bà Lê Thị Th, L77 lại ghi Nguyễn Thị Th; không chuẩn hóa tên từ suy đoán hoặc tạo lời khai khi nguồn ghi không có ý kiến.",draft,False
+1660993,,document_note,"Bị đơn nói rõ không phản tố tiền san lấp. Giá 3+11+13 triệu là lời bị đơn, không coi là yêu cầu bồi thường hoặc chứng cứ đã chứng minh.",draft,False
+1818880,,document_note,"Nguyên đơn xin hủy, quyết định tuyên vô hiệu; giữ khác biệt thuật ngữ trong input/đáp án, chưa diễn giải hai căn cứ pháp lý là đồng nhất.",draft,False
+1818880,,document_note,"Số tờ trước VKS 47, nhận định có số 48 và thửa 983; không sửa theo nhận định.",draft,False
+1818880,,document_note,Không đưa đánh giá khoản 30 triệu thiếu chứng cứ ở L160–L165 vào evidence; không suy ra nguyên đơn không có chứng cứ trong hồ sơ từ lời tòa.,draft,False
+1818880,,document_note,"Chỉ có tên mẹ vợ làm chứng, không có lời khai; other_statements để []. Các đoạn yêu cầu án phí/chi phí tố tụng không đưa vào input.",draft,False
+67425,67425_R01,null_label,"Quyết định buộc trả 877,6m2, trong khi input chỉ mô tả khoảng 451m2 và không có số trích đo mới cho L trước VKS. Chưa chắc phạm vi diện tích được quyết định là đúng đơn vị yêu cầu tại cutoff.",draft,False
+67425,67425_R03,null_label,"Quyết định công nhận thỏa thuận 63m2 và buộc trả hai khoảnh còn lại. Giữ nhãn null cho mẫu có cả tuyến thỏa thuận và giải quyết nội dung, cần rà đơn vị tách/gộp.",draft,False
+67425,67425_R04,null_label,"Quyết định nói không chấp nhận, nhận định L218–L224 xác định vượt phạm vi khởi kiện ban đầu; giữ disposition thủ tục thay vì tự coi là bác về nội dung.",draft,False
+67425,,document_note,"M nói sẵn sàng đổi đất nếu Đ đồng ý là đề xuất thỏa thuận có điều kiện, không tự coi là phản tố hoặc một việc đã thỏa thuận xong.",draft,False
+67425,,document_note,Anh C thay đổi từ đồng ý trả toàn bộ tại hòa giải sang chỉ 63m2 tại phiên tòa; giữ cả lịch sử và ý kiến cuối.,draft,False
+67425,,document_note,"Các nhân chứng chỉ có tên trong phần đầu, không có lời khai trước VKS; other_statements để [].",draft,False
+67425,,document_note,Số diện tích ban đầu/đo đạc nhiều lần khác nhau; không bổ sung số đo mới từ nhận định vào input hoặc âm thầm chuẩn hóa.,draft,False
+276513,276513_R01,null_label,"Quyết định công nhận thửa với 589,8m2, trong khi yêu cầu trước VKS 513,2m2. Đầu vào có đồng ý bản vẽ nhưng không nêu số đo 589,8m2; giữ nhãn null để rà quan hệ phạm vi.",draft,False
+276513,,document_note,"Yêu cầu 513,2m2 nhưng quyết định công nhận 589,8m2; không sửa yêu cầu bằng số đo chỉ được tuyên cuối.",draft,False
+276513,,document_note,Số giấy có các dạng W730xx/W730xxx/W7306 xx; thửa/tờ bị ẩn xx/yy. Không tạo số thật hoặc suy các ký hiệu hoàn toàn tương đương.,draft,False
+276513,,document_note,UBND thuật ngày đề nghị cấp 11/8/2007 rồi tờ trình năm 2002/cấp năm 2003; giữ bất nhất thời gian.,draft,False
+276513,,document_note,Đồng ý giao dịch/đơn giá không biến quan điểm UBND về tính đúng pháp luật thành agreed_facts. Chưa có xác nhận duy trì tại phiên tòa trong phần lời đầu nên status unknown.,draft,False
+441681,441681_R01,null_label,Quyết định tuyên vô hiệu đúng giấy/ngày nhưng ghi Phạm Văn Đ thay Phạm Duy Đ; chưa tự đồng nhất tên người. Giữ null do đối tượng giao dịch cần xác nhận.,draft,False
+441681,,document_note,"Đầu bản/lời người liên quan dùng Phạm Duy Đ, quyết định L310 dùng Phạm Văn Đ. Cần đối chiếu bản gốc, không sửa tên để gán nhãn.",draft,False
+441681,,document_note,"Yêu cầu bà mẹ ủng hộ quyền của N là ý kiến cùng yêu cầu, không tạo mẫu độc lập quyền của mẹ.",draft,False
+441681,,document_note,"Không bổ sung đánh giá pháp lý, diện tích 161,8m2 hoặc công văn tạm dừng cấp giấy chỉ được nêu trong nhận định.",draft,False
+441681,,document_note,"Người liên quan cho rằng N ký nhận một lần trả tiền, N nói không biết giao dịch; giữ bất đồng, không suy ra N đồng ý chuyển nhượng.",draft,False
+568465,568465_R02,null_label,"Đề xuất mua lại bị nguyên đơn phản đối trước VKS, phần tuyên không giải quyết riêng; chưa rõ là yêu cầu tố tụng hay đề xuất thỏa thuận, không ghi thành phản tố bị bác.",draft,False
+568465,,document_note,"Một số dòng lời bị đơn ghi ông U,bà Thủy thay cho U,L; giữ tên gốc trong quote, không âm thầm thay người.",draft,False
+568465,,document_note,"Trích lục khai tử/nhận định về hàng thừa kế chỉ ở nhận định, không đưa vào input như căn cứ pháp lý đã xác lập.",draft,False
+568465,,document_note,Nhận định có ngày 29/02/2019 không hợp lịch; giữ cờ chứ không sửa mốc thời gian.,draft,False
+568465,,document_note,"Luật sư cho rằng bà H có toàn quyền định đoạt là lập luận bảo vệ, không đưa vào agreed_facts.",draft,False
+710369,710369_R01,null_label,"Quyết định đình chỉ đúng yêu cầu đã rút, không gán bác về nội dung.",draft,False
+710369,,document_note,Các con ông Hòe là người kế thừa bị đơn theo đầu bản; không hoán họ sang vai nguyên đơn chỉ vì đồng ý lời Quyền.,draft,False
+710369,,document_note,"VKS L127 có chỗ ghi hợp đồng 1991 giữa Quyền và Lý thay Hòe; lời VKS giữ riêng, không sửa input theo VKS.",draft,False
+710369,,document_note,Nguồn có lịch sử đơn năm 2012 và xét xử năm 2020 nhưng trước cutoff không kể kết quả xét xử cũ; không tự điền diễn biến tố tụng.,draft,False
+710369,,document_note,"Nhân chứng Nguyễn Công Nha và nội dung giấy/biên bản 1997 chỉ được nói trong nhận định, không bổ sung lời nhân chứng vào input.",draft,False
+920656,920656_R01,null_label,"Quyết định công nhận cùng tài sản/các bên nhưng L239 ghi hợp đồng 04/01/2012, lời trước cutoff là 04/01/2019; chưa tự sửa năm để xác nhận nhãn.",draft,False
+920656,920656_R02,null_label,"Tòa có kiến nghị đúng giấy nhưng đây là kiến nghị hành chính, chưa quy thành nhãn chấp nhận yêu cầu nội dung độc lập; giữ disposition riêng.",draft,False
+920656,,document_note,Hai bên mô tả hướng hỗ trợ 5 triệu ngược nhau; không coi khoản này là sự kiện cùng thừa nhận.,draft,False
+920656,,document_note,Ngày hợp đồng trong quyết định khác năm trước VKS; giữ cờ.,draft,False
+920656,,document_note,"Đơn giá, diện tích đo 23,6m2 và điều kiện tách thửa chỉ nêu từ nhận định; không thêm vào input.",draft,False
+1097553,1097553_R02,null_label,"Phần tuyên đình chỉ đúng hai người và 7,6m2; không gán not_accepted.",draft,False
+1097553,,document_note,"Số hiệu 138/2021, ngày đầu 02-11-2022 và ngày mở phiên tòa 02/12/2022 không thống nhất; giữ nguyên metadata nguồn chưa xác nhận.",draft,False
+1097553,,document_note,"Người kế thừa A là vai người liên quan, không tự biến họ thành nguyên đơn hay gọi đó là phản tố.",draft,False
+1097553,,document_note,"Số đo cạnh Bắc VKS 68,2m và phần tuyên 69,27m khác; không đưa số đo quyết định vào input.",draft,False
+1097553,,document_note,"Trước VKS ghi sửa yêu cầu 226m2, số ban đầu 246,62m2 chỉ kể trong nhận định; không nhập số cũ từ phần tòa vào lịch sử input.",draft,False
+1209825,1209825_R01,null_label,"Quyết định bác toàn bộ và công nhận hợp đồng có hiệu lực nhưng cùng phần tuyên ghi 152,2m2 khi bác và 152,4m2 khi công nhận. Giữ null để rà sự tương ứng; không sửa số đo hoặc tách hậu quả phụ thuộc thành mẫu độc lập.",draft,False
+1209825,,document_note,"Phần tuyên có hai diện tích 152,2/152,4m2; ghi nhãn dự kiến chưa chốt dù câu bác yêu cầu rõ.",draft,False
+1209825,,document_note,Hai bên không thống nhất việc được giải thích khi ký và bản chất tặng cho/chuyển nhượng. Thừa nhận hiện trạng không bao gồm thừa nhận hợp đồng hợp pháp.,draft,False
+1209825,,document_note,Không chuyển lập luận luật sư về người cao tuổi/thị giác thành kết luận lừa dối đã chứng minh.,draft,False
+1209825,,document_note,"Nhận định gọi nguyên đơn Cao Tú Q ở L243 khác Liêu Tú Q, không sửa tên trong nguồn.",draft,False
+1315969,1315969_R01,null_label,"Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần.",draft,False
+1315969,1315969_R02,null_label,"Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần.",draft,False
+1315969,1315969_R03,null_label,"Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần.",draft,False
+1315969,1315969_R04,null_label,"Tuyên chấp nhận nhưng phạm vi đất quyết định 1.859,2m² khác 2.000m² trong yêu cầu; các tên/ngày giấy cũng bất nhất. Cần người đối chiếu phạm vi, chưa tự đổi thành chấp nhận toàn bộ hoặc một phần.",draft,False
+1315969,,document_note,"Tên Đặng Duy/Đặng Xuân/Đặng Văn Hạnh; C/Kiều; ngày giấy Q 487264 và CM 462672 không thống nhất. Giữ nguyên, chưa chuẩn hóa danh tính/ngày.",draft,False
+1315969,,document_note,"Diện tích 2.000m² trước VKS khác 1.859,2m² trong quyết định; không đưa kết quả đo chỉ xuất hiện sau cutoff vào input.",draft,False
+1315969,,document_note,Không coi lời nguyên đơn kể các bên không tranh chấp ranh giới là xác nhận độc lập của tất cả các bên.,draft,False
+1403024,,document_note,Ngày hợp đồng nguyên đơn 25/10/2022 khác lời bà H và quyết định 25/01/2022; không âm thầm sửa.,draft,False
+1403024,,document_note,"Danh mục chứng cứ L104–111 nằm sau VKS nhưng chưa vào nhận định, không xác định người cung cấp; cách ly mixed_unknown, không đưa input.",draft,False
+1403024,,document_note,Không suy ra bị đơn thừa nhận từ việc vắng mặt; agreed_facts=[]; không thêm lãi thi hành án vào yêu cầu.,draft,False
+1403024,,document_note,L203 ghi Bùi Hoàng L2 khác Bùi Hưng L2; thửa 88/98 tờ 03 ở danh mục khác 88/89 tờ 05 trong lời nguyên đơn.,draft,False
+1555809,1555809_R02,null_label,"Tuyên hủy một phần theo phương án nguyên đơn tự nguyện, không tuyên riêng bác hay chấp nhận toàn bộ phản tố hủy giấy. Chưa rõ phạm vi yêu cầu cuối cùng của R; để null.",draft,False
+1555809,,document_note,"L102 giữ nguyên đơn khởi kiện nhưng L75–77 và luật sư L114–118 xác nhận phương án trả giá trị; giữ lịch sử thay đổi, không suy ra duy trì tháo dỡ.",draft,False
+1555809,,document_note,"Thừa nhận diện tích 107,1m² chỉ kể trong nhận định L152–163; không đưa agreed_facts hoặc giá cụ thể từ đó vào input.",draft,False
+1555809,,document_note,Không có lời bà Trà Thị D/UBND thực sự trước cutoff; không biến danh sách người tham gia thành lời khai.,draft,False
+1555809,,document_note,Quyết định thêm nghĩa vụ liên đới bà D; không suy ngược rằng nguyên đơn trước cutoff đã yêu cầu bà D.,draft,False
+1705376,1705376_R02,null_label,Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng.,draft,False
+1705376,1705376_R03,null_label,Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng.,draft,False
+1705376,1705376_R04,null_label,Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng.,draft,False
+1705376,1705376_R05,null_label,Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng.,draft,False
+1705376,,document_note,"Việc rút một phần yêu cầu của bà C chỉ xuất hiện từ VKS/nhận định; input giữ 3.858,3m² và duy trì theo L137. Chưa xác định yêu cầu cuối trong phạm vi input.",draft,False
+1705376,,document_note,"Diện tích đình chỉ 2.203,6m² ở nhận định khác 2.538,1m² ở quyết định; không tạo mẫu rút yêu cầu không có nguồn trước cutoff.",draft,False
+1705376,,document_note,Diện tích cả ba yêu cầu độc lập trước VKS khác diện tích tuyên; không suy ra mọi phần giảm đều do rút hay bác.,draft,False
+1705376,,document_note,Ngày đơn xin cấp giấy 21/6/2024 trong ý kiến UBND nhưng giấy cấp 19/8/2004; giữ bất nhất. Thừa nhận chung chỉ kể trong nhận định nên agreed_facts=[].,draft,False
+1906864,1906864_R03,null_label,"Quyết định chỉ kiến nghị UBND thu hồi giấy, không trực tiếp tuyên hủy như phản tố. Không tự quy đổi thành accepted.",draft,False
+1906864,,document_note,Nguyễn Văn S/Sang; hai bà Nguyễn Thị T khác năm sinh; không hợp nhất nhầm.,draft,False
+1906864,,document_note,"Yêu cầu hủy giấy được giải quyết bằng kiến nghị UBND thu hồi; cần người xác nhận cách biểu diễn nhãn, không gộp vào mẫu công nhận đất.",draft,False
+1906864,,document_note,Không đưa ý kiến UBND chỉ xuất hiện trong VKS/nhận định vào input. VKS đề nghị chấp nhận nguyên đơn nhưng quyết định bác; nhãn theo quyết định.,draft,False
+1906864,,document_note,Nguyên đơn nói ký công chứng với ông M ở L89 nhưng nguồn gốc nhận từ ông B; giữ nguyên bất nhất.,draft,False
+233473,233473_R02,null_label,"Số loại hợp đồng HDTD khác HDTC; cần đối chiếu tài liệu để xác nhận cùng hợp đồng, chưa tự sửa mã và chốt nhãn.",draft,False
+233473,,document_note,Không bổ sung diện tích/số sổ từng hộ chỉ có trong quyết định vào input.,draft,False
+233473,,document_note,Hợp đồng 09/HĐTD ở yêu cầu khác 09/HĐTC trong quyết định; giữ nguyên và ghi cờ.,draft,False
+233473,,document_note,Ngân hàng/công ty không có lời khai trước cutoff; không suy ra thừa nhận. Không tạo yêu cầu trả nợ của ngân hàng chỉ vì nhận định nêu quyền khởi kiện.,draft,False
+233473,,document_note,Nhận định L297 ghi 10 hộ khác 03 hộ; không sửa nguồn.,draft,False
+408401,408401_R02,null_label,"Có tuyên công nhận nhưng trước cutoff chỉ ghi đề nghị chống yêu cầu vô hiệu; chưa rõ thụ lý phản tố hay chỉ lập luận phòng vệ. Đề xuất yêu cầu ứng viên, chưa chốt đơn vị mẫu/nhãn.",draft,False
+408401,,document_note,"Diện tích bị đơn ghi 135m² nhưng 5×37 không tương ứng; sau cutoff ghi 244,7m² gồm 157,6+87,1; không sửa hay điền các diện tích sau vào input.",draft,False
+408401,,document_note,"Nhiều người cùng K'S hoặc K'T, phân biệt theo năm sinh/chủ thể nguồn; các con hỗ trợ mẹ không tạo sáu mẫu độc lập.",draft,False
+408401,,document_note,"Agreed facts chỉ ghi cùng giao dịch, giá đã trả; không suy rộng các bên thống nhất trách nhiệm làm thủ tục hoặc giá trị đất định giá sau cutoff.",draft,False
+477520,,document_note,Nguyên đơn ban đầu kể mua bán miệng rồi nêu giấy 19/4/1993; ông K phủ nhận chữ ký nhưng kết luận giám định cùng người ký. Không tự kết luận giả mạo hoặc hợp pháp từ một bên.,draft,False
+477520,,document_note,Đề nghị công nhận giá trị hợp đồng là lập luận để đòi đất trong nguồn trước cutoff; không tự tạo thêm mẫu độc lập chỉ dựa nhận định L239.,draft,False
+477520,,document_note,"Cao Văn K/Cao Xuân K, tên Kiếu trong kết quả giám định: giữ nguyên, cần đối chiếu danh tính.",draft,False
+477520,,document_note,"Hạt quản lý đường chỉ là tên nhân chứng, không có nội dung lời khai trước cutoff.",draft,False
+658768,658768_R03,null_label,"Chỉ kiến nghị UBND thu hồi/cấp lại; khác cách thức điều chỉnh được yêu cầu và ngày giấy bất nhất, chưa quy đổi nhãn.",draft,False
+658768,,document_note,"L33 gọi người kế thừa bị đơn dù L31 là nguyên đơn; giữ vai theo toàn bộ ngữ cảnh, ghi lỗi nguồn.",draft,False
+658768,,document_note,Giấy số 22006 ngày 17/5/1997 trong phản tố khác 0022006/QSDĐ/VK ngày 27/5/1997 khi các bên thống nhất; không tự sửa.,draft,False
+658768,,document_note,"Các lời tặng cho 117m²/130m² không thay thế diện tích tranh chấp 96,2m² hiện tại.",draft,False
+658768,,document_note,"Điều chỉnh giấy chỉ được tuyên dưới dạng kiến nghị thu hồi/cấp lại, cần rà soát nhãn riêng; không đưa giấy mới thu thập lúc nghị án vào input.",draft,False
+851105,,document_note,"Bản có phụ lục sơ đồ và quyết định sửa chữa 14/10/2021; đều giữ nguồn, không đưa vào input. Sửa chữa không thay kết quả nội dung.",draft,False
+851105,,document_note,"L138 ghi 74.000.0000đ khác phép tính 37×2 triệu và các dòng khác 74.000.000; giữ nguyên, chưa sửa OCR.",draft,False
+851105,,document_note,"Bị đơn nói không lấn, chỉ giao đất sai vị trí; không coi đó là thừa nhận lấn chiếm. Không lấy lời cán bộ và các hộ chỉ kể trong nhận định vào other_statements.",draft,False
+1030001,1030001_R02,null_label,Tuyên chấp nhận công nhận đất nhưng một số chiều cạnh khác đề nghị chỉ được kể ở nhận định; cần đối chiếu phạm vi yêu cầu cuối trước khi chọn accepted/partially_accepted.,draft,False
+1030001,,document_note,"Yêu cầu ban đầu nêu 20m² S3+S6 nhưng phần đòi đất cụ thể 5m² S6 và 11m² S5; giữ yêu cầu cụ thể, không tách từng câu.",draft,False
+1030001,,document_note,"Độ dài ranh trong nhận định 25,1m khác quyết định 31,3m. Không sửa.",draft,False
+1030001,,document_note,Số đo chi tiết mà nguyên đơn được kể là đã yêu cầu chỉ xuất hiện trong nhận định L290–298; không đưa về input để suy nhãn partial.,draft,False
+1030001,,document_note,"Lời ông Đỗ Văn Cơ chỉ là tên nhân chứng, không có lời khai trước cutoff; agreed_facts không lấy từ nhận định. Chi phí tố tụng tách khỏi input.",draft,False
+1155296,,document_note,"Khối lượng đất san lấp trước cutoff 86,5m³ khác nhận định/quyết định 85,6m³; không âm thầm sửa; tổng hỗ trợ không đổi.",draft,False
+1155296,,document_note,"Trước cutoff nói 17.250.826 đồng là đất san lấp; sau cutoff giải thích gồm cả mái che mộ. Ghi khác biệt phân bổ, không bổ sung cơ cấu chỉ xuất hiện sau cutoff.",draft,False
+1155296,,document_note,"Bị đơn chỉ chống yêu cầu, không có phản tố công nhận được ghi trước cutoff; không tạo thêm mẫu.",draft,False
+1310801,,document_note,"Đề nghị bị đơn bán 120 triệu chỉ là thỏa thuận riêng có điều kiện, chưa có phản tố đòi 120 triệu; không tạo mẫu nội dung riêng.",draft,False
+1310801,,document_note,Các ông C/C1 cùng vợ đồng ý chừa đất và ủng hộ lối đi; không tự tạo bốn yêu cầu độc lập khi không thấy thụ lý/đáp án riêng.,draft,False
+1310801,,document_note,L197 ghi giá 350.000.00 đồng khác 300 triệu đã trả +50 triệu còn lại; giữ nguyên lỗi nguồn.,draft,False
+1310801,,document_note,"L347 gọi bà T thay T3. Không đưa diện tích phần chừa 171,7m² và các khoản tài sản chỉ xuất hiện sau cutoff vào input.",draft,False
+1368464,1368464_R02,null_label,"Nguyên đơn rút rõ trước VKS; quyết định đình chỉ, không phải not_accepted.",draft,False
+1368464,,document_note,"L153 cùng câu rút yêu cầu và chi phí tố tụng: chỉ diễn giải trạng thái rút trong request, không chép khoản chi phí vào input.",draft,False
+1368464,,document_note,Tên nhiều người làm chứng/UBND chỉ có danh sách trước cutoff; nội dung được kể sau cutoff không đưa vào other_statements.,draft,False
+1368464,,document_note,"Ông B chấp nhận trả một phần nếu thẩm định thấy lấn nhiều là thỏa thuận riêng có điều kiện, không suy ra thừa nhận toàn bộ 110,5m² hoặc tạo phản tố.",draft,False
+1368464,,document_note,"Giữ hai phần đường lung trong cùng yêu cầu khôi phục đường chung, ghi rõ người chịu từng phần.",draft,False
+1480161,1480161_R01,null_label,"Tuyên chấp nhận nhưng diện tích 152,3m² và thêm bà S khác phạm vi yêu cầu đầu vào 150m² đối với hai vợ chồng; cần rà soát.",draft,False
+1480161,1480161_R03,null_label,"Chỉ có đề nghị dự phòng của luật sư, chưa rõ phản tố; phần quyết định không tuyên riêng, không suy nhãn từ nhận định.",draft,False
+1480161,,document_note,Ngày đầu bản 19/10/2023 khác phần mở phiên tòa 28/9/2023; giữ nguyên.,draft,False
+1480161,,document_note,Lý Kim Th có biến thể L Kim Th; hai ông Bùi Văn Q khác năm sinh không gộp.,draft,False
+1480161,,document_note,"Diện tích nguyên đơn 150m², quyết định 152,3m²; chưa có xác nhận điều chỉnh diện tích trước cutoff. Không lấy số đo chỉ từ VKS đưa input.",draft,False
+1480161,,document_note,"Đề nghị bồi hoàn công sức là dự phòng nếu phải trả đất; không thêm 283.500.000 đồng chỉ xuất hiện ở nhận định. Luật sư bị đơn thừa nhận giao dịch gốc nhưng bên S còn tranh luận đổi đất, agreed_facts để trống.",draft,False
+1660704,1660704_R01,null_label,"Rút toàn bộ rõ trước VKS, quyết định đình chỉ; không gán not_accepted.",draft,False
+1660704,,document_note,"Metadata đầu bản đã đổi vai H nguyên đơn/T bị đơn; nội dung ban đầu ngược lại. Giữ lịch sử vai, không trộn lời T vào lời H.",draft,False
+1660704,,document_note,"B1/B2 bị đảo trong phần quyết định so với yêu cầu và nhận định; diện tích tổng vẫn 5,60m² nên nhãn bác rõ, cần kiểm tra ký hiệu.",draft,False
+1660704,,document_note,"Kết quả các bên thống nhất L178–183 sau phát biểu VKS: giữ riêng, không đưa vào agreed_facts.",draft,False
+1660704,,document_note,"Danh Thị Diệu T1/Trần Thị Diệu T2, năm sinh đại diện H1982 khác nguyên đơn H1954; cần người kiểm tra danh tính.",draft,False
+1846401,1846401_R03,null_label,"Rút rõ trước VKS; phần quyết định không có khoản đình chỉ tương ứng dù nhận định nêu có. Chưa ghép được đáp án riêng, để null.",draft,False
+1846401,,document_note,OCR mất ký tự đầu của nhiều tên; không sửa âm thầm. Quách Thị C chết 2003/2005 âm/2006 không thống nhất.,draft,False
+1846401,,document_note,"Tờ khai thửa 699 có nơi khác 669; giữ yêu cầu cụ thể 669. Có thông tin đăng ký đất nhưng chưa thấy giấy, bị đơn rút hủy giấy vì biết chưa cấp; không suy giấy đã cấp từ lời một bên.",draft,False
+1846401,,document_note,Nhận định nói đình chỉ phản tố hủy giấy nhưng quyết định không tuyên đình chỉ riêng; không dùng nhận định thay đáp án.,draft,False
+1846401,,document_note,"Hai con bà T cùng yêu cầu trả đất cho gia đình, không rõ độc lập, giữ chung tuyến đòi trả của bà T và ghi vai hỗ trợ.",draft,False
+172417,172417_R02,null_label,"Tuyên bác đơn yêu cầu độc lập với căn cứ khoản 6 Điều 72; nguồn trước cutoff kể không nhận đơn do chủ thể/quy trình. Không tự coi đây là not_accepted nội dung, không xác nhận independent_claim chỉ vì tên đơn.",draft,False
+172417,,document_note,"Kết quả vụ án hành chính/đình chỉ phúc thẩm kể lại L373–394 được cách ly, không đưa input.",draft,False
+172417,,document_note,"Đơn nguyên đơn ghi 4715,94 rồi 4715,9; ngày thẩm định 2016 trong nội dung khác 2017 trong quyết định; cây cao 1,2cm/0,4cm và đơn giáha có dấu hiệu lỗi, giữ nguyên.",draft,False
+172417,,document_note,"L106 ghi năm 2104, thửa 13 ở L361 so 138 ở các dòng khác; không sửa âm thầm.",draft,False
+172417,,document_note,"Bị đơn xin cấp đất không đồng nghĩa phản tố công nhận; giữ một ứng viên cho tuyến sửa quyết định/hủy giấy, cần người chốt thủ tục.",draft,False
+605793,,document_note,"Bảng kê có nhiều phép tính/số tiền bất nhất:3.061đ nhưng chữ ba triệu;60.232.600 rồi 62.232.600; tổng 70.232.600 và 70.232đ. Giữ nguyên, không tính lại để sửa nhãn.",draft,False
+605793,,document_note,Công văn 683 ở nội dung thành 638 trong nhận định; Luật đất đai 1993/2003 và chủ thể P/Ph trong ý kiến UBND không nhất quán.,draft,False
+605793,,document_note,"Cơ quan có nhận định pháp lý là ý kiến cơ quan, chưa phải kết luận tòa. Biên bản bị nhân chứng phủ nhận không được tự xác nhận là giả.",draft,False
+605793,,document_note,"Bà B yêu cầu cùng khoản bồi thường của gia đình, nhóm con P ủng hộ cùng đất; không tạo trùng yêu cầu độc lập.",draft,False
+813152,,document_note,"Tên bị đơn phần đầu OCR mất nhiều ký tự, danh tính rõ hơn trong nội dung; giữ raw và chỉ diễn giải tên có căn cứ từ lời nguyên đơn.",draft,False
+813152,,document_note,Không lấy sự vắng mặt thành thừa nhận; không đưa kết luận cưỡng ép/giả tạo của tòa làm dữ kiện.,draft,False
+813152,,document_note,"Nguyên đơn nói nhận 50 triệu, còn 500 nghìn khoản vay; tòa buộc hoàn 50,5 triệu và bồi thường 36.344.400; không tự thêm các số này thành yêu cầu input.",draft,False
+813152,,document_note,Ngày hợp đồng 05/3/2016 có chỗ 06/3/2016 trong nhận định; không sửa. Việc không thay đổi yêu cầu chỉ kể L216 sau cutoff nên trạng thái unknown.,draft,False
+947872,947872_R01,null_label,"Có khoản tuyên tương ứng nhưng diện tích/phạm vi yêu cầu cuối 843,1m² chỉ xác nhận sau cutoff, khác yêu cầu khoảng 940m²; chưa gán nhãn khi chưa chốt phạm vi cuối.",draft,False
+947872,947872_R02,null_label,"Có khoản tuyên tương ứng nhưng diện tích/phạm vi yêu cầu cuối 843,1m² chỉ xác nhận sau cutoff, khác yêu cầu khoảng 940m²; chưa gán nhãn khi chưa chốt phạm vi cuối.",draft,False
+947872,947872_R03,null_label,"Có khoản tuyên tương ứng nhưng diện tích/phạm vi yêu cầu cuối 843,1m² chỉ xác nhận sau cutoff, khác yêu cầu khoảng 940m²; chưa gán nhãn khi chưa chốt phạm vi cuối.",draft,False
+947872,,document_note,"Diện tích khoảng 940m² trước VKS, thay đổi còn 843,1m² chỉ được kể ở nhận định L302–316; không điền ngược. L219 có 843,1 là lời ông T, không phải xác nhận sửa yêu cầu nguyên đơn.",draft,False
+947872,,document_note,"Đơn gọi phản tố nhưng tòa nhận định yêu cầu hủy quyết định cá biệt không phải phản tố. Loại đểunknown, giữ cách gọi của nguồn trong ghi chú.",draft,False
+947872,,document_note,"Quyết định còn hủy phần Quyết định 1617 không thấy đương sự yêu cầu trước cutoff: ghi phần tuyên chưa ghép, không tạo request giả.",draft,False
+947872,,document_note,Không đưa thừa nhận chung diện tích/giá chỉ được tòa kể sau cutoff vào agreed_facts.,draft,False
+1050609,,document_note,"Nhiều chữ mất âm 'a' do OCR: giữ nguồn; Giấy ghi lô 1 không có tờ bản đồ, không tự thay bằng tờ 00 của VKS hay lô 1 a của quyết định.",draft,False
+1050609,,document_note,"Ông Đ chết 8/1997 theo bà C, các đoạn khác kể việc gia đình ông Đcấpgiấy 1999/bán 2010; không sửa hoặc suy người chết thực hiện giao dịch.",draft,False
+1050609,,document_note,Lời cho đất 1994 của bị đơn khác lời cho mượn 1999 của anh K; không biến thành agreed_facts.,draft,False
+1050609,,document_note,"Không thêm yêu cầu nhận keo, bồi thường giá keo chỉ xuất hiện từ VKS; giữ khoản tuyên đó ngoài input.",draft,False
+1095200,1095200_R01,null_label,"Tuyên tạm giao 131,5m² và tháo dỡ; yêu cầu trước cutoff có hai diện tích và điều kiện giữ thuê, chưa rõ phạm vi công nhận cuối, đểnull.",draft,False
+1095200,1095200_R02,null_label,"Không có khoản tuyên quyết định riêng; nhận định nói tách yêu cầu hủy/không xét thuê, không chuyển thành bác nội dung.",draft,False
+1095200,1095200_R03,null_label,"Không có khoản tuyên quyết định riêng; nhận định nói tách yêu cầu hủy/không xét thuê, không chuyển thành bác nội dung.",draft,False
+1095200,,document_note,"Hai bà Nguyễn Thị B nguyên đơn và Trương Thị B bị đơn, nhiều luật sư/đại diện cùng tên T: không gộp.",draft,False
+1095200,,document_note,"Yêu cầu 133,2m² gồm 1,7m² nguồn ghi ngoài chỉ giới; luật sư trước VKS nói 131,5m². Nhận định lại ghi 1,7m² trong chỉ giới, không suy sửa số/điều kiện.",draft,False
+1095200,,document_note,"Giá thuê 1,2 triệu/tháng nhưng 15 triệu/năm là bất nhất nguồn; giữ nguyên.",draft,False
+1095200,,document_note,"Phần sau chữ ký L527–614 có kiến nghị và nhận xét lập lại; cách ly other, không coi lời đương sự/đáp án yêu cầu hủy riêng.",draft,False
+1095200,,document_note,"Lời đơn bị đơn do nguyên đơn cung cấp; giữreported context, không coi thiếu phản hồi là thừa nhận.",draft,False
+1164272,1164272_R02,null_label,"Đề nghị kiến nghị thu hồi được tuyên thành quyền liên hệ điều chỉnh/cấp lại; chưa có kiến nghị thu hồi riêng, cần rà soát cách ghép.",draft,False
+1164272,,document_note,"Ký hiệu T1/T2/T3/T8 và M/M1 đổi liên tục giữa đầu bản/nội dung; giữ tên gốc theo đoạn, cần người kiểm tra danh tính.",draft,False
+1164272,,document_note,"Năm cụ M chết 2020 trong lời nguyên đơn khác 2021 xác minh; đóng góp nhà 60 triệu vs 90 triệu các bên khác nhau, không hòa giải số liệu.",draft,False
+1164272,,document_note,Người ký chứng thực nói chỉ cán bộ địa chính có mặt; cán bộ nói cụ lên xã; bị đơn/ông T1 nói ký tại nhà. Không tự biến một lời thành sự thật chứng minh.,draft,False
+1164272,,document_note,"Bà Khánh Hđề nghị giải quyết tình cảm là thỏa thuận riêng, chưa phải rút yêu cầu của nguyên đơn. Không đưa đánh giá mất năng lực chỉ có nhận định vào input.",draft,False
+1315344,,document_note,"Ngày mở phiên tòa L25 ghi 2022 khác đầu bản 2023; giữ nguyên. Đất đồng B/có chỗ đồng C, thửa 83 từng gán ông T2 nhưng ông phủ nhận.",draft,False
+1315344,,document_note,"Yêu cầu chi phí cây 30 triệu trước VKS, quyết định 22,5 triệu; nhãnpartial dự kiến cần người kiểm tra có giảm yêu cầu cuối lúc xuất trình 4 giấy hay không. Không đưa 4 giấy chỉ kể nhận định vàoevidenceinput.",draft,False
+1315344,,document_note,"Bị đơn đề nghị thêm thời gian làm sổ là thỏa thuận riêng, L117 xác nhận không phản tố; không tạo mẫu công nhận.",draft,False
+1498065,,document_note,N/Ltênkhácđượcnguồnchỉrõ; khônggộp ông N1 nhân chứng. Bà Đỗ Thị C có chỗ gọi Nguyễn Thị C2.,draft,False
+1498065,,document_note,"Bị đơn ban đầu nhất trí 157m² nhưng đề nghị chia Bắc/Nam; tại phiên tòa phản đối toàn bộ. Giữ diễn biến, khôngđưaagreed_facts 157m² nếu còn tranh luận phạm vi.",draft,False
+1498065,,document_note,"Phần ao 2007 422m², hiện trạng 430,1m²; 3 phần/4 phần làtỷphầnhistoric không tự tính 3/7 củahiệntrạng.",draft,False
+1498065,,document_note,"Đề nghị chia Bắc/Nam của N làphảnđốiphươngánranh, khôngtựtạophảntốkhichưathấyđơnyêucầuriêng.",draft,False
+1653777,1653777_R03,null_label,"Tuyên ghi nhận cụ T tự nguyện tặng 80m² cho H, không phải phán quyết nội dung riêngđốivớitrấpnhận/bác đề nghị của Đ. Chưa rõ tư cách yêu cầu đại diện H, đểnull.",draft,False
+1653777,,document_note,"Những đề nghị tặng kỷ phần, để ngõ, không thanh toán chênh lệch là thỏa thuận riêng/phương án tự nguyện. Không suy imlặng của N thành đồng thuận toàn vụ.",draft,False
+1653777,,document_note,"Quyết định có phần tặng cụ thể 31m²,164,2m²,5,1m² chỉ được tòa tính sau cutoff; không viết ngược vào điều kiệninput.",draft,False
+1653777,,document_note,"NgọcÁ/Ánh N4, tên bà T1/Thu và nhiều T5/T7/T8 đổi ký hiệu; giữ nguồn, chưa chuẩn hóa danh tính.",draft,False
+1653777,,document_note,"Chưa rõ tốtụngyêucầucủangườiliênquanlàđộclậphayđềnghịphânchiacùngyêucầuchính; giữ tu yến chia di sản chung, không nhân mẫu theo từng kỷ phần.",draft,False
+1829392,1829392_R01,null_label,"Tòa ghi nhận thỏa thuận riêng, khônggánnhãnnộidung 3 mức.",draft,False
+1829392,1829392_R02,null_label,"Rút rõ trước VKS, quyết định đình chỉ.",draft,False
+1829392,1829392_R03,null_label,"Cùng một phản tố đầu tư có phần thỏa thuận và phần rút; không coi giảm từ 2,483 tỷ thành 1,5 tỷ là bác một phần.",draft,False
+1829392,1829392_R04,null_label,Quyết định đình chỉ đúng yêu cầu bồi thường đã rút.,draft,False
+1829392,,document_note,"Nguồn ghi 20/5/20225 ở L194, các dòng khác 2025; giữ nguyên.",draft,False
+1829392,,document_note,"Tiền thuê 391 triệu+lãi 183 triệu khác tổng 574.770.000; sốchữtiềnrút L199 khác số, khôngtựtínhlạisửa.",draft,False
+1829392,,document_note,"Nguồn bản số giấy hai thửa đều giống AD802093, saucutoff AD802092 và AD802093; không bổ sung ngược.",draft,False
+1829392,,document_note,"Thỏa thuận riêng được ghi nhận không tựgánaccepted/partialnhưphánquyếtnộidung; rút 983.896.800 làmộtphầncùngphảntốđầutư, khôngtáchmẫubằngtừngkhoảntiền.",draft,False
+2038640,2038640_R04,null_label,"Khôngcókhoảntuyênriêng, tại phiên tòa không rõ còn duy trì độc lập hay phụ thuộc đòi đất; đểnull, cần người chốt đơn vị.",draft,False
+2038640,,document_note,"520,2m² ban đầu,500m² có đoạn kể lại,445,2m² tại phiên tòa; dùng 445,2m² là yêu cầu cuối rõ trước VKS, giữ lịch sử.",draft,False
+2038640,,document_note,"Trần Không N/Trần K1Nhớ biếnthểgọitrongnguồn, khôngtựgộptênmớikhác; H1992 khác H2 1990.",draft,False
+2038640,,document_note,"Quyết định chi phí 40.452.000.000 đồng khác nhận định 40.452.000; không sửa OCR, không đưa chi phí vàoinput.",draft,False
+2038640,,document_note,"1998 đến 2019 nguồn ghi 26 năm;22/4/2018 trong nhận định khác 2019; giữ cờ bất nhất, không ảnh hưởng xác định khoản tuyên đất.",draft,False
+2038640,,document_note,"Nghĩa vụ hợp tác tách thửa nêu ban đầu L128–129 khôngnhắclạirõởyêucầucuối, khôngcókhoảntuyênriêng: cần rà soát một yêu cầu ứng viên.",draft,False

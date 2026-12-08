@@ -1,0 +1,261 @@
+{
+ "document_id": "605793",
+ "scope": "Sơ thẩm đất đai và bồi thường06/2020/TCDS-ST Thạch An; đọc647 dòng.",
+ "sections": [
+  [
+   1,
+   66,
+   "header"
+  ],
+  [
+   67,
+   153,
+   "plaintiff_statement"
+  ],
+  [
+   154,
+   180,
+   "defendant_statement"
+  ],
+  [
+   181,
+   285,
+   "other_statement"
+  ],
+  [
+   286,
+   296,
+   "other_statement"
+  ],
+  [
+   297,
+   331,
+   "other_statement"
+  ],
+  [
+   332,
+   358,
+   "prosecutor_opinion"
+  ],
+  [
+   359,
+   573,
+   "court_reasoning"
+  ],
+  [
+   574,
+   647,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff_defendant",
+   [
+    35,
+    37
+   ]
+  ],
+  [
+   "related_and_witnesses",
+   [
+    38,
+    61
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Nông Thanh N",
+   [
+    67,
+    153
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Ông Nông Văn P",
+   [
+    154,
+    180
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Bà Trương Thị B",
+   [
+    186,
+    188
+   ]
+  ],
+  [
+   "Nhóm Nông Văn M,T,Th",
+   [
+    189,
+    193
+   ]
+  ],
+  [
+   "Nhóm nhân chứng, nguồn không gắn riêng từng lời với tên",
+   [
+    194,
+    215
+   ]
+  ],
+  [
+   "UBND huyện theo văn bản683",
+   [
+    248,
+    285
+   ]
+  ],
+  [
+   "Tường thuật hòa giải nguyên đơn/bị đơn giữ quan điểm",
+   [
+    286,
+    296
+   ]
+  ],
+  [
+   "Đại diện UBND huyện tại phiên tòa",
+   [
+    297,
+    318
+   ]
+  ],
+  [
+   "Đại diện UBND xã",
+   [
+    323,
+    331
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn: biên bản và bảng kê chỉ là tài liệu ông viện dẫn",
+   [
+    77,
+    114
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn: bảng kê mới",
+   [
+    115,
+    153
+   ],
+   "content_described"
+  ],
+  [
+   "Bị đơn",
+   [
+    155,
+    175
+   ],
+   "content_described"
+  ],
+  [
+   "Tường thuật thẩm định trước VKS",
+   [
+    216,
+    247
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [
+  [
+   "Hai bên chỉ thống nhất di dời hàng rào và cây keo khỏi187m²",
+   [
+    239,
+    245
+   ]
+  ]
+ ],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Nông Thanh N",
+    "respondents": [
+     "Ông Nông Văn P"
+    ],
+    "claim_type": "main_claim",
+    "text": "Bồi thường cây cối, hoa màu theo bảng kê 17/02/2020 tổng 70.232.600 đồng thay bảng kê cũ 26.800.000 đồng.",
+    "condition": null,
+    "status": "modified"
+   },
+   "refs": [
+    [
+     115,
+     153
+    ],
+    [
+     286,
+     291
+    ],
+    [
+     114,
+     114
+    ]
+   ],
+   "target": {
+    "label": "not_accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     592,
+     594
+    ]
+   ],
+   "mapping": "Tuyên bác toàn bộ 70.232.600 đồng; không chia mỗi hạng mục cây thành mẫu."
+  },
+  {
+   "request": {
+    "claimant": "Ông Nông Văn P",
+    "respondents": [
+     "Ông Nông Thanh N"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Được quản lý sử dụng khoảng 2.000m² đã nhận chuyển nhượng ông Hoàng Văn Ph năm 1991.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     155,
+     175
+    ],
+    [
+     179,
+     180
+    ],
+    [
+     291,
+     296
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     580,
+     586
+    ]
+   ],
+   "mapping": "Quyết định chấp nhận quyền quản lý sử dụng 2.000m²; không điền thửa 171 và kết luận pháp luật của tòa làm tình tiết khẳng định."
+  }
+ ],
+ "notes": [
+  "Bảng kê có nhiều phép tính/số tiền bất nhất:3.061đ nhưng chữ ba triệu;60.232.600 rồi 62.232.600; tổng 70.232.600 và 70.232đ. Giữ nguyên, không tính lại để sửa nhãn.",
+  "Công văn 683 ở nội dung thành 638 trong nhận định; Luật đất đai 1993/2003 và chủ thể P/Ph trong ý kiến UBND không nhất quán.",
+  "Cơ quan có nhận định pháp lý là ý kiến cơ quan, chưa phải kết luận tòa. Biên bản bị nhân chứng phủ nhận không được tự xác nhận là giả.",
+  "Bà B yêu cầu cùng khoản bồi thường của gia đình, nhóm con P ủng hộ cùng đất; không tạo trùng yêu cầu độc lập."
+ ]
+}

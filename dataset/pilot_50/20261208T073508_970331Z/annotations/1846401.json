@@ -1,0 +1,236 @@
+{
+ "document_id": "1846401",
+ "scope": "Sơ thẩm đất đai 16/2025/DS-ST Duyên Hải, có phản tố và rút hủy giấy; đọc 428 dòng.",
+ "sections": [
+  [
+   1,
+   58,
+   "header"
+  ],
+  [
+   59,
+   93,
+   "plaintiff_statement"
+  ],
+  [
+   94,
+   135,
+   "defendant_statement"
+  ],
+  [
+   136,
+   164,
+   "other_statement"
+  ],
+  [
+   165,
+   200,
+   "prosecutor_opinion"
+  ],
+  [
+   201,
+   356,
+   "court_reasoning"
+  ],
+  [
+   357,
+   428,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff",
+   [
+    37,
+    38
+   ]
+  ],
+  [
+   "defendant_and_rep",
+   [
+    39,
+    41
+   ]
+  ],
+  [
+   "related",
+   [
+    42,
+    57
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Bà Phan Thị T",
+   [
+    59,
+    93
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Bà Lê Thị H qua ông Hà Văn P",
+   [
+    94,
+    135
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Ông Bí Khải H",
+   [
+    136,
+    146
+   ]
+  ],
+  [
+   "Bà Sơn Thị Xuân B, Sơn Thị Mỹ D qua đại diện",
+   [
+    147,
+    155
+   ]
+  ],
+  [
+   "Chị Lê Thị Hằng N và anh Lê Minh T",
+   [
+    156,
+    164
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    67,
+    81
+   ],
+   "content_described"
+  ],
+  [
+   "Bị đơn",
+   [
+    103,
+    111
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [
+  [
+   "Nguyên đơn: chỉ nguồn gốc cụ Q, cụ C",
+   [
+    60,
+    63
+   ]
+  ],
+  [
+   "Bị đơn: chỉ nguồn gốc cụ Q, cụ C",
+   [
+    96,
+    100
+   ]
+  ]
+ ],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Bà Phan Thị T",
+    "respondents": [
+     "Bà Lê Thị H",
+     "Ông Bí Khải H",
+     "Bà Sơn Thị Xuân B",
+     "Bà Sơn Thị Mỹ D"
+    ],
+    "claim_type": "main_claim",
+    "text": "Trả các thửa 669 (1.831m²),670 (1.147m²),672 (842m²),738 (1.965m²), tờ 9 do chồng ông Lê Minh H đăng ký.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     81,
+     93
+    ]
+   ],
+   "target": {
+    "label": "not_accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     374,
+     378
+    ]
+   ],
+   "mapping": "Tuyên riêng đúng yêu cầu trả đất/công nhận bốn thửa."
+  },
+  {
+   "request": {
+    "claimant": "Bà Lê Thị H",
+    "respondents": [
+     "Bà Phan Thị T"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Công nhận quyền sử dụng các thửa 669,670,672,738 tờ 9 cho bà H.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     120,
+     123
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     379,
+     391
+    ]
+   ],
+   "mapping": "Tuyên riêng đúng yêu cầu trả đất/công nhận bốn thửa."
+  },
+  {
+   "request": {
+    "claimant": "Bà Lê Thị H",
+    "respondents": [
+     "Bà Phan Thị T"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Hủy giấy các thửa 669,670,672,738 tờ 9 đứng tên ông Lê Minh H; đã rút vì biết chưa cấp giấy.",
+    "condition": null,
+    "status": "withdrawn"
+   },
+   "refs": [
+    [
+     116,
+     119
+    ],
+    [
+     124,
+     135
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "withdrawn_without_separate_operative_clause"
+   },
+   "decision": [],
+   "mapping": "Rút rõ trước VKS; phần quyết định không có khoản đình chỉ tương ứng dù nhận định nêu có. Chưa ghép được đáp án riêng, để null."
+  }
+ ],
+ "notes": [
+  "OCR mất ký tự đầu của nhiều tên; không sửa âm thầm. Quách Thị C chết 2003/2005 âm/2006 không thống nhất.",
+  "Tờ khai thửa 699 có nơi khác 669; giữ yêu cầu cụ thể 669. Có thông tin đăng ký đất nhưng chưa thấy giấy, bị đơn rút hủy giấy vì biết chưa cấp; không suy giấy đã cấp từ lời một bên.",
+  "Nhận định nói đình chỉ phản tố hủy giấy nhưng quyết định không tuyên đình chỉ riêng; không dùng nhận định thay đáp án.",
+  "Hai con bà T cùng yêu cầu trả đất cho gia đình, không rõ độc lập, giữ chung tuyến đòi trả của bà T và ghi vai hỗ trợ."
+ ]
+}

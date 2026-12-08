@@ -1,0 +1,130 @@
+{
+  "document_id": "1660993",
+  "scope": "Sơ thẩm yêu cầu tháo dỡ nhà trả đất đang bị cháu sử dụng, có quyết định giao trả đất về nội dung.",
+  "sections": [
+    [
+      1,
+      40,
+      "header"
+    ],
+    [
+      41,
+      60,
+      "plaintiff_statement"
+    ],
+    [
+      61,
+      76,
+      "defendant_statement"
+    ],
+    [
+      77,
+      83,
+      "other"
+    ],
+    [
+      84,
+      98,
+      "prosecutor_opinion"
+    ],
+    [
+      99,
+      151,
+      "court_reasoning"
+    ],
+    [
+      152,
+      205,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        33,
+        34
+      ]
+    ],
+    [
+      "defendant",
+      [
+        35,
+        36
+      ]
+    ],
+    [
+      "related_party",
+      [
+        37,
+        39
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Văn R",
+      [
+        41,
+        60
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Bạch B",
+      [
+        61,
+        76
+      ]
+    ]
+  ],
+  "o": [],
+  "e": [],
+  "a": [
+    [
+      "Ông Nguyễn Bạch B thừa nhận đang sử dụng đất của ông R",
+      [
+        66,
+        70
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn R",
+        "respondents": [
+          "Ông Nguyễn Bạch B"
+        ],
+        "claim_type": "main_claim",
+        "text": "Gia đình ông B tháo dỡ nhà và trả đất đang sử dụng cho ông R; ông R không đồng ý nhận giá trị đất hoặc hoàn tiền bồi đắp.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          53,
+          60
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          164,
+          171
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận tháo dỡ/trả đất, buộc thêm bà Th. Phần hỗ trợ 10 triệu/lưu cư là ghi nhận riêng, chưa đưa ngược vào input vì chỉ được kể từ VKS trở đi."
+    }
+  ],
+  "notes": [
+    "Số đo 112m2, thửa 986/tờ 07 chỉ xuất hiện sau cutoff; không thêm vào request/evidence.",
+    "VKS và nhận định nói R tự nguyện hỗ trợ tiền và lưu cư, trái với lời trước VKS không hoàn tiền. Gắn cutoff_request_mismatch về điều khoản hỗ trợ; không tự sửa lời R ở input.",
+    "Đầu bản là bà Lê Thị Th, L77 lại ghi Nguyễn Thị Th; không chuẩn hóa tên từ suy đoán hoặc tạo lời khai khi nguồn ghi không có ý kiến.",
+    "Bị đơn nói rõ không phản tố tiền san lấp. Giá 3+11+13 triệu là lời bị đơn, không coi là yêu cầu bồi thường hoặc chứng cứ đã chứng minh."
+  ]
+}

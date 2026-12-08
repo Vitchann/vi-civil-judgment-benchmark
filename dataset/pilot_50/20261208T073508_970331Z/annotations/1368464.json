@@ -1,0 +1,210 @@
+{
+  "document_id": "1368464",
+  "scope": "Sơ thẩm đất đai 113/2023/DS-ST Thới Bình, đường lung và bồi thường; đọc 389 dòng.",
+  "sections": [
+    [
+      1,
+      79,
+      "header"
+    ],
+    [
+      80,
+      113,
+      "plaintiff_statement"
+    ],
+    [
+      114,
+      151,
+      "defendant_statement"
+    ],
+    [
+      152,
+      155,
+      "plaintiff_statement"
+    ],
+    [
+      156,
+      169,
+      "other_statement"
+    ],
+    [
+      170,
+      180,
+      "prosecutor_opinion"
+    ],
+    [
+      181,
+      308,
+      "court_reasoning"
+    ],
+    [
+      309,
+      389,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs_and_counsel",
+      [
+        33,
+        39
+      ]
+    ],
+    [
+      "defendants",
+      [
+        40,
+        49
+      ]
+    ],
+    [
+      "related",
+      [
+        50,
+        76
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Văn D, bà Trần Kim D và luật sư",
+      [
+        80,
+        113
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn B",
+      [
+        114,
+        138
+      ]
+    ],
+    [
+      "Ông Lê Duy P",
+      [
+        139,
+        151
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Luật sư nguyên đơn",
+      [
+        156,
+        169
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        87,
+        90
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        107,
+        110
+      ],
+      "content_described"
+    ],
+    [
+      "Ông B",
+      [
+        116,
+        123
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn D và bà Trần Kim D",
+        "respondents": [
+          "Ông Lê Duy P",
+          "Bà Phạm Thị H",
+          "Bà Diệp Kim L",
+          "Ông Lê Quốc V",
+          "Ông Nguyễn Văn B",
+          "Bà Trần Thị Đ"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tháo hai đập, nạo vét khôi phục 477,8m² lung để đi/lấy nước: nhóm ông P 367,3m² và ông B, bà Đ 110,5m².",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          107,
+          111
+        ],
+        [
+          154,
+          155
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          318,
+          342
+        ]
+      ],
+      "mapping": "Tuyên đúng khôi phục đường và hai diện tích với nhóm người tương ứng."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn D và bà Trần Kim D",
+        "respondents": [
+          "Ông Lê Duy P",
+          "Ông Nguyễn Văn B"
+        ],
+        "claim_type": "main_claim",
+        "text": "Bồi thường 16.000.000 đồng do không lấy nước nuôi tôm từ tháng 6/2021; đã rút tại phiên tòa.",
+        "condition": null,
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          111,
+          113
+        ],
+        [
+          153,
+          155
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          343,
+          345
+        ]
+      ],
+      "mapping": "Nguyên đơn rút rõ trước VKS; quyết định đình chỉ, không phải not_accepted."
+    }
+  ],
+  "notes": [
+    "L153 cùng câu rút yêu cầu và chi phí tố tụng: chỉ diễn giải trạng thái rút trong request, không chép khoản chi phí vào input.",
+    "Tên nhiều người làm chứng/UBND chỉ có danh sách trước cutoff; nội dung được kể sau cutoff không đưa vào other_statements.",
+    "Ông B chấp nhận trả một phần nếu thẩm định thấy lấn nhiều là thỏa thuận riêng có điều kiện, không suy ra thừa nhận toàn bộ 110,5m² hoặc tạo phản tố.",
+    "Giữ hai phần đường lung trong cùng yêu cầu khôi phục đường chung, ghi rõ người chịu từng phần."
+  ]
+}

@@ -1,0 +1,312 @@
+{
+ "document_id": "1653777",
+ "scope": "Sơ thẩm đất đai89/2024/DS-ST Hải Hậu, công nhận tặng cho và chia di sản đất; đọc620 dòng.",
+ "sections": [
+  [
+   1,
+   67,
+   "header"
+  ],
+  [
+   68,
+   124,
+   "plaintiff_statement"
+  ],
+  [
+   125,
+   126,
+   "other"
+  ],
+  [
+   127,
+   132,
+   "defendant_statement"
+  ],
+  [
+   133,
+   189,
+   "other_statement"
+  ],
+  [
+   190,
+   190,
+   "other"
+  ],
+  [
+   191,
+   197,
+   "other_statement"
+  ],
+  [
+   198,
+   198,
+   "other"
+  ],
+  [
+   199,
+   200,
+   "other_statement"
+  ],
+  [
+   201,
+   243,
+   "prosecutor_opinion"
+  ],
+  [
+   244,
+   474,
+   "court_reasoning"
+  ],
+  [
+   475,
+   620,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff",
+   [
+    31,
+    32
+   ]
+  ],
+  [
+   "defendant",
+   [
+    33,
+    34
+   ]
+  ],
+  [
+   "related_and_counsel",
+   [
+    35,
+    66
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Phạm Văn Đ",
+   [
+    68,
+    124
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Ông Phạm Văn N chỉ đồng ý ngõ/thẩm định, không quan điểm các yêu cầu còn lại",
+   [
+    127,
+    132
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Ông Phạm Văn L",
+   [
+    133,
+    162
+   ]
+  ],
+  [
+   "Cụ Phạm Thị T",
+   [
+    163,
+    178
+   ]
+  ],
+  [
+   "Bà T1, T2, cháu T3, NgọcÁ (nguồn chưa rõ đại diện cháu trong lời trình bày)",
+   [
+    179,
+    187
+   ]
+  ],
+  [
+   "Bà Ngô Thị L1",
+   [
+    188,
+    189
+   ]
+  ],
+  [
+   "Bà Nguyễn Thị H1",
+   [
+    196,
+    197
+   ]
+  ],
+  [
+   "Các đương sự không yêu cầu chia công trình, cây và công sức lấp ao",
+   [
+    199,
+    200
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    75,
+    84
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn",
+   [
+    87,
+    102
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [
+  [
+   "Chỉ ông N đồng ý ngõ rộng 4m, khớp nguyên đơn vànhữngngườiủnghộ; khôngcoiđồngýcảphânchia",
+   [
+    130,
+    132
+   ]
+  ],
+  [
+   "Nguyên đơn về ngõ rộng 4m",
+   [
+    117,
+    120
+   ]
+  ]
+ ],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Phạm Văn Đ",
+    "respondents": [
+     "Ông Phạm Văn N và các đồng thừa kế/quyền liên quan"
+    ],
+    "claim_type": "main_claim",
+    "text": "Công nhận các giao dịch tặng cho đất viết 07/11/2016 của cụ T5, cụ T cho vợ chồng Đ, L1 và L, H1 (mỗi nhà ngang 6,2m, dài 32m).",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     87,
+     102
+    ],
+    [
+     113,
+     115
+    ],
+    [
+     138,
+     140
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     488,
+     495
+    ]
+   ],
+   "mapping": "Tuyên công nhận 198,4m² cho mỗi nhà đúng 6,2×32; hai giao dịch được nguyên đơn đề nghị chung, có thể tách sau rà soát nếu thiết kế yêu cầu."
+  },
+  {
+   "request": {
+    "claimant": "Ông Phạm Văn Đ",
+    "respondents": [
+     "Ông Phạm Văn N và các đồng thừa kế/quyền liên quan"
+    ],
+    "claim_type": "main_claim",
+    "text": "Chia di sản quyền sử dụng đất cụ Phạm Văn T5 theo pháp luật; nhận đất bằng hiện vật cùng vợ, để ngõ chung 4m, không chia tài sản trên đất.",
+    "condition": "Phương án để ngõ, tặng kỷ phần và phần chênh lệch theo từng người trong L150–187.",
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     116,
+     124
+    ],
+    [
+     150,
+     162
+    ],
+    [
+     171,
+     178
+    ],
+    [
+     179,
+     187
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits_with_recorded_voluntary_arrangements"
+   },
+   "decision": [
+    [
+     479,
+     487
+    ],
+    [
+     496,
+     551
+    ]
+   ],
+   "mapping": "Quyết định chia di sản, đất bằng hiện vật và ghi nhận các phương án tự nguyện; giữ chung tuy ến chia di sản không tách mỗi suất thừa kế. Cần người rà soát phạm vi tặng phần vượt và đại diện cháu."
+  },
+  {
+   "request": {
+    "claimant": "Ông Phạm Văn Đ",
+    "respondents": [
+     "Ông Phạm Văn N và các đồng thừa kế/quyền liên quan"
+    ],
+    "claim_type": "main_claim",
+    "text": "Xác định đất chung thửa và công nhận cho bà Phạm Thị H thêm 80m² ngoài 110m².",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     121,
+     123
+    ],
+    [
+     174,
+     176
+    ],
+    [
+     79,
+     79
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "third_party_benefit_and_voluntary_gift"
+   },
+   "decision": [
+    [
+     498,
+     504
+    ]
+   ],
+   "mapping": "Tuyên ghi nhận cụ T tự nguyện tặng 80m² cho H, không phải phán quyết nội dung riêngđốivớitrấpnhận/bác đề nghị của Đ. Chưa rõ tư cách yêu cầu đại diện H, đểnull."
+  }
+ ],
+ "notes": [
+  "Những đề nghị tặng kỷ phần, để ngõ, không thanh toán chênh lệch là thỏa thuận riêng/phương án tự nguyện. Không suy imlặng của N thành đồng thuận toàn vụ.",
+  "Quyết định có phần tặng cụ thể 31m²,164,2m²,5,1m² chỉ được tòa tính sau cutoff; không viết ngược vào điều kiệninput.",
+  "NgọcÁ/Ánh N4, tên bà T1/Thu và nhiều T5/T7/T8 đổi ký hiệu; giữ nguồn, chưa chuẩn hóa danh tính.",
+  "Chưa rõ tốtụngyêucầucủangườiliênquanlàđộclậphayđềnghịphânchiacùngyêucầuchính; giữ tu yến chia di sản chung, không nhân mẫu theo từng kỷ phần."
+ ]
+}

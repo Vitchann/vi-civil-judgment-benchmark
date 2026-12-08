@@ -1,0 +1,8 @@
+{
+ "document_id": "1653777",
+ "notes": [
+  "Lượt 2 (agent, không phải người): đối chiếu từng yêu cầu với dòng nguồn trích trong request.source_refs, đoạn quyết định và các dòng có từ yêu cầu/đề nghị chưa được ghi; số liệu chính trong request.text đã so với dòng nguồn.",
+  "R1/R2 chấp nhận; R3 là việc tòa ghi nhận cụ T tặng 80m² cho bà H nên giữ null.",
+  "Nhiều ký hiệu người (T5/T7/T8) đổi trong nguồn; không chuẩn hóa danh tính."
+ ]
+}

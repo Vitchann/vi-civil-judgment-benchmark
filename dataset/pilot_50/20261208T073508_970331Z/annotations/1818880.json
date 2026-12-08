@@ -1,0 +1,129 @@
+{
+  "document_id": "1818880",
+  "scope": "Bản thay thế 1838721: sơ thẩm về hủy đặt cọc chuyển nhượng đất 102m2 và hoàn tiền đặt cọc; được giải quyết một phần.",
+  "sections": [
+    [
+      1,
+      57,
+      "header"
+    ],
+    [
+      58,
+      92,
+      "plaintiff_statement"
+    ],
+    [
+      93,
+      100,
+      "other"
+    ],
+    [
+      101,
+      108,
+      "plaintiff_statement"
+    ],
+    [
+      109,
+      109,
+      "other"
+    ],
+    [
+      110,
+      124,
+      "prosecutor_opinion"
+    ],
+    [
+      125,
+      183,
+      "court_reasoning"
+    ],
+    [
+      184,
+      242,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representatives",
+      [
+        43,
+        46
+      ]
+    ],
+    [
+      "defendants",
+      [
+        51,
+        56
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Ngô Hoàng N đại diện ông Võ Quang T",
+      [
+        58,
+        92
+      ]
+    ],
+    [
+      "Nguyên đơn tại phiên tòa",
+      [
+        101,
+        108
+      ]
+    ]
+  ],
+  "d": [],
+  "o": [],
+  "e": [
+    [
+      "Đại diện nguyên đơn",
+      [
+        64,
+        72
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Võ Quang T",
+        "respondents": [
+          "Ông Lục Văn Q",
+          "Bà Nguyễn Thị L"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy hợp đồng đặt cọc ngày 18/8/2018 về đất 102m2 và trả 230.000.000 đồng đặt cọc.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          101,
+          108
+        ]
+      ],
+      "target": {
+        "label": "partially_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          195,
+          199
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận một phần, tuyên vô hiệu cùng hợp đồng và hoàn 200 triệu so với 230 triệu yêu cầu; giữ mẫu gộp theo phạm vi giải quyết, không tách khoản 30 triệu chỉ kể trong nhận định."
+    }
+  ],
+  "notes": [
+    "Nguyên đơn xin hủy, quyết định tuyên vô hiệu; giữ khác biệt thuật ngữ trong input/đáp án, chưa diễn giải hai căn cứ pháp lý là đồng nhất.",
+    "Số tờ trước VKS 47, nhận định có số 48 và thửa 983; không sửa theo nhận định.",
+    "Không đưa đánh giá khoản 30 triệu thiếu chứng cứ ở L160–L165 vào evidence; không suy ra nguyên đơn không có chứng cứ trong hồ sơ từ lời tòa.",
+    "Chỉ có tên mẹ vợ làm chứng, không có lời khai; other_statements để []. Các đoạn yêu cầu án phí/chi phí tố tụng không đưa vào input."
+  ]
+}

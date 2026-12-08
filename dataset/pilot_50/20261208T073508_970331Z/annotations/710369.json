@@ -1,0 +1,209 @@
+{
+  "document_id": "710369",
+  "scope": "Sơ thẩm công nhận hợp đồng năm 1991, đòi đất và tháo công trình; có yêu cầu hủy giao dịch khác đã rút.",
+  "sections": [
+    [
+      1,
+      79,
+      "header"
+    ],
+    [
+      80,
+      103,
+      "plaintiff_statement"
+    ],
+    [
+      104,
+      116,
+      "defendant_statement"
+    ],
+    [
+      117,
+      118,
+      "other"
+    ],
+    [
+      119,
+      137,
+      "prosecutor_opinion"
+    ],
+    [
+      138,
+      223,
+      "court_reasoning"
+    ],
+    [
+      224,
+      284,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_legal_assistance",
+      [
+        23,
+        27
+      ]
+    ],
+    [
+      "defendants_and_successors",
+      [
+        28,
+        48
+      ]
+    ],
+    [
+      "related_parties",
+      [
+        49,
+        69
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Tiến Quyền và người bảo vệ quyền lợi",
+      [
+        80,
+        103
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Lương Thị Lý",
+      [
+        104,
+        107
+      ]
+    ],
+    [
+      "Các con ông Hoàng Văn Hòe kế thừa quyền/nghĩa vụ: Yên,Hiệu,Quý",
+      [
+        111,
+        116
+      ]
+    ]
+  ],
+  "o": [],
+  "e": [
+    [
+      "Ông Nguyễn Tiến Quyền",
+      [
+        82,
+        93
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Tiến Quyền",
+        "respondents": [
+          "Bà Lương Thị Lý",
+          "Những người kế thừa quyền/nghĩa vụ ông Hoàng Văn Hòe"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy giao dịch chuyển nhượng thửa 12 tờ bản đồ 39 giữa ông Hòe và bà Lý nếu có; tại phiên tòa rút yêu cầu này.",
+        "condition": "Giao dịch Hòe–Lý nếu thực tế có.",
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          90,
+          91
+        ],
+        [
+          98,
+          100
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          234,
+          238
+        ]
+      ],
+      "mapping": "Quyết định đình chỉ đúng yêu cầu đã rút, không gán bác về nội dung."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Tiến Quyền",
+        "respondents": [
+          "Những người kế thừa quyền/nghĩa vụ ông Hoàng Văn Hòe"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận hợp đồng chuyển nhượng thửa 12 tờ bản đồ 39 giữa ông Quyền và ông Hòe năm 1991.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          82,
+          84
+        ],
+        [
+          92,
+          93
+        ],
+        [
+          98,
+          100
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          239,
+          244
+        ]
+      ],
+      "mapping": "Quyết định công nhận hiệu lực đúng hợp đồng ngày 10/02/1991; vai các con ông Hòe giữ theo tư cách kế thừa bị đơn."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Tiến Quyền",
+        "respondents": [
+          "Bà Lương Thị Lý"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tháo dỡ nhà xưởng/công trình và trả toàn bộ thửa 12 tờ bản đồ 39; nguyên đơn tự nguyện dành 109,98m2 cho ông Hoàng Văn Yên.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          94,
+          103
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          245,
+          264
+        ]
+      ],
+      "mapping": "Quyết định buộc tháo dỡ và trả thửa, ghi nhận riêng việc Quyền tự nguyện chia đất cho Yên. Không tạo yêu cầu mới của Yên chỉ từ việc được hưởng đất."
+    }
+  ],
+  "notes": [
+    "Các con ông Hòe là người kế thừa bị đơn theo đầu bản; không hoán họ sang vai nguyên đơn chỉ vì đồng ý lời Quyền.",
+    "VKS L127 có chỗ ghi hợp đồng 1991 giữa Quyền và Lý thay Hòe; lời VKS giữ riêng, không sửa input theo VKS.",
+    "Nguồn có lịch sử đơn năm 2012 và xét xử năm 2020 nhưng trước cutoff không kể kết quả xét xử cũ; không tự điền diễn biến tố tụng.",
+    "Nhân chứng Nguyễn Công Nha và nội dung giấy/biên bản 1997 chỉ được nói trong nhận định, không bổ sung lời nhân chứng vào input."
+  ]
+}

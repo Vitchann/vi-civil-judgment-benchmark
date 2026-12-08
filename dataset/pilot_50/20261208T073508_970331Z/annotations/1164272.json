@@ -1,0 +1,241 @@
+{
+ "document_id": "1164272",
+ "scope": "Sơ thẩm22/2022/DS-ST Vĩnh Tường về vô hiệu tặng cho đất; đọc656 dòng.",
+ "sections": [
+  [
+   1,
+   74,
+   "header"
+  ],
+  [
+   75,
+   131,
+   "plaintiff_statement"
+  ],
+  [
+   132,
+   167,
+   "defendant_statement"
+  ],
+  [
+   168,
+   397,
+   "other_statement"
+  ],
+  [
+   398,
+   430,
+   "prosecutor_opinion"
+  ],
+  [
+   431,
+   621,
+   "court_reasoning"
+  ],
+  [
+   622,
+   656,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff",
+   [
+    33,
+    35
+   ]
+  ],
+  [
+   "defendant",
+   [
+    36,
+    37
+   ]
+  ],
+  [
+   "related_and_witness",
+   [
+    38,
+    73
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Lê Văn T",
+   [
+    75,
+    131
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Anh Lê Công T2 (đầu bản gọi T1)",
+   [
+    132,
+    167
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "UBND xã V, phần cuối tường thuật ý kiến Sở TNMT chưa rõ ranh chủ thể",
+   [
+    168,
+    210
+   ]
+  ],
+  [
+   "Ông Lê Như T3 (nội dung cũng gọi T1)",
+   [
+    211,
+    259
+   ]
+  ],
+  [
+   "Bà Lê Thị Khánh H",
+   [
+    260,
+    284
+   ]
+  ],
+  [
+   "Nhóm người liên quan theo nguồn, ký hiệu tên không nhất quán",
+   [
+    285,
+    293
+   ]
+  ],
+  [
+   "Chị Lưu Thị X",
+   [
+    294,
+    306
+   ]
+  ],
+  [
+   "Ông Lê Vũ T8 nguyên phó chủ tịch xã",
+   [
+    307,
+    331
+   ]
+  ],
+  [
+   "Ông Đặng Kả B cán bộ địa chính, nhân chứng",
+   [
+    332,
+    353
+   ]
+  ],
+  [
+   "Tường thuật xác minh tại UBND xã V1 trước VKS",
+   [
+    358,
+    396
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    125,
+    131
+   ],
+   "content_described"
+  ],
+  [
+   "Bị đơn",
+   [
+    146,
+    161
+   ],
+   "content_described"
+  ],
+  [
+   "UBND xã danh mục hồ sơ",
+   [
+    188,
+    197
+   ],
+   "mentioned_only"
+  ],
+  [
+   "Xác minh địa chính",
+   [
+    368,
+    388
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Lê Văn T",
+    "respondents": [
+     "Anh Lê Công T (đầu bản T1; nội dung T2)"
+    ],
+    "claim_type": "main_claim",
+    "text": "Tuyên vô hiệu hợp đồng tặng cho 22/7/2019 số chứng thực 23 quyển 01/2018-2019/SCT/HĐ.GD; không yêu cầu giải quyết hậu quả hoặc bồi thường.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     125,
+     131
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     631,
+     633
+    ]
+   ],
+   "mapping": "Tuyên vô hiệu đúng ngày/số chứng thực; không phát sinh mẫu chia thừa kế/bồi thường khi nguyên đơn không yêu cầu."
+  },
+  {
+   "request": {
+    "claimant": "Ông Lê Văn T",
+    "respondents": [
+     "Cơ quan có thẩm quyền thu hồi giấy mang tên anh Lê Công T"
+    ],
+    "claim_type": "main_claim",
+    "text": "Kiến nghị thu hồi giấy 845704 cấp 22/8/2019 cho anh Lê Công T.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     127,
+     131
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "administrative_route_differs"
+   },
+   "decision": [
+    [
+     634,
+     637
+    ]
+   ],
+   "mapping": "Đề nghị kiến nghị thu hồi được tuyên thành quyền liên hệ điều chỉnh/cấp lại; chưa có kiến nghị thu hồi riêng, cần rà soát cách ghép."
+  }
+ ],
+ "notes": [
+  "Ký hiệu T1/T2/T3/T8 và M/M1 đổi liên tục giữa đầu bản/nội dung; giữ tên gốc theo đoạn, cần người kiểm tra danh tính.",
+  "Năm cụ M chết 2020 trong lời nguyên đơn khác 2021 xác minh; đóng góp nhà 60 triệu vs 90 triệu các bên khác nhau, không hòa giải số liệu.",
+  "Người ký chứng thực nói chỉ cán bộ địa chính có mặt; cán bộ nói cụ lên xã; bị đơn/ông T1 nói ký tại nhà. Không tự biến một lời thành sự thật chứng minh.",
+  "Bà Khánh Hđề nghị giải quyết tình cảm là thỏa thuận riêng, chưa phải rút yêu cầu của nguyên đơn. Không đưa đánh giá mất năng lực chỉ có nhận định vào input."
+ ]
+}

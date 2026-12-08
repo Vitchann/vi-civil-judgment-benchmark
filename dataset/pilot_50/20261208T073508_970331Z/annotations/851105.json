@@ -1,0 +1,209 @@
+{
+  "document_id": "851105",
+  "scope": "Sơ thẩm đất đai 06/2021/DS-ST Bình Giang, kèm sơ đồ và quyết định sửa chữa; đọc đủ 470 dòng.",
+  "sections": [
+    [
+      1,
+      45,
+      "header"
+    ],
+    [
+      46,
+      100,
+      "plaintiff_statement"
+    ],
+    [
+      101,
+      127,
+      "defendant_statement"
+    ],
+    [
+      128,
+      138,
+      "other_statement"
+    ],
+    [
+      139,
+      141,
+      "plaintiff_statement"
+    ],
+    [
+      142,
+      143,
+      "defendant_statement"
+    ],
+    [
+      144,
+      167,
+      "prosecutor_opinion"
+    ],
+    [
+      168,
+      303,
+      "court_reasoning"
+    ],
+    [
+      304,
+      359,
+      "court_decision"
+    ],
+    [
+      360,
+      400,
+      "other"
+    ],
+    [
+      401,
+      470,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        31,
+        32
+      ]
+    ],
+    [
+      "defendant",
+      [
+        33,
+        34
+      ]
+    ],
+    [
+      "related_spouses",
+      [
+        35,
+        40
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Vũ Xuân T",
+      [
+        46,
+        100
+      ]
+    ],
+    [
+      "Ông T tại phiên tòa",
+      [
+        139,
+        141
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Phạm Quang Th",
+      [
+        101,
+        127
+      ]
+    ],
+    [
+      "Ông Th tại phiên tòa",
+      [
+        142,
+        143
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà A và bà V thông qua chồng đại diện, không lời khai riêng",
+      [
+        128,
+        131
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        53,
+        68
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        85,
+        97
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        103,
+        113
+      ],
+      "content_described"
+    ],
+    [
+      "Tường thuật định giá trước VKS",
+      [
+        132,
+        138
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Vũ Xuân T, đại diện bà Phạm Thị A",
+        "respondents": [
+          "Ông Phạm Quang Th",
+          "Bà Vũ Thị V qua ông Th đại diện"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả bằng tiền 74.000.000 đồng tương đương 37m² đất chồng lấn, thay diện tích ban đầu 33,65m².",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          89,
+          100
+        ],
+        [
+          128,
+          131
+        ],
+        [
+          139,
+          143
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          311,
+          315
+        ],
+        [
+          324,
+          330
+        ]
+      ],
+      "mapping": "Tuyên trả đúng 74 triệu thay 37m² và giao bị đơn sử dụng; không tách việc giao đất theo phương án này thành yêu cầu mới."
+    }
+  ],
+  "notes": [
+    "Bản có phụ lục sơ đồ và quyết định sửa chữa 14/10/2021; đều giữ nguồn, không đưa vào input. Sửa chữa không thay kết quả nội dung.",
+    "L138 ghi 74.000.0000đ khác phép tính 37×2 triệu và các dòng khác 74.000.000; giữ nguyên, chưa sửa OCR.",
+    "Bị đơn nói không lấn, chỉ giao đất sai vị trí; không coi đó là thừa nhận lấn chiếm. Không lấy lời cán bộ và các hộ chỉ kể trong nhận định vào other_statements."
+  ]
+}

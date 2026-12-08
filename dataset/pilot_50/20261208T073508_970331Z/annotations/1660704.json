@@ -1,0 +1,181 @@
+{
+ "document_id": "1660704",
+ "scope": "Sơ thẩm đất đai 55/2024/DS-ST Mỹ Xuyên; đọc 446 dòng, đổi vị trí tố tụng sau rút yêu cầu.",
+ "sections": [
+  [
+   1,
+   60,
+   "header"
+  ],
+  [
+   61,
+   95,
+   "plaintiff_statement"
+  ],
+  [
+   96,
+   130,
+   "defendant_statement"
+  ],
+  [
+   131,
+   160,
+   "other_statement"
+  ],
+  [
+   161,
+   177,
+   "prosecutor_opinion"
+  ],
+  [
+   178,
+   183,
+   "other"
+  ],
+  [
+   184,
+   360,
+   "court_reasoning"
+  ],
+  [
+   361,
+   446,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "roles_after_procedural_change_as_header",
+   [
+    33,
+    39
+   ]
+  ],
+  [
+   "related",
+   [
+    40,
+    58
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Trần Ngọc T, nguyên đơn ban đầu, qua ông Trần Ngọc V",
+   [
+    61,
+    95
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Ông Trần Minh H, bị đơn ban đầu có phản tố",
+   [
+    96,
+    130
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Nhóm bà Diệu T2 và Như Ý qua ông V",
+   [
+    131,
+    135
+   ]
+  ],
+  [
+   "Bà Trần Ngọc T3 qua ông H",
+   [
+    136,
+    143
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Ông T",
+   [
+    64,
+    71
+   ],
+   "content_described"
+  ],
+  [
+   "Tường thuật số đo trước VKS",
+   [
+    144,
+    160
+   ],
+   "content_described"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Trần Ngọc T (nguyên đơn ban đầu)",
+    "respondents": [
+     "Ông Trần Minh H"
+    ],
+    "claim_type": "main_claim",
+    "text": "Tháo mái che 1,48m², ô văng 0,049m³, trả 3,30m²; rút toàn bộ ngày 27/5/2024 và tại phiên tòa.",
+    "condition": null,
+    "status": "withdrawn"
+   },
+   "refs": [
+    [
+     88,
+     95
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "discontinued_after_withdrawal"
+   },
+   "decision": [
+    [
+     376,
+     380
+    ]
+   ],
+   "mapping": "Rút toàn bộ rõ trước VKS, quyết định đình chỉ; không gán not_accepted."
+  },
+  {
+   "request": {
+    "claimant": "Ông Trần Minh H (bị đơn ban đầu)",
+    "respondents": [
+     "Ông Trần Ngọc T"
+    ],
+    "claim_type": "counterclaim",
+    "text": "Trả 2,30m² phía sau ngang 0,25m và 3,30m² phía trước ngang 0,60m.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     116,
+     130
+    ]
+   ],
+   "target": {
+    "label": "not_accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     381,
+     398
+    ]
+   ],
+   "mapping": "Đòi tổng hai phần đất bị bác rõ. Giữ loại phản tố tại thời điểm nộp; sau khi ông T rút, ông H thành nguyên đơn. Không đảo vai lời trình bày theo nhan đề."
+  }
+ ],
+ "notes": [
+  "Metadata đầu bản đã đổi vai H nguyên đơn/T bị đơn; nội dung ban đầu ngược lại. Giữ lịch sử vai, không trộn lời T vào lời H.",
+  "B1/B2 bị đảo trong phần quyết định so với yêu cầu và nhận định; diện tích tổng vẫn 5,60m² nên nhãn bác rõ, cần kiểm tra ký hiệu.",
+  "Kết quả các bên thống nhất L178–183 sau phát biểu VKS: giữ riêng, không đưa vào agreed_facts.",
+  "Danh Thị Diệu T1/Trần Thị Diệu T2, năm sinh đại diện H1982 khác nguyên đơn H1954; cần người kiểm tra danh tính."
+ ]
+}

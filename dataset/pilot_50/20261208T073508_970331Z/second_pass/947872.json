@@ -1,0 +1,7 @@
+{
+ "document_id": "947872",
+ "notes": [
+  "Lượt 2 (agent, không phải người): đối chiếu từng yêu cầu với dòng nguồn trích trong request.source_refs, đoạn quyết định và các dòng có từ yêu cầu/đề nghị chưa được ghi; số liệu chính trong request.text đã so với dòng nguồn.",
+  "R1 yêu cầu trả khoảng 940m² (quyết định 843,1m²), R2/R3 phản tố hủy giấy; giữ null vì phạm vi yêu cầu cuối chưa chốt (có khả năng người rà soát sẽ gán not_accepted cho R1 và accepted cho R2/R3)."
+ ]
+}

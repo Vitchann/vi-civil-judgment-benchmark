@@ -1,0 +1,221 @@
+{
+  "document_id": "1555809",
+  "scope": "Sơ thẩm đất đai 36/2024/DS-ST Sóc Trăng; đọc 306 dòng.",
+  "sections": [
+    [
+      1,
+      56,
+      "header"
+    ],
+    [
+      57,
+      77,
+      "plaintiff_statement"
+    ],
+    [
+      78,
+      87,
+      "defendant_statement"
+    ],
+    [
+      88,
+      101,
+      "defendant_statement"
+    ],
+    [
+      102,
+      103,
+      "plaintiff_statement"
+    ],
+    [
+      104,
+      118,
+      "other_statement"
+    ],
+    [
+      119,
+      127,
+      "prosecutor_opinion"
+    ],
+    [
+      128,
+      228,
+      "court_reasoning"
+    ],
+    [
+      229,
+      306,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs",
+      [
+        31,
+        39
+      ]
+    ],
+    [
+      "defendant_and_rep",
+      [
+        40,
+        43
+      ]
+    ],
+    [
+      "related",
+      [
+        49,
+        54
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Lâm Ngọc T, đại diện bà Võ Thị Ú",
+      [
+        57,
+        77
+      ]
+    ],
+    [
+      "Nguyên đơn tại phiên tòa",
+      [
+        102,
+        103
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Lâm Đa R",
+      [
+        78,
+        87
+      ]
+    ],
+    [
+      "Bà Lâm Thị S vừa là đại diện R vừa liên quan",
+      [
+        88,
+        101
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Luật sư bảo vệ nguyên đơn",
+      [
+        104,
+        118
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        60,
+        64
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyên đơn",
+      [
+        75,
+        77
+      ],
+      "mentioned_only"
+    ],
+    [
+      "Luật sư nguyên đơn",
+      [
+        108,
+        111
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Lâm Ngọc T và bà Võ Thị Ú",
+        "respondents": [
+          "Ông Lâm Đa R"
+        ],
+        "claim_type": "main_claim",
+        "text": "Thay yêu cầu dỡ nhà trả 108m² bằng trả giá trị đất theo kết quả định giá 05/7/2022; đồng ý hủy phần giấy tương ứng cho bị đơn sử dụng.",
+        "condition": "Đất để bị đơn sử dụng theo đề nghị của luật sư nguyên đơn.",
+        "status": "modified"
+      },
+      "refs": [
+        [
+          70,
+          77
+        ],
+        [
+          102,
+          103
+        ],
+        [
+          114,
+          118
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          243,
+          247
+        ],
+        [
+          252,
+          266
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận việc trả giá trị theo định giá và giao đất/hủy phần giấy; số tiền 53.550.000 đồng là đáp án, không điền ngược vào input chưa nêu số tiền."
+    },
+    {
+      "request": {
+        "claimant": "Ông Lâm Đa R",
+        "respondents": [
+          "Ông Lâm Ngọc T",
+          "Bà Võ Thị Ú"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Hủy giấy chứng nhận quyền sử dụng đất đã cấp cho vợ chồng ông T.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          85,
+          87
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "scope_uncertain"
+      },
+      "decision": [
+        [
+          259,
+          266
+        ]
+      ],
+      "mapping": "Tuyên hủy một phần theo phương án nguyên đơn tự nguyện, không tuyên riêng bác hay chấp nhận toàn bộ phản tố hủy giấy. Chưa rõ phạm vi yêu cầu cuối cùng của R; để null."
+    }
+  ],
+  "notes": [
+    "L102 giữ nguyên đơn khởi kiện nhưng L75–77 và luật sư L114–118 xác nhận phương án trả giá trị; giữ lịch sử thay đổi, không suy ra duy trì tháo dỡ.",
+    "Thừa nhận diện tích 107,1m² chỉ kể trong nhận định L152–163; không đưa agreed_facts hoặc giá cụ thể từ đó vào input.",
+    "Không có lời bà Trà Thị D/UBND thực sự trước cutoff; không biến danh sách người tham gia thành lời khai.",
+    "Quyết định thêm nghĩa vụ liên đới bà D; không suy ngược rằng nguyên đơn trước cutoff đã yêu cầu bà D."
+  ]
+}

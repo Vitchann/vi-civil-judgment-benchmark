@@ -1,0 +1,169 @@
+{
+  "document_id": "621169",
+  "scope": "Sơ thẩm tranh chấp lối đi chung 42,5m2, yêu cầu tháo dỡ cổng và trả lối đi được quyết định về nội dung.",
+  "sections": [
+    [
+      1,
+      50,
+      "header"
+    ],
+    [
+      51,
+      77,
+      "plaintiff_statement"
+    ],
+    [
+      78,
+      99,
+      "defendant_statement"
+    ],
+    [
+      100,
+      119,
+      "other_statement"
+    ],
+    [
+      120,
+      125,
+      "prosecutor_opinion"
+    ],
+    [
+      126,
+      207,
+      "court_reasoning"
+    ],
+    [
+      208,
+      272,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        33,
+        34
+      ]
+    ],
+    [
+      "defendant",
+      [
+        35,
+        36
+      ]
+    ],
+    [
+      "related_parties_and_witness",
+      [
+        37,
+        49
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Lưu Văn Th",
+      [
+        51,
+        77
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Lê Thị L",
+      [
+        78,
+        99
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Huỳnh Thị E",
+      [
+        100,
+        106
+      ]
+    ],
+    [
+      "Bà Đặng Thị Thanh M và ông Đặng Thanh M",
+      [
+        107,
+        111
+      ]
+    ],
+    [
+      "Nhân chứng Nguyễn Văn V",
+      [
+        112,
+        119
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Ông Th",
+      [
+        53,
+        61
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Th",
+      [
+        74,
+        77
+      ],
+      "mentioned_only"
+    ],
+    [
+      "Bà Lê Thị L",
+      [
+        84,
+        93
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Lưu Văn Th",
+        "respondents": [
+          "Bà Lê Thị L"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tháo dỡ cổng rào và trả lối đi chung diện tích đo thực tế 42,5m2 tại khu phố N, phường T.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          70,
+          73
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          217,
+          218
+        ]
+      ],
+      "mapping": "Quyết định bác yêu cầu tranh chấp lối đi đúng chủ thể; phần tháo cổng và trả lối đi là một yêu cầu tổng. Lời nguyên đơn thuật quá trình tố tụng, không xác nhận duy trì tại phiên tòa nếu chưa thấy trước cutoff."
+    }
+  ],
+  "notes": [
+    "Nguồn có tên mẹ bà L bị mất ký tự và nhiều lỗi OCR; không phục dựng tên từ nhận định.",
+    "Không thêm kết quả xác minh địa phương/giấy khác ở L155–L188 vào input; đây là tài liệu chỉ được thuật trong nhận định.",
+    "Đầu lời P dùng cùng số CH04921/LT cho hai diện tích, danh mục L76 lại có CH06783/LT; giữ bất nhất số giấy và không tự sửa.",
+    "Bị đơn nói rõ không có phản tố; phản đối đòi lối đi không tạo mẫu phản tố."
+  ]
+}

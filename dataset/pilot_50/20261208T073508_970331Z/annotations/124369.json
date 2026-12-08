@@ -1,0 +1,248 @@
+{
+  "document_id": "124369",
+  "scope": "Sơ thẩm hủy hợp đồng chuyển nhượng đất và đòi 750 triệu; có người mua đấu giá yêu cầu giao đất. Nội dung đất đai được xét xử.",
+  "sections": [
+    [
+      1,
+      50,
+      "header"
+    ],
+    [
+      51,
+      57,
+      "plaintiff_statement"
+    ],
+    [
+      58,
+      61,
+      "other"
+    ],
+    [
+      62,
+      65,
+      "plaintiff_statement"
+    ],
+    [
+      66,
+      72,
+      "defendant_statement"
+    ],
+    [
+      73,
+      82,
+      "other"
+    ],
+    [
+      83,
+      86,
+      "defendant_statement"
+    ],
+    [
+      87,
+      92,
+      "other_statement"
+    ],
+    [
+      93,
+      106,
+      "other"
+    ],
+    [
+      107,
+      123,
+      "other_statement"
+    ],
+    [
+      124,
+      125,
+      "other"
+    ],
+    [
+      126,
+      138,
+      "prosecutor_opinion"
+    ],
+    [
+      139,
+      219,
+      "court_reasoning"
+    ],
+    [
+      220,
+      278,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        33,
+        35
+      ]
+    ],
+    [
+      "defendant",
+      [
+        36,
+        38
+      ]
+    ],
+    [
+      "related_parties",
+      [
+        44,
+        49
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nguyễn Văn C",
+      [
+        53,
+        56
+      ]
+    ],
+    [
+      "Ông Nguyễn Văn C",
+      [
+        62,
+        65
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Nguyễn Văn C1",
+      [
+        67,
+        72
+      ]
+    ],
+    [
+      "Ông Nguyễn Văn C1",
+      [
+        83,
+        86
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Phan Thu D",
+      [
+        87,
+        92
+      ]
+    ],
+    [
+      "Ông Đinh Văn M",
+      [
+        107,
+        116
+      ]
+    ],
+    [
+      "Các đương sự theo lời thuật chung",
+      [
+        117,
+        123
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        53,
+        56
+      ],
+      "content_described"
+    ],
+    [
+      "Các đương sự",
+      [
+        117,
+        123
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Các đương sự theo lời thuật chung",
+      [
+        117,
+        123
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nguyễn Văn C",
+        "respondents": [
+          "Ông Nguyễn Văn C1",
+          "Bà Phan Thu D"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy hợp đồng chuyển nhượng ngày 12/10/2011 và hoàn 750.000.000 đồng; khi ông C1 trả đủ tiền thì ông C giao lại đất.",
+        "condition": "Việc ông C giao đất gắn với điều kiện ông C1 đã trả đủ tiền theo lời yêu cầu.",
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          62,
+          65
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "acceptance_heading_with_restitution_condition_unclear"
+      },
+      "decision": [
+        [
+          230,
+          237
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận, hủy hợp đồng và buộc hoàn đủ tiền, nhưng buộc giao đất lại không nêu điều kiện trả đủ trước. Giữ null cho mẫu gộp có điều kiện để người rà soát xác định phạm vi, không bỏ điều kiện khỏi input."
+    },
+    {
+      "request": {
+        "claimant": "Ông Đinh Văn M",
+        "respondents": [
+          "Ông Nguyễn Văn C"
+        ],
+        "claim_type": "unknown",
+        "text": "Buộc ông C giao đất theo biên bản thỏa thuận tại Chi cục Thi hành án.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          107,
+          116
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "referred_to_civil_judgment_enforcement"
+      },
+      "decision": [
+        [
+          242,
+          245
+        ]
+      ],
+      "mapping": "Phần tuyên hướng ông M liên hệ Chi cục THA thay vì buộc C giao trực tiếp cho M. Không chuyển việc hướng dẫn giải quyết sang not_accepted; chưa xác nhận thủ tục yêu cầu độc lập."
+    }
+  ],
+  "notes": [
+    "L58–L61, L73–L82 và L93–L106 kể vụ ngân hàng đã được giải quyết, kê biên và kết quả đấu giá: giữ nguồn nhưng không đưa các khối này vào input.",
+    "Trước VKS lúc đầu nói giá 850 triệu, cuối khối L121–L123 lại ghi giá 750 triệu; không sửa hoặc tự chọn con số giá giao dịch. Khoản đòi hoàn 750 triệu nhất quán.",
+    "Nguồn dùng 30.160m2 và số đo 30.791,9m2; giữ đúng mô tả và sự thống nhất đo đạc, không tự suy toàn bộ ranh giới tương đương.",
+    "Xin trả dần của C1/D là phương án thực hiện nghĩa vụ, chưa có phản tố riêng; không tự sinh mẫu phản tố."
+  ]
+}

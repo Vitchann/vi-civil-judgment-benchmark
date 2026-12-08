@@ -1,0 +1,147 @@
+{
+  "document_id": "1074240",
+  "scope": "Sơ thẩm yêu cầu tiếp tục hợp đồng chuyển nhượng đất, được quyết định thực hiện theo diện tích đo đạc.",
+  "sections": [
+    [
+      1,
+      49,
+      "header"
+    ],
+    [
+      50,
+      65,
+      "plaintiff_statement"
+    ],
+    [
+      66,
+      72,
+      "defendant_statement"
+    ],
+    [
+      73,
+      76,
+      "other_statement"
+    ],
+    [
+      77,
+      91,
+      "prosecutor_opinion"
+    ],
+    [
+      92,
+      158,
+      "court_reasoning"
+    ],
+    [
+      159,
+      206,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representative",
+      [
+        33,
+        37
+      ]
+    ],
+    [
+      "defendant",
+      [
+        38,
+        39
+      ]
+    ],
+    [
+      "related_party",
+      [
+        40,
+        43
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Tô Thanh Th đại diện ông Tô Văn Kh",
+      [
+        50,
+        64
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Phạm Tấn L",
+      [
+        66,
+        72
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Phan Thị K",
+      [
+        73,
+        75
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Đại diện nguyên đơn",
+      [
+        52,
+        63
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Ông Phạm Tấn L thừa nhận giao dịch nguyên đơn nêu",
+      [
+        68,
+        72
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Tô Văn Kh",
+        "respondents": [
+          "Ông Phạm Tấn L"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tiếp tục thực hiện hợp đồng theo tờ sang nhượng đất ngày 21/9/2000; ban đầu nêu 3.240m2, tại phiên tòa yêu cầu theo diện tích đo đạc.",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          59,
+          64
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          163,
+          173
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận và buộc thực hiện theo 3.519,5m2 đo thực tế. Không điền con số đo hoặc loại đất nuôi thủy sản vào input vì chưa nêu trước VKS."
+    }
+  ],
+  "notes": [
+    "Trước VKS chỉ ghi yêu cầu theo diện tích đo, không nêu 3.519,5m2; giữ thiếu con số này trong input.",
+    "Ngày tờ sang nhượng trước VKS là 21/9/2000, nhận định có chỗ 25/10/2000; quyết định không ghi ngày. Ghép theo cùng giao dịch/các bên nhưng giữ cờ ngày cần đối chiếu.",
+    "Bà K đồng ý lời L; không suy ra cùng thừa nhận mọi thông tin số đo chỉ được tòa nhắc trong nhận định.",
+    "Hai mục số diện tích/loại đất trước và sau khác nhau; không sửa hoặc bổ sung từ quyết định."
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "document_id": "67425",
+  "scope": "Sơ thẩm tranh chấp đất vườn rừng với ba bị đơn sử dụng các khoảnh khác nhau; có yêu cầu trồng lại cây và một phần thỏa thuận riêng.",
+  "sections": [
+    [
+      1,
+      55,
+      "header"
+    ],
+    [
+      56,
+      76,
+      "plaintiff_statement"
+    ],
+    [
+      77,
+      111,
+      "defendant_statement"
+    ],
+    [
+      112,
+      125,
+      "prosecutor_opinion"
+    ],
+    [
+      126,
+      245,
+      "court_reasoning"
+    ],
+    [
+      246,
+      334,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        34,
+        36
+      ]
+    ],
+    [
+      "defendants",
+      [
+        37,
+        43
+      ]
+    ],
+    [
+      "witness_names_only",
+      [
+        44,
+        54
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Nông Văn Đ, đồng thời đại diện các thành viên được ủy quyền",
+      [
+        56,
+        76
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Vương Văn L",
+      [
+        77,
+        83
+      ]
+    ],
+    [
+      "Ông Nông Văn M",
+      [
+        84,
+        90
+      ]
+    ],
+    [
+      "Anh Nông Văn C",
+      [
+        95,
+        102
+      ]
+    ],
+    [
+      "Ông M và anh C theo lời thuật phiên hòa giải",
+      [
+        103,
+        107
+      ]
+    ],
+    [
+      "Anh Nông Văn C tại phiên tòa",
+      [
+        108,
+        111
+      ]
+    ]
+  ],
+  "o": [],
+  "e": [
+    [
+      "Ông Nông Văn Đ",
+      [
+        59,
+        68
+      ],
+      "content_described"
+    ],
+    [
+      "Anh Nông Văn C",
+      [
+        100,
+        102
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Nông Văn Đ",
+        "respondents": [
+          "Ông Vương Văn L"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả phần đất vườn rừng đang tranh chấp với ông L; nguồn ban đầu mô tả khoảng 451m2, tại phiên tòa yêu cầu trả diện tích tranh chấp.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          68,
+          73
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "operative_acceptance_with_area_scope_gap"
+      },
+      "decision": [
+        [
+          254,
+          260
+        ]
+      ],
+      "mapping": "Quyết định buộc trả 877,6m2, trong khi input chỉ mô tả khoảng 451m2 và không có số trích đo mới cho L trước VKS. Chưa chắc phạm vi diện tích được quyết định là đúng đơn vị yêu cầu tại cutoff."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nông Văn Đ",
+        "respondents": [
+          "Ông Nông Văn M"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả các phần đất tranh chấp mà ông M đang quản lý cho gia đình ông Đ.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          69,
+          73
+        ],
+        [
+          103,
+          107
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          261,
+          269
+        ]
+      ],
+      "mapping": "Quyết định buộc M trả hai khoảnh, gồm khoảnh 688,8m2 mà lời trước VKS xác nhận M vẫn quản lý. Không lấy số đo còn lại trong nhận định thêm vào input."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nông Văn Đ",
+        "respondents": [
+          "Anh Nông Văn C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả các phần đất tranh chấp do anh C đang sử dụng cho gia đình ông Đ.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          71,
+          73
+        ],
+        [
+          100,
+          111
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "mixed_settlement_and_merits"
+      },
+      "decision": [
+        [
+          274,
+          289
+        ]
+      ],
+      "mapping": "Quyết định công nhận thỏa thuận 63m2 và buộc trả hai khoảnh còn lại. Giữ nhãn null cho mẫu có cả tuyến thỏa thuận và giải quyết nội dung, cần rà đơn vị tách/gộp."
+    },
+    {
+      "request": {
+        "claimant": "Ông Nông Văn Đ",
+        "respondents": [
+          "Ông Vương Văn L",
+          "Ông Nông Văn M",
+          "Anh Nông Văn C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Đền bù bằng cách trồng lại cây rừng trên phần đất đã lấn chiếm.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          74,
+          76
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "outside_original_claim_scope"
+      },
+      "decision": [
+        [
+          290,
+          294
+        ]
+      ],
+      "mapping": "Quyết định nói không chấp nhận, nhận định L218–L224 xác định vượt phạm vi khởi kiện ban đầu; giữ disposition thủ tục thay vì tự coi là bác về nội dung."
+    }
+  ],
+  "notes": [
+    "M nói sẵn sàng đổi đất nếu Đ đồng ý là đề xuất thỏa thuận có điều kiện, không tự coi là phản tố hoặc một việc đã thỏa thuận xong.",
+    "Anh C thay đổi từ đồng ý trả toàn bộ tại hòa giải sang chỉ 63m2 tại phiên tòa; giữ cả lịch sử và ý kiến cuối.",
+    "Các nhân chứng chỉ có tên trong phần đầu, không có lời khai trước VKS; other_statements để [].",
+    "Số diện tích ban đầu/đo đạc nhiều lần khác nhau; không bổ sung số đo mới từ nhận định vào input hoặc âm thầm chuẩn hóa."
+  ]
+}

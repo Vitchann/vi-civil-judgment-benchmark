@@ -1,0 +1,340 @@
+{
+ "document_id": "1705376",
+ "scope": "Sơ thẩm đất đai 61/2024/DS-ST Trà Vinh; đọc 363 dòng, có yêu cầu độc lập.",
+ "sections": [
+  [
+   1,
+   69,
+   "header"
+  ],
+  [
+   70,
+   99,
+   "plaintiff_statement"
+  ],
+  [
+   100,
+   107,
+   "other_statement"
+  ],
+  [
+   108,
+   116,
+   "defendant_statement"
+  ],
+  [
+   117,
+   120,
+   "other"
+  ],
+  [
+   121,
+   136,
+   "other_statement"
+  ],
+  [
+   137,
+   138,
+   "plaintiff_statement"
+  ],
+  [
+   139,
+   145,
+   "other_statement"
+  ],
+  [
+   146,
+   158,
+   "prosecutor_opinion"
+  ],
+  [
+   159,
+   265,
+   "court_reasoning"
+  ],
+  [
+   266,
+   363,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiff_and_counsel",
+   [
+    33,
+    40
+   ]
+  ],
+  [
+   "defendant",
+   [
+    41,
+    42
+   ]
+  ],
+  [
+   "related",
+   [
+    43,
+    68
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Bà Triệu Thị C qua ông Trần Hoàng A",
+   [
+    70,
+    99
+   ]
+  ],
+  [
+   "Nguyên đơn tại phiên tòa",
+   [
+    137,
+    138
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Ông Lâm Văn H",
+   [
+    108,
+    116
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Bà Lâm Thị Bích D, ông Lâm Văn Q, bà Lâm Thị Bích L",
+   [
+    100,
+    107
+   ]
+  ],
+  [
+   "UBND huyện D",
+   [
+    121,
+    136
+   ]
+  ],
+  [
+   "Luật sư bảo vệ nguyên đơn",
+   [
+    139,
+    145
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Bị đơn",
+   [
+    108,
+    111
+   ],
+   "content_described"
+  ],
+  [
+   "UBND huyện D",
+   [
+    121,
+    136
+   ],
+   "content_described"
+  ],
+  [
+   "Luật sư nguyên đơn",
+   [
+    143,
+    144
+   ],
+   "mentioned_only"
+  ]
+ ],
+ "a": [],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Bà Triệu Thị C",
+    "respondents": [
+     "Ông Lâm Văn H"
+    ],
+    "claim_type": "main_claim",
+    "text": "Hủy giấy chứng nhận thửa 677 diện tích 14.967m² cấp cho hộ ông H.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     93,
+     96
+    ],
+    [
+     137,
+     138
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     279,
+     282
+    ]
+   ],
+   "mapping": "Tuyên hủy giấy đúng thửa và hộ đứng tên được yêu cầu."
+  },
+  {
+   "request": {
+    "claimant": "Bà Triệu Thị C",
+    "respondents": [
+     "Ông Lâm Văn H"
+    ],
+    "claim_type": "main_claim",
+    "text": "Công nhận 3.858,3m² thuộc thửa 677 cho bà C đứng tên.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     97,
+     99
+    ],
+    [
+     137,
+     138
+    ],
+    [
+     94,
+     94
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "scope_or_withdrawal_uncertain"
+   },
+   "decision": [
+    [
+     273,
+     277
+    ],
+    [
+     283,
+     293
+    ]
+   ],
+   "mapping": "Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng."
+  },
+  {
+   "request": {
+    "claimant": "Bà Lâm Thị Bích D",
+    "respondents": [
+     "Ông Lâm Văn H"
+    ],
+    "claim_type": "independent_claim",
+    "text": "Công nhận quyền sử dụng 1.961,2m² thuộc thửa 677.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     100,
+     105
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "scope_or_withdrawal_uncertain"
+   },
+   "decision": [
+    [
+     274,
+     275
+    ],
+    [
+     309,
+     318
+    ]
+   ],
+   "mapping": "Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng."
+  },
+  {
+   "request": {
+    "claimant": "Ông Lâm Văn Q",
+    "respondents": [
+     "Ông Lâm Văn H"
+    ],
+    "claim_type": "independent_claim",
+    "text": "Công nhận quyền sử dụng 1.612,6m² thuộc thửa 677.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     100,
+     106
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "scope_or_withdrawal_uncertain"
+   },
+   "decision": [
+    [
+     274,
+     275
+    ],
+    [
+     319,
+     328
+    ]
+   ],
+   "mapping": "Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng."
+  },
+  {
+   "request": {
+    "claimant": "Bà Lâm Thị Bích L",
+    "respondents": [
+     "Ông Lâm Văn H"
+    ],
+    "claim_type": "independent_claim",
+    "text": "Công nhận quyền sử dụng 1.606,9m² thuộc thửa 677.",
+    "condition": null,
+    "status": "unknown"
+   },
+   "refs": [
+    [
+     100,
+     107
+    ]
+   ],
+   "target": {
+    "label": null,
+    "disposition": "scope_or_withdrawal_uncertain"
+   },
+   "decision": [
+    [
+     274,
+     275
+    ],
+    [
+     294,
+     308
+    ]
+   ],
+   "mapping": "Tuyên diện tích thấp hơn yêu cầu trước cutoff; diễn biến điều chỉnh/rút chỉ được kể sau VKS. Chưa chốt nhãn nội dung hoặc tách rút khi thiếu nguồn đầu vào tương ứng."
+  }
+ ],
+ "notes": [
+  "Việc rút một phần yêu cầu của bà C chỉ xuất hiện từ VKS/nhận định; input giữ 3.858,3m² và duy trì theo L137. Chưa xác định yêu cầu cuối trong phạm vi input.",
+  "Diện tích đình chỉ 2.203,6m² ở nhận định khác 2.538,1m² ở quyết định; không tạo mẫu rút yêu cầu không có nguồn trước cutoff.",
+  "Diện tích cả ba yêu cầu độc lập trước VKS khác diện tích tuyên; không suy ra mọi phần giảm đều do rút hay bác.",
+  "Ngày đơn xin cấp giấy 21/6/2024 trong ý kiến UBND nhưng giấy cấp 19/8/2004; giữ bất nhất. Thừa nhận chung chỉ kể trong nhận định nên agreed_facts=[]."
+ ]
+}

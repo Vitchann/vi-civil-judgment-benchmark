@@ -1,0 +1,7 @@
+{
+ "document_id": "1310801",
+ "notes": [
+  "Lượt 2 (agent, không phải người): đối chiếu từng yêu cầu với dòng nguồn trích trong request.source_refs, đoạn quyết định và các dòng có từ yêu cầu/đề nghị chưa được ghi; số liệu chính trong request.text đã so với dòng nguồn.",
+  "R1 yêu cầu sửa đổi còn 3m×25m; quyết định L345–363 chấp nhận trả 76,9m². Giữ accepted vì quyết định chấp nhận yêu cầu khởi kiện, nhưng đây là điểm cần người rà soát (diện tích đo khác kích thước yêu cầu)."
+ ]
+}

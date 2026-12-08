@@ -1,0 +1,238 @@
+{
+  "document_id": "477520",
+  "scope": "Sơ thẩm 07/2020/DS-ST Minh Hóa về đòi đất; đọc 346 dòng.",
+  "sections": [
+    [
+      1,
+      62,
+      "header"
+    ],
+    [
+      63,
+      86,
+      "plaintiff_statement"
+    ],
+    [
+      87,
+      95,
+      "defendant_statement"
+    ],
+    [
+      96,
+      150,
+      "other_statement"
+    ],
+    [
+      151,
+      158,
+      "plaintiff_statement"
+    ],
+    [
+      159,
+      171,
+      "other_statement"
+    ],
+    [
+      172,
+      175,
+      "plaintiff_statement"
+    ],
+    [
+      176,
+      179,
+      "other_statement"
+    ],
+    [
+      180,
+      183,
+      "defendant_statement"
+    ],
+    [
+      184,
+      194,
+      "prosecutor_opinion"
+    ],
+    [
+      195,
+      303,
+      "court_reasoning"
+    ],
+    [
+      304,
+      346,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_rep",
+      [
+        31,
+        35
+      ]
+    ],
+    [
+      "defendant",
+      [
+        36,
+        37
+      ]
+    ],
+    [
+      "related_and_counsel",
+      [
+        38,
+        59
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Cao Quang B qua Cao Tư D",
+      [
+        63,
+        86
+      ]
+    ],
+    [
+      "Đại diện nguyên đơn",
+      [
+        151,
+        158
+      ]
+    ],
+    [
+      "Đại diện nguyên đơn tại phiên tòa",
+      [
+        172,
+        175
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Cao Thanh T",
+      [
+        87,
+        95
+      ]
+    ],
+    [
+      "Ông T tại phiên tòa",
+      [
+        180,
+        183
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Cao Văn K",
+      [
+        96,
+        105
+      ]
+    ],
+    [
+      "Đại diện UBND huyện Minh Hóa",
+      [
+        106,
+        120
+      ]
+    ],
+    [
+      "Đại diện UBND xã Trung Hóa",
+      [
+        125,
+        135
+      ]
+    ],
+    [
+      "Luật sư nguyên đơn",
+      [
+        176,
+        179
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        77,
+        79
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Cao Văn K",
+      [
+        103,
+        105
+      ],
+      "content_described"
+    ],
+    [
+      "Tường thuật xác minh/thẩm định trước VKS",
+      [
+        136,
+        150
+      ],
+      "content_described"
+    ],
+    [
+      "Tường thuật kết quả giám định trước VKS",
+      [
+        159,
+        171
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Cao Quang B qua ông Cao Tư D",
+        "respondents": [
+          "Ông Cao Thanh T"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả 399,20m² thuộc thửa 144 và 199,41m² thuộc thửa 155 tờ bản đồ 18 theo thẩm định, giải tỏa tài sản trên đất.",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          84,
+          86
+        ],
+        [
+          151,
+          156
+        ],
+        [
+          173,
+          175
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          316,
+          317
+        ]
+      ],
+      "mapping": "Tuyên không chấp nhận toàn bộ yêu cầu; dùng diện tích điều chỉnh trước VKS, không giữ 704,14m² như yêu cầu cuối."
+    }
+  ],
+  "notes": [
+    "Nguyên đơn ban đầu kể mua bán miệng rồi nêu giấy 19/4/1993; ông K phủ nhận chữ ký nhưng kết luận giám định cùng người ký. Không tự kết luận giả mạo hoặc hợp pháp từ một bên.",
+    "Đề nghị công nhận giá trị hợp đồng là lập luận để đòi đất trong nguồn trước cutoff; không tự tạo thêm mẫu độc lập chỉ dựa nhận định L239.",
+    "Cao Văn K/Cao Xuân K, tên Kiếu trong kết quả giám định: giữ nguyên, cần đối chiếu danh tính.",
+    "Hạt quản lý đường chỉ là tên nhân chứng, không có nội dung lời khai trước cutoff."
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "document_id": "474640",
+  "scope": "Sơ thẩm đòi lại 464m2 đất thuộc các thửa 60,61,62,110; quyết định giao trả về nội dung.",
+  "sections": [
+    [
+      1,
+      57,
+      "header"
+    ],
+    [
+      58,
+      78,
+      "plaintiff_statement"
+    ],
+    [
+      79,
+      84,
+      "defendant_statement"
+    ],
+    [
+      85,
+      86,
+      "other"
+    ],
+    [
+      87,
+      92,
+      "defendant_statement"
+    ],
+    [
+      93,
+      98,
+      "other_statement"
+    ],
+    [
+      99,
+      101,
+      "other"
+    ],
+    [
+      102,
+      119,
+      "prosecutor_opinion"
+    ],
+    [
+      120,
+      189,
+      "court_reasoning"
+    ],
+    [
+      190,
+      247,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_representative",
+      [
+        32,
+        36
+      ]
+    ],
+    [
+      "defendant",
+      [
+        38,
+        39
+      ]
+    ],
+    [
+      "related_parties",
+      [
+        41,
+        54
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Lê Huy H đại diện bà Lê Thị Hồng G",
+      [
+        58,
+        78
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Mai Văn B",
+      [
+        79,
+        84
+      ]
+    ],
+    [
+      "Ông Mai Văn B",
+      [
+        87,
+        88
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Lê Huy H đại diện ông Đoàn Thanh S",
+      [
+        93,
+        98
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Đại diện bà G",
+      [
+        63,
+        69
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Lê Thị Hồng G",
+        "respondents": [
+          "Ông Mai Văn B"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả lại 464m2 thuộc thửa 60,61,62,110 tờ bản đồ 3 xã P cho bà G quản lý sử dụng.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          73,
+          78
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          197,
+          206
+        ]
+      ],
+      "mapping": "Quyết định chấp nhận và trả đúng 464m2, còn buộc bà X và giao cho cả chồng S; không đưa các chủ thể chỉ có từ quyết định vào yêu cầu trước cutoff."
+    },
+    {
+      "request": {
+        "claimant": "Ông Đoàn Thanh S qua đại diện",
+        "respondents": [
+          "Ông Mai Văn B"
+        ],
+        "claim_type": "unknown",
+        "text": "Buộc B trả quyền sử dụng diện tích 464m2 cho bà G; ông S cho rằng đó là tài sản chung vợ chồng.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          93,
+          98
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "overlapping_related_party_request_unit_unconfirmed"
+      },
+      "decision": [
+        [
+          197,
+          206
+        ]
+      ],
+      "mapping": "Lời ông S là ủng hộ cùng yêu cầu, quyết định giao chung G/S; chưa rõ một yêu cầu độc lập hay trùng yêu cầu chính. Giữ đơn vị dự kiến để rà soát gộp, không đếm là một vụ khác."
+    }
+  ],
+  "notes": [
+    "L85–L86 kể kết quả cưỡng chế giao đất trước đó, được giữ ngoài input; các bản án năm 2008 chỉ được kể trong VKS/nhận định, không thêm vào evidence.",
+    "Bà X và bà T không cung cấp ý kiến, không tạo lời khai của họ hoặc suy ra thừa nhận chung.",
+    "Tòa tuyên sở hữu cây ở L207–L209 nhưng trước cutoff không có yêu cầu riêng về cây; không tự tạo mẫu.",
+    "Tên đại diện có chỗ viết H, có chỗ Hùng; giữ nguồn, chưa chuẩn hóa danh tính."
+  ]
+}

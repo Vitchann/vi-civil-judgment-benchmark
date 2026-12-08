@@ -1,0 +1,197 @@
+{
+  "document_id": "1310801",
+  "scope": "Sơ thẩm 40/2023/DS-ST Gò Dầu, lối đi qua bất động sản; đọc đủ 449 dòng.",
+  "sections": [
+    [
+      1,
+      64,
+      "header"
+    ],
+    [
+      65,
+      114,
+      "plaintiff_statement"
+    ],
+    [
+      115,
+      146,
+      "defendant_statement"
+    ],
+    [
+      147,
+      207,
+      "other_statement"
+    ],
+    [
+      208,
+      221,
+      "prosecutor_opinion"
+    ],
+    [
+      222,
+      339,
+      "court_reasoning"
+    ],
+    [
+      340,
+      449,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs_and_rep",
+      [
+        35,
+        42
+      ]
+    ],
+    [
+      "defendant",
+      [
+        43,
+        44
+      ]
+    ],
+    [
+      "related",
+      [
+        51,
+        63
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Chị L, anh T qua chị T1",
+      [
+        65,
+        114
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông B",
+      [
+        115,
+        146
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Chị T2",
+      [
+        147,
+        149
+      ]
+    ],
+    [
+      "Bà Hà Thị T3",
+      [
+        150,
+        152
+      ]
+    ],
+    [
+      "Anh C",
+      [
+        153,
+        167
+      ]
+    ],
+    [
+      "Chị K",
+      [
+        168,
+        170
+      ]
+    ],
+    [
+      "Anh C1",
+      [
+        171,
+        190
+      ]
+    ],
+    [
+      "Chị N",
+      [
+        191,
+        193
+      ]
+    ],
+    [
+      "Chị T4",
+      [
+        194,
+        207
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        69,
+        78
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        116,
+        126
+      ],
+      "content_described"
+    ],
+    [
+      "Chị T4",
+      [
+        195,
+        204
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Chị L và anh T qua chị T1",
+        "respondents": [
+          "Ông B"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả lối đi ngang khoảng 3m dài khoảng 25m thuộc thửa 120, 121 tờ 64, không trả tiền lối đi; tự nguyện chừa phần đất mình ngang 3m làm lối đi.",
+        "condition": null,
+        "status": "modified"
+      },
+      "refs": [
+        [
+          103,
+          114
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          345,
+          363
+        ]
+      ],
+      "mapping": "Tuyên trả lối đi 76,9m² thuộc đúng hai thửa, không phải trả tiền; kích thước yêu cầu là khoảng 3×25m, không phải đòi diện tích chính xác 75m². Không tự gán partial từ chênh số đo."
+    }
+  ],
+  "notes": [
+    "Đề nghị bị đơn bán 120 triệu chỉ là thỏa thuận riêng có điều kiện, chưa có phản tố đòi 120 triệu; không tạo mẫu nội dung riêng.",
+    "Các ông C/C1 cùng vợ đồng ý chừa đất và ủng hộ lối đi; không tự tạo bốn yêu cầu độc lập khi không thấy thụ lý/đáp án riêng.",
+    "L197 ghi giá 350.000.00 đồng khác 300 triệu đã trả +50 triệu còn lại; giữ nguyên lỗi nguồn.",
+    "L347 gọi bà T thay T3. Không đưa diện tích phần chừa 171,7m² và các khoản tài sản chỉ xuất hiện sau cutoff vào input."
+  ]
+}

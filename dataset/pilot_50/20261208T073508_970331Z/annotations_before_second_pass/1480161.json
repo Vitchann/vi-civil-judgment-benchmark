@@ -1,0 +1,268 @@
+{
+  "document_id": "1480161",
+  "scope": "Sơ thẩm đất đai 62/2023/DSST huyện N, Cà Mau; đọc 409 dòng.",
+  "sections": [
+    [
+      1,
+      95,
+      "header"
+    ],
+    [
+      96,
+      116,
+      "plaintiff_statement"
+    ],
+    [
+      117,
+      137,
+      "defendant_statement"
+    ],
+    [
+      138,
+      190,
+      "other_statement"
+    ],
+    [
+      191,
+      219,
+      "prosecutor_opinion"
+    ],
+    [
+      220,
+      349,
+      "court_reasoning"
+    ],
+    [
+      350,
+      409,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiffs_and_rep",
+      [
+        33,
+        40
+      ]
+    ],
+    [
+      "defendants_and_counsel",
+      [
+        42,
+        57
+      ]
+    ],
+    [
+      "related",
+      [
+        59,
+        89
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Tô Bá Ph, bà Lý Kim Th qua ông Nguyễn Hữu Ng",
+      [
+        96,
+        116
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông L Trung T",
+      [
+        117,
+        121
+      ]
+    ],
+    [
+      "Bà Lý Th T",
+      [
+        122,
+        130
+      ]
+    ],
+    [
+      "Bà Nguyễn Ngọc S",
+      [
+        135,
+        137
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Nguyễn Ngọc U",
+      [
+        138,
+        142
+      ]
+    ],
+    [
+      "UBND xã Đất Mũi",
+      [
+        143,
+        150
+      ]
+    ],
+    [
+      "Vườn quốc gia Mũi Cà Mau",
+      [
+        151,
+        163
+      ]
+    ],
+    [
+      "UBND huyện N qua đại diện",
+      [
+        164,
+        177
+      ]
+    ],
+    [
+      "Luật sư bị đơn",
+      [
+        178,
+        190
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        98,
+        104
+      ],
+      "content_described"
+    ],
+    [
+      "Bà Lý Th T",
+      [
+        125,
+        128
+      ],
+      "content_described"
+    ],
+    [
+      "UBND xã",
+      [
+        143,
+        150
+      ],
+      "content_described"
+    ],
+    [
+      "Vườn quốc gia",
+      [
+        151,
+        161
+      ],
+      "content_described"
+    ],
+    [
+      "Luật sư bị đơn",
+      [
+        184,
+        187
+      ],
+      "mentioned_only"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Tô Bá Ph và bà Lý Kim Th",
+        "respondents": [
+          "Bà Lý Th T",
+          "Ông L Trung T"
+        ],
+        "claim_type": "main_claim",
+        "text": "Di dời nhà, tài sản và trả lại 150m² đất thửa 140.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          112,
+          114
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "area_scope_uncertain"
+      },
+      "decision": [
+        [
+          356,
+          365
+        ]
+      ],
+      "mapping": "Tuyên chấp nhận nhưng diện tích 152,3m² và thêm bà S khác phạm vi yêu cầu đầu vào 150m² đối với hai vợ chồng; cần rà soát."
+    },
+    {
+      "request": {
+        "claimant": "Ông Tô Bá Ph và bà Lý Kim Th",
+        "respondents": [
+          "Bà Nguyễn Ngọc S"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả giấy chứng nhận đứng tên Trần Thị D để làm thủ tục chuyển tên.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          114,
+          116
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          370,
+          372
+        ]
+      ],
+      "mapping": "Tuyên trả đúng giấy gốc đứng tên bà D."
+    },
+    {
+      "request": {
+        "claimant": "Bà Nguyễn Ngọc S, ông L Trung T và bà Lý Th T qua luật sư",
+        "respondents": [
+          "Ông Tô Bá Ph",
+          "Bà Lý Kim Th"
+        ],
+        "claim_type": "unknown",
+        "text": "Xem xét công sức đầu tư cải tạo đất.",
+        "condition": "Nếu bị buộc trả đất.",
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          188,
+          190
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "no_separate_operative_mapping"
+      },
+      "decision": [],
+      "mapping": "Chỉ có đề nghị dự phòng của luật sư, chưa rõ phản tố; phần quyết định không tuyên riêng, không suy nhãn từ nhận định."
+    }
+  ],
+  "notes": [
+    "Ngày đầu bản 19/10/2023 khác phần mở phiên tòa 28/9/2023; giữ nguyên.",
+    "Lý Kim Th có biến thể L Kim Th; hai ông Bùi Văn Q khác năm sinh không gộp.",
+    "Diện tích nguyên đơn 150m², quyết định 152,3m²; chưa có xác nhận điều chỉnh diện tích trước cutoff. Không lấy số đo chỉ từ VKS đưa input.",
+    "Đề nghị bồi hoàn công sức là dự phòng nếu phải trả đất; không thêm 283.500.000 đồng chỉ xuất hiện ở nhận định. Luật sư bị đơn thừa nhận giao dịch gốc nhưng bên S còn tranh luận đổi đất, agreed_facts để trống."
+  ]
+}

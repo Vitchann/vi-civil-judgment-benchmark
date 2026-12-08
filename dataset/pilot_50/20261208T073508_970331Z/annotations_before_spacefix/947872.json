@@ -1,0 +1,242 @@
+{
+  "document_id": "947872",
+  "scope": "Sơ thẩm đất đai18/2022/DS-ST Sóc Trăng; đọc551 dòng.",
+  "sections": [
+    [
+      1,
+      74,
+      "header"
+    ],
+    [
+      75,
+      115,
+      "plaintiff_statement"
+    ],
+    [
+      116,
+      196,
+      "defendant_statement"
+    ],
+    [
+      197,
+      258,
+      "other_statement"
+    ],
+    [
+      259,
+      266,
+      "prosecutor_opinion"
+    ],
+    [
+      267,
+      453,
+      "court_reasoning"
+    ],
+    [
+      454,
+      551,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_rep",
+      [
+        34,
+        38
+      ]
+    ],
+    [
+      "defendants",
+      [
+        39,
+        41
+      ]
+    ],
+    [
+      "related",
+      [
+        42,
+        73
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Võ Thị Phương V qua ông Nguyễn Vĩnh P",
+      [
+        75,
+        115
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Võ Anh H, bà Phạm Thị H",
+      [
+        116,
+        181
+      ]
+    ],
+    [
+      "Ông Võ Anh H yêu cầu hủy giấy",
+      [
+        182,
+        196
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Nguyễn Chí T",
+      [
+        197,
+        228
+      ]
+    ],
+    [
+      "UBND thành phố S",
+      [
+        229,
+        258
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        78,
+        89
+      ],
+      "content_described"
+    ],
+    [
+      "Bị đơn",
+      [
+        147,
+        154
+      ],
+      "content_described"
+    ],
+    [
+      "UBND thành phố S",
+      [
+        229,
+        258
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Nguyễn Chí T",
+      [
+        219,
+        224
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Võ Thị Phương V",
+        "respondents": [
+          "Ông Võ Anh H",
+          "Bà Phạm Thị H"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả diện tích khoảng940m² hình tam giác thuộc thửa51 tờ2 theo giấyBE316226.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          109,
+          115
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "final_request_scope_uncertain"
+      },
+      "decision": [
+        [
+          464,
+          479
+        ]
+      ],
+      "mapping": "Có khoản tuyên tương ứng nhưng diện tích/phạm vi yêu cầu cuối843,1m² chỉ xác nhận sau cutoff, khác yêu cầu khoảng940m²; chưa gán nhãn khi chưa chốt phạm vi cuối."
+    },
+    {
+      "request": {
+        "claimant": "Ông Võ Anh H",
+        "respondents": [
+          "Bà Võ Thị Phương V",
+          "UBND thành phố S"
+        ],
+        "claim_type": "unknown",
+        "text": "Hủy phần giấyBE316226 cấp28/6/2012 tương ứng khoảng940m² thửa51 tờ2.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          182,
+          186
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "final_request_scope_uncertain"
+      },
+      "decision": [
+        [
+          480,
+          481
+        ],
+        [
+          487,
+          490
+        ]
+      ],
+      "mapping": "Có khoản tuyên tương ứng nhưng diện tích/phạm vi yêu cầu cuối843,1m² chỉ xác nhận sau cutoff, khác yêu cầu khoảng940m²; chưa gán nhãn khi chưa chốt phạm vi cuối."
+    },
+    {
+      "request": {
+        "claimant": "Ông Võ Anh H",
+        "respondents": [
+          "Ông Nguyễn Chí T và bà Trần Thị Bé C",
+          "UBND thành phố S"
+        ],
+        "claim_type": "unknown",
+        "text": "Hủy phần giấyAC700017/H1898 cấp18/5/2005 thửa51 tờ2 liên quan phần đất đang tranh chấp.",
+        "condition": null,
+        "status": "unknown"
+      },
+      "refs": [
+        [
+          187,
+          196
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "final_request_scope_uncertain"
+      },
+      "decision": [
+        [
+          480,
+          486
+        ]
+      ],
+      "mapping": "Có khoản tuyên tương ứng nhưng diện tích/phạm vi yêu cầu cuối843,1m² chỉ xác nhận sau cutoff, khác yêu cầu khoảng940m²; chưa gán nhãn khi chưa chốt phạm vi cuối."
+    }
+  ],
+  "notes": [
+    "Diện tích khoảng940m² trước VKS, thay đổi còn843,1m² chỉ được kể ở nhận định L302–316; không điền ngược. L219 có843,1 là lời ôngT, không phải xác nhận sửa yêu cầu nguyên đơn.",
+    "Đơn gọi phản tố nhưng tòa nhận định yêu cầu hủy quyết định cá biệt không phải phản tố. Loại đểunknown, giữ cách gọi của nguồn trong ghi chú.",
+    "Quyết định còn hủy phần Quyết định1617 không thấy đương sự yêu cầu trước cutoff: ghi phần tuyên chưa ghép, không tạo request giả.",
+    "Không đưa thừa nhận chung diện tích/giá chỉ được tòa kể sau cutoff vào agreed_facts."
+  ]
+}

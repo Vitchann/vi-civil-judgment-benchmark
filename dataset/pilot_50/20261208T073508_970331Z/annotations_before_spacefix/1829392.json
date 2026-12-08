@@ -1,0 +1,342 @@
+{
+  "document_id": "1829392",
+  "scope": "Sơ thẩm26/2025/DS-ST TPĐ tỉnhL, thuê đất/góp vốn; đọc577 dòng, giải quyết bằng thỏa thuận riêng và rút yêu cầu.",
+  "sections": [
+    [
+      1,
+      67,
+      "header"
+    ],
+    [
+      68,
+      115,
+      "plaintiff_statement"
+    ],
+    [
+      116,
+      154,
+      "defendant_statement"
+    ],
+    [
+      155,
+      172,
+      "other_statement"
+    ],
+    [
+      173,
+      180,
+      "other"
+    ],
+    [
+      181,
+      199,
+      "plaintiff_statement"
+    ],
+    [
+      200,
+      203,
+      "other"
+    ],
+    [
+      204,
+      229,
+      "defendant_statement"
+    ],
+    [
+      230,
+      233,
+      "other"
+    ],
+    [
+      234,
+      260,
+      "prosecutor_opinion"
+    ],
+    [
+      261,
+      404,
+      "court_reasoning"
+    ],
+    [
+      405,
+      577,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_rep",
+      [
+        37,
+        41
+      ]
+    ],
+    [
+      "defendant_company",
+      [
+        42,
+        53
+      ]
+    ],
+    [
+      "related",
+      [
+        54,
+        66
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Ông Đỗ Minh T qua ông Lê Văn N",
+      [
+        68,
+        115
+      ]
+    ],
+    [
+      "Đại diện ôngT tại phiên tòa",
+      [
+        181,
+        199
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "CôngtyTNHH C qua ôngNguyễnHuyC",
+      [
+        116,
+        154
+      ]
+    ],
+    [
+      "Côngtytạiphiêntòa",
+      [
+        204,
+        229
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Bà Phạm Đan H qua đại diện",
+      [
+        155,
+        167
+      ]
+    ],
+    [
+      "Bà Nguyễn Thị Huyền T",
+      [
+        168,
+        172
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyênđơn",
+      [
+        80,
+        98
+      ],
+      "content_described"
+    ],
+    [
+      "Bịđơn",
+      [
+        121,
+        146
+      ],
+      "content_described"
+    ],
+    [
+      "Nguyênđơn mô tả chứngthưthẩmđịnh giákhông liệtkê tài sản cụthể",
+      [
+        189,
+        191
+      ],
+      "mentioned_only"
+    ]
+  ],
+  "a": [
+    [
+      "Thỏa thuậnriêng: Pnhận1,5tỷhoànđầutư vàgiaomặtbằng,côngtychưađượctrảtiềnvẫnkinhdoanh",
+      [
+        181,
+        196
+      ]
+    ],
+    [
+      "Thỏa thuậnriêng: côngtyđồngýhủy,chấmdứt vànhận1,5tỷ",
+      [
+        204,
+        215
+      ]
+    ],
+    [
+      "Thời hạn thỏa thuận riêng1năm, khôngbiến thành kếtquảtòa",
+      [
+        227,
+        229
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Ông Đỗ Minh T",
+        "respondents": [
+          "CôngtyTNHH C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Hủy hợpđồngthuêđất01 ngày09/11/2018,chấmdứthợptácmiệng,giaolạiđất565,566tờ29vàtài sản; đồngýtrả1,5tỷđầutư.",
+        "condition": "Thực hiệntrong1năm20/5/2025–20/5/2026;chưatrảxongcôngtyvẫnkinhdoanh.",
+        "status": "modified"
+      },
+      "refs": [
+        [
+          102,
+          115
+        ],
+        [
+          181,
+          196
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "settlement_recorded"
+      },
+      "decision": [
+        [
+          429,
+          433
+        ],
+        [
+          436,
+          452
+        ]
+      ],
+      "mapping": "Tòa ghi nhậnthỏa thuậnriêng,khônggánnhãnnộidung3mức."
+    },
+    {
+      "request": {
+        "claimant": "Ông Đỗ Minh T",
+        "respondents": [
+          "CôngtyTNHH C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Thanh toán tiềnthuêvàlãitổng574.770.000đồng;đãrút.",
+        "condition": null,
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          102,
+          108
+        ],
+        [
+          196,
+          199
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          415,
+          418
+        ]
+      ],
+      "mapping": "Rút rõtrướcVKS,quyếtđịnhđìnhchỉ."
+    },
+    {
+      "request": {
+        "claimant": "CôngtyTNHH C",
+        "respondents": [
+          "Ông Đỗ Minh T"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Hoànđầutưbanđầu2.483.896.800đồng; thỏa thuậnnhận1,5tỷ vàrút983.896.800đồng.",
+        "condition": "Thờihạn1năm,tiếptụckinhdoanhđếnkhinhậnđủ1,5tỷ.",
+        "status": "modified"
+      },
+      "refs": [
+        [
+          147,
+          154
+        ],
+        [
+          204,
+          218
+        ],
+        [
+          227,
+          229
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "settlement_and_partial_withdrawal"
+      },
+      "decision": [
+        [
+          419,
+          422
+        ],
+        [
+          434,
+          435
+        ],
+        [
+          447,
+          452
+        ]
+      ],
+      "mapping": "Cùngmộtphảntốđầutư cóphầnthỏathuậnvàphầnrút;khôngcoigiảmtừ2,483tỷthành1,5tỷlàbácmộtphần."
+    },
+    {
+      "request": {
+        "claimant": "CôngtyTNHH C",
+        "respondents": [
+          "Ông Đỗ Minh T"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Bồi thườngthu nhậpbịmất1.864.350.000đồngdochấmdứttrướchạn;đãrút.",
+        "condition": null,
+        "status": "withdrawn"
+      },
+      "refs": [
+        [
+          150,
+          154
+        ],
+        [
+          216,
+          226
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "discontinued_after_withdrawal"
+      },
+      "decision": [
+        [
+          423,
+          426
+        ]
+      ],
+      "mapping": "Quyếtđịnhđìnhchỉđúngyêucầubồithườngđãrút."
+    }
+  ],
+  "notes": [
+    "Nguồn ghi20/5/20225ởL194, cácdòngkhác2025;giữnguyên.",
+    "Tiềnthuê391triệu+lãi183triệu khác tổng574.770.000; sốchữtiềnrútL199khácsố,khôngtựtínhlạisửa.",
+    "Nguồnbảnsốgiấyhai thửađềugiốngAD802093, saucutoffAD802092vàAD802093;khôngbổsungngược.",
+    "Thỏa thuậnriêng được ghi nhận không tựgánaccepted/partialnhưphánquyếtnộidung; rút983.896.800làmộtphầncùngphảntốđầutư,khôngtáchmẫubằngtừngkhoảntiền."
+  ]
+}

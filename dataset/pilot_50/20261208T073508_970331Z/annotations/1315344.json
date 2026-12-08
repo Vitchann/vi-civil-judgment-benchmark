@@ -1,0 +1,209 @@
+{
+ "document_id": "1315344",
+ "scope": "Sơ thẩm đất đai65/2023/DSST Tánh Linh; đọc439 dòng.",
+ "sections": [
+  [
+   1,
+   47,
+   "header"
+  ],
+  [
+   48,
+   88,
+   "plaintiff_statement"
+  ],
+  [
+   89,
+   117,
+   "defendant_statement"
+  ],
+  [
+   118,
+   161,
+   "other_statement"
+  ],
+  [
+   162,
+   187,
+   "prosecutor_opinion"
+  ],
+  [
+   188,
+   361,
+   "court_reasoning"
+  ],
+  [
+   362,
+   439,
+   "court_decision"
+  ]
+ ],
+ "participants": [
+  [
+   "plaintiffs_and_rep",
+   [
+    29,
+    36
+   ]
+  ],
+  [
+   "defendants",
+   [
+    37,
+    38
+   ]
+  ],
+  [
+   "related",
+   [
+    44,
+    46
+   ]
+  ]
+ ],
+ "p": [
+  [
+   "Ông Lê Nguyễn An T, bà Trần Thị Mỹ D và đại diện",
+   [
+    48,
+    88
+   ]
+  ]
+ ],
+ "d": [
+  [
+   "Ông Nguyễn C và bà Huỳnh Thị T1",
+   [
+    89,
+    117
+   ]
+  ]
+ ],
+ "o": [
+  [
+   "Ông Nguyễn T2",
+   [
+    118,
+    134
+   ]
+  ]
+ ],
+ "e": [
+  [
+   "Nguyên đơn",
+   [
+    49,
+    57
+   ],
+   "content_described"
+  ],
+  [
+   "Nguyên đơn cung cấp",
+   [
+    136,
+    140
+   ],
+   "mentioned_only"
+  ],
+  [
+   "Bị đơn cung cấp",
+   [
+    141,
+    142
+   ],
+   "mentioned_only"
+  ],
+  [
+   "Người liên quan cung cấp",
+   [
+    143,
+    144
+   ],
+   "mentioned_only"
+  ],
+  [
+   "Tường thuật tài liệu tòa thu thập trước VKS",
+   [
+    145,
+    147
+   ],
+   "mentioned_only"
+  ]
+ ],
+ "a": [
+  [
+   "Các đương sự thống nhất tự nguyện, chữ ký, nhận690triệu và cải tạo cây; chưa có giấy",
+   [
+    148,
+    157
+   ]
+  ]
+ ],
+ "requests": [
+  {
+   "request": {
+    "claimant": "Ông Lê Nguyễn An T và bà Trần Thị Mỹ D",
+    "respondents": [
+     "Ông Nguyễn C",
+     "Bà Huỳnh Thị T1"
+    ],
+    "claim_type": "main_claim",
+    "text": "Tuyên vô hiệu giấy sang nhượng 13/3/2022; trả 9.772,7m² thửa 83,84 tờ 05, lấy lại 690.000.000 đồng.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     49,
+     57
+    ]
+   ],
+   "target": {
+    "label": "accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     375,
+     392
+    ]
+   ],
+   "mapping": "Quyết định vô hiệu và hoàn lại đúng 690 triệu, nhận lại đất; một mẫu cho tuyến vô hiệu/hoàn trả."
+  },
+  {
+   "request": {
+    "claimant": "Ông Lê Nguyễn An T và bà Trần Thị Mỹ D",
+    "respondents": [
+     "Ông Nguyễn C",
+     "Bà Huỳnh Thị T1"
+    ],
+    "claim_type": "main_claim",
+    "text": "Giao 480 cây cao su 02 năm tuổi cho bên bán và hoàn 30.000.000 đồng chi phí cải tạo, trồng cây.",
+    "condition": null,
+    "status": "maintained"
+   },
+   "refs": [
+    [
+     52,
+     57
+    ]
+   ],
+   "target": {
+    "label": "partially_accepted",
+    "disposition": "merits"
+   },
+   "decision": [
+    [
+     393,
+     397
+    ]
+   ],
+   "mapping": "Đề nghị 30 triệu, quyết định 22,5 triệu và giao cây. Chưa có nguồn trước cutoff giảm yêu cầu; đề xuất nhãn một phần, kèm cờ cầnđốichiếuyêucầucuối."
+  }
+ ],
+ "notes": [
+  "Ngày mở phiên tòa L25 ghi 2022 khác đầu bản 2023; giữ nguyên. Đất đồng B/có chỗ đồng C, thửa 83 từng gán ông T2 nhưng ông phủ nhận.",
+  "Yêu cầu chi phí cây 30 triệu trước VKS, quyết định 22,5 triệu; nhãnpartial dự kiến cần người kiểm tra có giảm yêu cầu cuối lúc xuất trình 4 giấy hay không. Không đưa 4 giấy chỉ kể nhận định vàoevidenceinput.",
+  "Bị đơn đề nghị thêm thời gian làm sổ là thỏa thuận riêng, L117 xác nhận không phản tố; không tạo mẫu công nhận."
+ ]
+}

@@ -1,0 +1,233 @@
+{
+  "document_id": "441681",
+  "scope": "Sơ thẩm tuyên vô hiệu giao dịch chuyển nhượng đất và yêu cầu công nhận quyền sử dụng hai thửa, có quyết định riêng từng yêu cầu.",
+  "sections": [
+    [
+      1,
+      62,
+      "header"
+    ],
+    [
+      63,
+      85,
+      "plaintiff_statement"
+    ],
+    [
+      86,
+      110,
+      "defendant_statement"
+    ],
+    [
+      111,
+      171,
+      "other_statement"
+    ],
+    [
+      172,
+      179,
+      "plaintiff_statement"
+    ],
+    [
+      180,
+      181,
+      "defendant_statement"
+    ],
+    [
+      182,
+      185,
+      "other_statement"
+    ],
+    [
+      186,
+      201,
+      "prosecutor_opinion"
+    ],
+    [
+      202,
+      291,
+      "court_reasoning"
+    ],
+    [
+      292,
+      350,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_and_counsel",
+      [
+        38,
+        42
+      ]
+    ],
+    [
+      "defendant_and_representative",
+      [
+        44,
+        47
+      ]
+    ],
+    [
+      "related_parties_and_representative",
+      [
+        49,
+        59
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Niê Tố N",
+      [
+        63,
+        84
+      ]
+    ],
+    [
+      "Bà Niê Tố N và luật sư Nguyễn Khánh L tại phiên tòa",
+      [
+        173,
+        179
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Niê Siêng D",
+      [
+        86,
+        109
+      ]
+    ],
+    [
+      "Đại diện ông Niê Siêng D tại phiên tòa",
+      [
+        180,
+        181
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Phạm Duy Đ và bà Nguyễn Thị Q",
+      [
+        111,
+        141
+      ]
+    ],
+    [
+      "Bà H’K Kbuôr",
+      [
+        143,
+        170
+      ]
+    ],
+    [
+      "Ông Phạm Duy Đ tại phiên tòa",
+      [
+        182,
+        185
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Bà Niê Tố N",
+      [
+        73,
+        79
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Niê Siêng D",
+      [
+        104,
+        107
+      ],
+      "content_described"
+    ],
+    [
+      "Ông Niê Siêng D",
+      [
+        92,
+        94
+      ],
+      "mentioned_only"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Niê Tố N",
+        "respondents": [
+          "Ông Niê Siêng D",
+          "Ông Phạm Duy Đ",
+          "Bà Nguyễn Thị Q"
+        ],
+        "claim_type": "main_claim",
+        "text": "Tuyên vô hiệu giao dịch chuyển nhượng quyền sử dụng đất theo giấy ngày 09/6/2003; không yêu cầu giải quyết hậu quả vô hiệu.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          173,
+          179
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "operative_identity_needs_review"
+      },
+      "decision": [
+        [
+          307,
+          313
+        ]
+      ],
+      "mapping": "Quyết định tuyên vô hiệu đúng giấy/ngày nhưng ghi Phạm Văn Đ thay Phạm Duy Đ; chưa tự đồng nhất tên người. Giữ null do đối tượng giao dịch cần xác nhận."
+    },
+    {
+      "request": {
+        "claimant": "Bà Niê Tố N",
+        "respondents": [
+          "Ông Niê Siêng D"
+        ],
+        "claim_type": "main_claim",
+        "text": "Công nhận quyền sử dụng toàn bộ đất và nhà thuộc các thửa 119,120 tờ bản đồ 07 đã được cha mẹ cho.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          80,
+          84
+        ],
+        [
+          173,
+          179
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          314,
+          317
+        ]
+      ],
+      "mapping": "Quyết định bác rõ yêu cầu công nhận cả hai thửa; không gán nhãn partially_accepted cho mỗi yêu cầu từ tiêu đề tổng chấp nhận một phần."
+    }
+  ],
+  "notes": [
+    "Đầu bản/lời người liên quan dùng Phạm Duy Đ, quyết định L310 dùng Phạm Văn Đ. Cần đối chiếu bản gốc, không sửa tên để gán nhãn.",
+    "Yêu cầu bà mẹ ủng hộ quyền của N là ý kiến cùng yêu cầu, không tạo mẫu độc lập quyền của mẹ.",
+    "Không bổ sung đánh giá pháp lý, diện tích 161,8m2 hoặc công văn tạm dừng cấp giấy chỉ được nêu trong nhận định.",
+    "Người liên quan cho rằng N ký nhận một lần trả tiền, N nói không biết giao dịch; giữ bất đồng, không suy ra N đồng ý chuyển nhượng."
+  ]
+}

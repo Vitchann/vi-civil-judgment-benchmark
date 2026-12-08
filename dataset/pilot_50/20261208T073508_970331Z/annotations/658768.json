@@ -1,0 +1,301 @@
+{
+  "document_id": "658768",
+  "scope": "Sơ thẩm đất đai 19/2020/DS-ST Tiền Giang, ở nhờ và phản tố; đọc 434 dòng.",
+  "sections": [
+    [
+      1,
+      94,
+      "header"
+    ],
+    [
+      95,
+      113,
+      "plaintiff_statement"
+    ],
+    [
+      114,
+      139,
+      "defendant_statement"
+    ],
+    [
+      140,
+      143,
+      "other_statement"
+    ],
+    [
+      144,
+      145,
+      "other"
+    ],
+    [
+      146,
+      169,
+      "other_statement"
+    ],
+    [
+      170,
+      171,
+      "other"
+    ],
+    [
+      172,
+      194,
+      "other_statement"
+    ],
+    [
+      195,
+      196,
+      "plaintiff_statement"
+    ],
+    [
+      197,
+      201,
+      "other_statement"
+    ],
+    [
+      202,
+      213,
+      "prosecutor_opinion"
+    ],
+    [
+      214,
+      358,
+      "court_reasoning"
+    ],
+    [
+      359,
+      434,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff_successors_and_rep",
+      [
+        31,
+        53
+      ]
+    ],
+    [
+      "defendant_and_rep",
+      [
+        54,
+        58
+      ]
+    ],
+    [
+      "related",
+      [
+        59,
+        93
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Người kế thừa ông Lê Văn H qua anh Phan Thanh S",
+      [
+        95,
+        113
+      ]
+    ],
+    [
+      "Anh S",
+      [
+        195,
+        196
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Bà Hồ Thị Ha qua ông Hồ Văn C",
+      [
+        114,
+        139
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Chị Hồ Thị H và gia đình",
+      [
+        140,
+        143
+      ]
+    ],
+    [
+      "Ông Nguyễn Hữu T và bà Nguyễn Kim C qua đại diện",
+      [
+        146,
+        156
+      ]
+    ],
+    [
+      "Lời bà Nguyễn Kim L trước đây",
+      [
+        157,
+        163
+      ]
+    ],
+    [
+      "Lời bà Nguyễn Kim P trước đây",
+      [
+        164,
+        169
+      ]
+    ],
+    [
+      "Lời bà Nguyễn Kim A trước đây",
+      [
+        172,
+        184
+      ]
+    ],
+    [
+      "Luật sư bị đơn và đại diện",
+      [
+        185,
+        194
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        98,
+        103
+      ],
+      "mentioned_only"
+    ],
+    [
+      "Bị đơn",
+      [
+        123,
+        125
+      ],
+      "content_described"
+    ],
+    [
+      "Các đương sự",
+      [
+        197,
+        201
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [
+    [
+      "Các đương sự: chỉ thống nhất bản đồ, chứng thư và diện tích/vị trí, không phải ai có quyền đất",
+      [
+        197,
+        201
+      ]
+    ]
+  ],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Những người kế thừa ông Lê Văn H qua anh Phan Thanh S",
+        "respondents": [
+          "Bà Hồ Thị Ha"
+        ],
+        "claim_type": "main_claim",
+        "text": "Di dời tài sản, trả 96,2m²; đồng ý bồi thường nhà và cây, không hỗ trợ di dời.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          110,
+          113
+        ],
+        [
+          195,
+          196
+        ]
+      ],
+      "target": {
+        "label": "not_accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          373,
+          374
+        ]
+      ],
+      "mapping": "Quyết định giải quyết riêng đúng diện tích 96,2m² và hướng yêu cầu."
+    },
+    {
+      "request": {
+        "claimant": "Bà Hồ Thị Ha qua ông Hồ Văn C",
+        "respondents": [
+          "Những người kế thừa ông Lê Văn H"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Được tiếp tục sử dụng 96,2m² thửa 1266 tờ 1.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          134,
+          139
+        ],
+        [
+          193,
+          194
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          375,
+          385
+        ]
+      ],
+      "mapping": "Quyết định giải quyết riêng đúng diện tích 96,2m² và hướng yêu cầu."
+    },
+    {
+      "request": {
+        "claimant": "Bà Hồ Thị Ha qua ông Hồ Văn C",
+        "respondents": [
+          "Những người kế thừa ông Lê Văn H"
+        ],
+        "claim_type": "counterclaim",
+        "text": "Điều chỉnh giấy chứng nhận số 22006 ngày 17/5/1997 đã cấp cho ông H.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          134,
+          139
+        ]
+      ],
+      "target": {
+        "label": null,
+        "disposition": "administrative_recommendation"
+      },
+      "decision": [
+        [
+          386,
+          389
+        ]
+      ],
+      "mapping": "Chỉ kiến nghị UBND thu hồi/cấp lại; khác cách thức điều chỉnh được yêu cầu và ngày giấy bất nhất, chưa quy đổi nhãn."
+    }
+  ],
+  "notes": [
+    "L33 gọi người kế thừa bị đơn dù L31 là nguyên đơn; giữ vai theo toàn bộ ngữ cảnh, ghi lỗi nguồn.",
+    "Giấy số 22006 ngày 17/5/1997 trong phản tố khác 0022006/QSDĐ/VK ngày 27/5/1997 khi các bên thống nhất; không tự sửa.",
+    "Các lời tặng cho 117m²/130m² không thay thế diện tích tranh chấp 96,2m² hiện tại.",
+    "Điều chỉnh giấy chỉ được tuyên dưới dạng kiến nghị thu hồi/cấp lại, cần rà soát nhãn riêng; không đưa giấy mới thu thập lúc nghị án vào input."
+  ]
+}

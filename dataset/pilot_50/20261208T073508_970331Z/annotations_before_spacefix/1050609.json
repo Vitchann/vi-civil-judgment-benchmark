@@ -1,0 +1,197 @@
+{
+  "document_id": "1050609",
+  "scope": "Sơ thẩm đất đai06/2022/DS-ST Sơn Động; đọc491 dòng.",
+  "sections": [
+    [
+      1,
+      57,
+      "header"
+    ],
+    [
+      58,
+      83,
+      "plaintiff_statement"
+    ],
+    [
+      84,
+      102,
+      "defendant_statement"
+    ],
+    [
+      103,
+      263,
+      "other_statement"
+    ],
+    [
+      264,
+      304,
+      "prosecutor_opinion"
+    ],
+    [
+      305,
+      427,
+      "court_reasoning"
+    ],
+    [
+      428,
+      491,
+      "court_decision"
+    ]
+  ],
+  "participants": [
+    [
+      "plaintiff",
+      [
+        30,
+        31
+      ]
+    ],
+    [
+      "defendant",
+      [
+        32,
+        33
+      ]
+    ],
+    [
+      "related",
+      [
+        34,
+        56
+      ]
+    ]
+  ],
+  "p": [
+    [
+      "Bà Hoàng Thị T",
+      [
+        58,
+        83
+      ]
+    ]
+  ],
+  "d": [
+    [
+      "Ông Lương Kim C",
+      [
+        84,
+        102
+      ]
+    ]
+  ],
+  "o": [
+    [
+      "Ông Bùi Huy T1",
+      [
+        104,
+        115
+      ]
+    ],
+    [
+      "Anh Bùi Hữu T2 và chị Nguyễn Thị Tr",
+      [
+        116,
+        127
+      ]
+    ],
+    [
+      "Bà Hoàng Thị C",
+      [
+        128,
+        150
+      ]
+    ],
+    [
+      "Anh Hoàng Xuân K",
+      [
+        151,
+        167
+      ]
+    ],
+    [
+      "Bà Hoàng Thị V",
+      [
+        168,
+        177
+      ]
+    ],
+    [
+      "Anh Lương Hoàng Mạnh H và chị Hoàng Thị N",
+      [
+        178,
+        193
+      ]
+    ],
+    [
+      "UBND huyện Sơn Động",
+      [
+        194,
+        244
+      ]
+    ]
+  ],
+  "e": [
+    [
+      "Nguyên đơn",
+      [
+        60,
+        66
+      ],
+      "content_described"
+    ],
+    [
+      "UBND huyện danh mục hồ sơ",
+      [
+        212,
+        217
+      ],
+      "mentioned_only"
+    ],
+    [
+      "Tường thuật thẩm định trước VKS",
+      [
+        245,
+        263
+      ],
+      "content_described"
+    ]
+  ],
+  "a": [],
+  "requests": [
+    {
+      "request": {
+        "claimant": "Bà Hoàng Thị T",
+        "respondents": [
+          "Gia đình ông Lương Kim C"
+        ],
+        "claim_type": "main_claim",
+        "text": "Trả2.322,9m² đất để quản lý sử dụng; không yêu cầu giải quyết phần đất các gia đình đã xây mộ nêu ởL79–83.",
+        "condition": null,
+        "status": "maintained"
+      },
+      "refs": [
+        [
+          77,
+          83
+        ]
+      ],
+      "target": {
+        "label": "accepted",
+        "disposition": "merits"
+      },
+      "decision": [
+        [
+          435,
+          445
+        ]
+      ],
+      "mapping": "Tuyên trả đúng2.322,9m² từ gia đình ôngC. Cây keo và khoản hoàn10.862.000 đồng là hệ quả tòa quyết định, không tạo yêu cầu phản tố không có trong nguồn trước cutoff."
+    }
+  ],
+  "notes": [
+    "Nhiều chữ mất âm 'a' do OCR: giữ nguồn; Giấy ghi lô1 không có tờ bản đồ, không tự thay bằng tờ00 củaVKS haylô1a củaquyếtđịnh.",
+    "ÔngĐ chết8/1997 theo bàC, các đoạn khác kể việc gia đìnhôngĐcấpgiấy1999/bán2010; không sửa hoặc suy người chết thực hiện giao dịch.",
+    "Lời cho đất1994 của bị đơn khác lời cho mượn1999 của anhK; không biến thành agreed_facts.",
+    "Không thêm yêu cầu nhận keo, bồi thường giá keo chỉ xuất hiện từVKS; giữ khoản tuyên đó ngoài input."
+  ]
+}
