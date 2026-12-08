@@ -1,2 +1,0 @@
-data/raw/*.jsonl filter=lfs diff=lfs merge=lfs -text
-data/processed/*.jsonl filter=lfs diff=lfs merge=lfs -text
