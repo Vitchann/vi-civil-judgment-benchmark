@@ -1,6 +1,6 @@
 # AGENTS.md — Nghiên cứu LLM cho bản án đất đai Việt Nam
 
-Phiên bản hướng dẫn: 1.0 — 08/12/2026. Đặt file này ở thư mục gốc dự án.
+Phiên bản hướng dẫn: 1.1 — 08/12/2026. Đặt file này ở thư mục gốc dự án.
 
 ## 1. Mục tiêu và cách làm việc
 
@@ -10,9 +10,18 @@ Dự án khảo sát LLM tổ chức thông tin từ bản án và dự đoán k
 - RQ2: Với cùng thông tin, cách biểu diễn ảnh hưởng thế nào đến dự đoán và chất lượng giải thích?
 - RQ3: Sửa từng loại lỗi đầu vào làm dự đoán và giải thích thay đổi thế nào?
 
-Đọc README.md, cấu trúc nguồn và kết quả hiện có trước khi thực hiện nhiệm vụ. Yêu cầu mới nhất của người dùng quyết định phạm vi công việc. Không tự đổi đề tài, thêm nhãn hoặc mở rộng quy trình khi chưa cần cho nhiệm vụ.
+Đọc README.md, rule.md, cấu trúc nguồn và kết quả hiện có trước khi thực hiện nhiệm vụ. README mô tả thiết kế nghiên cứu; rule.md quy định chia trường và gán nhãn; file này quy định agent thực thi. Nếu phát hiện khác biệt có ảnh hưởng đến dữ liệu, báo rõ điểm khác biệt trước khi xử lý phần phụ thuộc; không tự trộn các quy ước. Yêu cầu mới nhất của người dùng quyết định phạm vi công việc. Không tự đổi đề tài, thêm nhãn hoặc mở rộng quy trình khi chưa cần cho nhiệm vụ.
 
 Giao tiếp, chú thích và báo cáo bằng tiếng Việt. Tên trường và mã dùng tiếng Anh nhất quán. Giải thích kết quả bằng ví dụ trích từ nguồn; không chỉ liệt kê tên file.
+
+### Trạng thái và đường dẫn hiện tại
+
+Theo nhóm cung cấp, có 1.000 ứng viên trong `dataset/dataset.jsonl` và 1.000 Markdown trong `dataset/markdown/`. Đây là số báo cáo, chưa phải kiểm kê độc lập hoặc số mẫu sạch. Kiểm tra thực tế khi được giao kiểm kê; không lấy số 1.153 lịch sử làm trạng thái hiện tại.
+
+- Thư mục notebook hiện tại là `notebook/`, không phải `notebooks/`.
+- Nguồn hiện có được giữ nguyên tại vị trí hiện tại; không tự di chuyển vào `dataset/raw/`.
+- Tài liệu hướng dẫn gốc: `README.md`, `AGENTS.md`, `rule.md`. Dùng tên `AGENTS.md` đúng chữ hoa/thường; nếu cần đổi tên trên Windows, dùng tên trung gian và kiểm tra Git nhận thay đổi.
+- Các sơ đồ trong `assets/` là kế hoạch. Không báo thực nghiệm đã hoàn thành từ nội dung sơ đồ hoặc README.
 
 ## 2. Giới hạn hành động
 
@@ -76,13 +85,15 @@ Thiết lập chính lấy thông tin đương sự/chứng cứ được mô t�
 - Trong thực nghiệm trích xuất, model chỉ được xem phần nguồn đã được cho phép. Một lượt agent đã đọc toàn văn không được mô tả là thử nghiệm trích xuất mù đáp án.
 - Ý kiến VKS lưu riêng. Nhánh có VKS chỉ thực hiện khi được yêu cầu và phải công bố cutoff khác.
 
+Nếu một file không có phần VKS, kiểm tra cutoff theo nội dung trước nghị án, không tự suy ra rằng không có rủi ro lộ đáp án.
+
 Thiếu quyết định trong input là có chủ đích, không tự động là thiếu thông tin để dự đoán. Thiếu trong bản tóm tắt không đồng nghĩa không tồn tại trong hồ sơ.
 
 ## 7. Hai lớp lưu trữ
 
 ### Lớp tài liệu
 
-Lưu document_id, metadata, participants, source_segments, prosecutor_opinion, court_reasoning, court_decision và review. Toàn văn chỉ lưu một nơi khi có thể, các mẫu dẫn về mã tài liệu.
+Lưu document_id, case_id khi đã xác định nhóm tranh chấp, metadata, participants, source_segments, prosecutor_opinion, court_reasoning, court_decision và review. document_id là mã tài liệu, case_id là mã nhóm tranh chấp. Nếu chưa xác định nhóm vụ thì ghi rõ chưa xác nhận; không coi mỗi tài liệu mặc nhiên là một vụ độc lập. Mã đoạn phải đi kèm document_id khi đối chiếu liên tài liệu. Toàn văn chỉ lưu một nơi khi có thể, các mẫu dẫn về mã tài liệu.
 
 ### Lớp mẫu
 
@@ -172,7 +183,7 @@ Nhãn đối với giải quyết nội dung:
 | partially_accepted | Chấp nhận một phần đúng yêu cầu được hỏi |
 | not_accepted | Không chấp nhận đúng yêu cầu được hỏi |
 
-Rút yêu cầu, đình chỉ, không xem xét hoặc chưa xác định lưu disposition riêng; outcome_label để null nếu ngoài bộ nhãn nội dung. Không coi đình chỉ là bác. insufficient_information là trạng thái từ chối dự đoán nếu giao thức cho phép, không phải nhãn quyết định thật.
+Trong file nhãn, dùng target.label cho nhãn nội dung và target.disposition cho trạng thái xử lý. Rút yêu cầu, đình chỉ, không xem xét hoặc chưa xác định lưu target.disposition riêng; target.label để null nếu ngoài bộ nhãn nội dung. Không coi đình chỉ là bác. insufficient_information là trạng thái từ chối dự đoán nếu giao thức cho phép, không phải nhãn quyết định thật.
 
 Gán nhãn từ phần quyết định tương ứng, kèm request_quote, decision_quote và source_refs. Nhận định chỉ hỗ trợ hiểu phạm vi. Nếu quyết định mơ hồ, mâu thuẫn hoặc không ghép được thì để nhãn null, không ép ra một nhãn.
 
@@ -211,6 +222,9 @@ Mọi kết quả do agent chuẩn bị mặc định:
 ## 12. Pilot và giao thức thực nghiệm
 
 ### Chuẩn bị pilot
+
+- Khi bắt đầu từ đầu, dùng 3 bản đất đai sơ thẩm để hai người chia trường độc lập và ghi bất đồng trước thảo luận; sau đó mở rộng 20–30 bản theo hướng dẫn đã cập nhật. Không yêu cầu đủ nhãn hoặc kết quả đẹp ở pilot.
+- Agent có thể chuẩn bị nháp và báo lỗi. Việc người dùng cho phép agent xử lý không đồng nghĩa đã có người kiểm tra nguồn hoặc gán nhãn độc lập.
 
 - Khi được yêu cầu xử lý 20 bản, dùng danh sách đã chốt nếu có; không chọn lại âm thầm.
 - Chưa có danh sách thì chọn đa dạng độ dài, loại tranh chấp và số yêu cầu từ phần phát triển, lưu lý do chọn.
@@ -259,17 +273,18 @@ Zero-shot không có ví dụ minh họa; few-shot dùng ví dụ train; fine-tu
 
 ## 14. Tổ chức file và code
 
-Tôn trọng thư mục hiện có. Nếu chưa có quy ước, đề xuất:
+Tôn trọng thư mục hiện có. Các vị trí dưới đây là quy ước đầu ra dự kiến; chỉ tạo khi cần, không di chuyển nguồn để làm giống sơ đồ:
 
 | Vị trí | Nội dung |
 |---|---|
-| dataset/raw/ | Nguồn nguyên gốc |
+| dataset/dataset.jsonl, dataset/markdown/ | Nguồn hiện có; giữ nguyên |
+| dataset/raw/ | Các đợt tải mới, nếu có |
 | dataset/interim/ | Phân đoạn, sửa OCR có log và nháp |
 | dataset/annotations/ | Rà soát độc lập, phân xử và rubric |
-| dataset/pilot_20/<run_id>/ | Sản phẩm pilot có phiên bản |
+| dataset/pilot/<run_id>/ | Sản phẩm pilot có phiên bản |
 | dataset/processed/ | Các bản được xác nhận theo quy trình |
 | dataset/splits/ | Danh sách mã nhóm và chia tập |
-| notebooks/ | Notebook kiểm kê, xử lý và đánh giá |
+| notebook/ | Notebook kiểm kê, xử lý và đánh giá |
 | prompts/ | Prompt có phiên bản |
 | reports/ | Báo cáo và kiểm kê |
 | runs/ | Cấu hình và đầu ra thực nghiệm |

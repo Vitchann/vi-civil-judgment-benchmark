@@ -1,50 +1,57 @@
 # LLM cho bản án tranh chấp đất đai Việt Nam
 
-## Trạng thái sau khi đặt lại dự án — 08/12/2026
+**Phiên bản tài liệu:** 3.0 — 08/12/2026.  
+**Trạng thái:** chuẩn bị pilot; các thực nghiệm bên dưới là kế hoạch, chưa phải kết quả đã thực hiện.
 
-Giữ lại **1.000 bản ghi** trong `dataset/dataset.jsonl` và **1.000 Markdown** trong `dataset/markdown/`.
-Đã khôi phục notebook tải dữ liệu và nội dung đề xuất nghiên cứu. Code, pilot và báo cáo thực nghiệm cũ tiếp tục được để ngoài cấu trúc hiện tại.
+## Bắt đầu từ đâu?
+
+1. Đọc README này để hiểu mục tiêu, câu hỏi và thiết kế nghiên cứu.
+2. Đọc [rule.md](rule.md) để áp dụng quy tắc chia trường và ghép nhãn.
+3. Codex/agent đọc thêm [AGENTS.md](AGENTS.md) trước khi sửa code hoặc dữ liệu.
+4. Chọn 3 bản án đất đai sơ thẩm từ phần phát triển để hai người xử lý độc lập, so sánh và thống nhất hướng dẫn; sau đó mở rộng pilot 20–30 bản.
+5. Giữ kết quả pilot ở trạng thái nháp cho đến khi được rà soát thực tế. Các bản dùng chỉnh hướng dẫn/prompt không thuộc test cuối.
+
+### Trạng thái dữ liệu và cấu trúc hiện tại
+
+Theo thông tin nhóm cung cấp, workspace hiện có **1.000 bản ghi ứng viên** trong `dataset/dataset.jsonl` và **1.000 file Markdown** trong `dataset/markdown/`. Các con số này chưa được kiểm kê lại khi biên soạn tài liệu. Chưa xác nhận số vụ độc lập, số bản đúng phạm vi hoặc số yêu cầu có nhãn được kiểm tra.
 
 ```text
-LandLegalBench/
+NCKH/
   README.md
-  assets/                       3 sơ đồ kế hoạch trong README
+  AGENTS.md
+  rule.md
+  assets/
+    01_khung_nghien_cuu.png
+    02_dieu_kien_thuc_nghiem.png
+    03_anh_huong_loi_dau_vao.png
   dataset/
     dataset.jsonl
-    markdown/                   1.000 bản án
+    markdown/
   notebook/
-    01_download_dataset.ipynb    mã thu thập ứng viên từ Hugging Face
+    01_download_dataset.ipynb
 ```
+
+Cây trên mô tả cấu trúc được cung cấp; không khẳng định đã kiểm tra nội dung từng file. Nếu có `examples.md`, dùng làm ví dụ phụ trợ và kiểm tra sự phù hợp với phiên bản `rule.md` hiện hành.
+
+`dataset/dataset.jsonl` và Markdown hiện có là **nguồn được giữ nguyên**, chứa cả phần nhận định và quyết định. Không gửi toàn văn các file này vào model trong thực nghiệm dự đoán chính. Các đầu ra mới phải được lưu riêng, không ghi đè nguồn.
 
 ### Notebook tải dữ liệu
 
-Mở `notebook/01_download_dataset.ipynb` trong VS Code và kiểm tra ô cấu hình trước khi chạy.
-Notebook ghi dữ liệu tải mới vào `dataset/raw/tmquan/`, cache vào `dataset/cache/`, bản đọc vào `dataset/reading/`.
-`dataset/dataset.jsonl` và `dataset/markdown/` đang có được giữ riêng khỏi các đầu ra tải mới này.
+Mở `notebook/01_download_dataset.ipynb` trong VS Code, kiểm tra đường dẫn và ô cấu hình trước khi chạy. Theo cấu hình được mô tả, notebook tải mới vào `dataset/raw/tmquan/`, dùng `dataset/cache/` và xuất bản đọc vào `dataset/reading/`. Kiểm tra code thực tế trước khi dựa vào các đường dẫn này.
 
-Notebook khôi phục code từ lịch sử VS Code, giữ cấu hình lịch sử `TARGET=3000`, `MAX_SCAN=1500000`; số này là mục tiêu thu thập ứng viên, không phải số bản hiện có trong gói.
-Các đầu ra chạy cũ trong notebook được bỏ. Chưa chạy cài thư viện, tải dữ liệu hay thực nghiệm trong lượt khôi phục.
-
-Toàn văn hiện có chứa cả nhận định và quyết định của tòa. Chưa phải đầu vào dự đoán đã chống lộ đáp án hoặc bộ nhãn chuẩn.
-Nhật ký làm sạch, manifest và bảng chỉ mục cũ đã bị xóa trong lượt đặt lại; lượt này chỉ khôi phục notebook tải và README.
-
-### Nguồn khôi phục
-
-- Code tải: bản lưu VS Code của `NCKH/notebook/01_download_dataset.ipynb`; đã chỉnh cách tìm thư mục gốc để chạy từ vị trí notebook hiện tại.
-- Đề xuất nghiên cứu bên dưới: nội dung README dự án được ghi đầy đủ trong lịch sử công cụ; phần hướng dẫn trên đã được cập nhật theo thư mục hiện có. Đây là khôi phục nội dung và cập nhật đường dẫn, chưa xác nhận giống từng byte với README ngay trước khi xóa.
-- Các mục lộ trình và tổ chức thư mục dự kiến bên dưới là kế hoạch nghiên cứu. Số 1.153 là tiến độ nguồn lịch sử, không phải số bản hiện còn trong gói.
+Cấu hình thu thập lịch sử `TARGET=3000`, `MAX_SCAN=1500000` là giới hạn tìm ứng viên, không phải số văn bản đã xác nhận. Không cần tải lại dữ liệu để bắt đầu pilot từ tập hiện có.
 
 ---
 
 ## Tổ chức thông tin, dự đoán từng yêu cầu và kiểm chứng ảnh hưởng của lỗi đầu vào
 
 **Trạng thái:** đề xuất nghiên cứu; chưa báo cáo kết quả thực nghiệm trong thiết lập này.  
-**Phiên bản:** 2.1 — 01/12/2026.  
+**Phiên bản:** 3.0 — 08/12/2026.  
 **Đối tượng đọc:** thành viên nhóm, giảng viên hướng dẫn và người muốn tái lập nghiên cứu.
 
 > Nghiên cứu khảo sát LLM tổ chức thông tin từ bản án như thế nào, cách biểu diễn đầu vào ảnh hưởng ra sao đến dự đoán kết quả từng yêu cầu, và việc sửa lỗi trích xuất có cải thiện dự đoán cùng phần giải thích hay không.
 
-README hiển thị ba sơ đồ trong `assets/`. Các ảnh được dựng lại ngày 08/12/2026 theo nội dung đề xuất do chưa tìm thấy bản PNG gốc. Đây là sơ đồ kế hoạch, chưa phải kết quả thực nghiệm.
+Ba sơ đồ trong `assets/` mô tả kế hoạch nghiên cứu. Chúng không đại diện cho kết quả thực nghiệm; khi sửa thiết kế cần cập nhật cả sơ đồ tương ứng.
 
 ## 1. Mục tiêu và phạm vi
 
@@ -104,16 +111,34 @@ Chỉ sử dụng tám bài cốt lõi và một tài liệu mô tả shared tas
 
 **Một mẫu = một yêu cầu cụ thể cần dự đoán.** Đơn vị yêu cầu được xác định theo chủ thể, đối tượng và nội dung cần giải quyết; không tách máy móc mỗi câu có từ “yêu cầu” thành một mẫu. Phản tố, yêu cầu độc lập, yêu cầu có điều kiện và thay đổi/rút yêu cầu phải được ghi nhận theo hướng dẫn.
 
-| Nhóm trường tối thiểu | Ý nghĩa | Có gửi cho model dự đoán? |
-|---|---|---|
-| `case_id`, `sample_id` | Quản lý vụ và yêu cầu; chia tập theo nhóm | Không cần đưa vào nội dung suy luận |
-| `input.facts` | Nội dung được phép sử dụng, giữ nguồn lời trình bày và trạng thái tranh chấp | Có |
-| `input.request` | Chủ thể, nội dung và điều kiện của đúng yêu cầu | Có |
-| `target` | Kết quả sơ thẩm đối với yêu cầu | Không |
-| `annotation_evidence` | Đoạn nguồn và vị trí xác nhận yêu cầu, kết quả | Đáp án và đoạn quyết định không gửi vào prompt dự đoán |
-| `review` | Người rà soát, bất đồng, phân xử, phiên bản | Dùng kiểm chứng |
+Hai lớp dữ liệu được giữ riêng: tài liệu nguồn có phân đoạn, và mẫu dự đoán theo từng yêu cầu. Quy tắc chi tiết nằm trong [rule.md](rule.md).
 
-Đây là cấu trúc quản lý dự kiến. Không buộc mọi điều kiện thực nghiệm sử dụng cùng tên trường; đánh giá nội dung và ý nghĩa, không chỉ định dạng JSON.
+| Nhóm | Trường | Vai trò |
+|---|---|---|
+| Định danh | `document_id`, `case_id`, `sample_id` | Tài liệu nguồn, nhóm tranh chấp, yêu cầu; không dùng thay dữ kiện pháp lý |
+| Lời nguyên đơn | `input.plaintiff_statements` | Lời trình bày, lập luận, lịch sử yêu cầu; giữ đúng người nói |
+| Lời bị đơn | `input.defendant_statements` | Lời thừa nhận, phủ nhận và lập luận; giữ giới hạn thừa nhận |
+| Lời người khác | `input.other_statements` | Phát biểu thực sự được mô tả của người liên quan, nhân chứng, cơ quan |
+| Tài liệu/chứng cứ | `input.evidence` | Nội dung được viện dẫn hoặc mô tả; ghi `reported_by` và `availability` |
+| Dữ kiện thống nhất | `input.agreed_facts` | Chỉ những sự kiện các bên liên quan cùng thừa nhận rõ ràng |
+| Yêu cầu cụ thể | `input.request` | `claimant`, `respondents`, `claim_type`, `text`, `condition`, `status`, `source_refs` |
+| Phần lưu riêng | `prosecutor_opinion`, `court_reasoning`, `court_decision` | Giữ nguyên nguồn để kiểm tra, không gửi vào input dự đoán chính |
+| Đáp án riêng | `target.label`, `target.disposition`, `annotation_evidence` | Kết quả đúng yêu cầu, trích yêu cầu và quyết định; ghép bằng `sample_id` |
+| Kiểm chứng | `review` | Người kiểm tra, bất đồng, phân xử, ghi chú và phiên bản |
+
+`document_id` xác định một tài liệu; `case_id` xác định nhóm tranh chấp đã kiểm tra, có thể gồm nhiều tài liệu. Nếu chưa xác định được nhóm vụ, phải ghi trạng thái chưa xác nhận, không coi mỗi tài liệu chắc chắn là một vụ độc lập.
+
+Mỗi mục nội dung giữ `source_refs` trỏ đến đoạn nguồn ổn định. Năm trường đầu trong input là danh sách; `request` là một object. Không bắt buộc chia riêng từng diện tích, ngày hoặc khoản tiền thành thuộc tính nếu chưa có nhu cầu nghiên cứu rõ.
+
+Với `evidence`, `mentioned_only` nghĩa là phần nguồn đầu vào chỉ nhắc tài liệu; `content_described` nghĩa là có mô tả nội dung; `unknown` là chưa xác định. Các trạng thái này không đánh giá tài liệu có hợp pháp hay đủ sức chứng minh. Danh sách tên nhân chứng không phải lời khai xác nhận.
+
+`agreed_facts` có thể là `[]`. Không suy ra sự thống nhất từ im lặng, việc không ghi phản đối hoặc nhận định của tòa.
+
+**Phạm vi đầu vào chính:** thông tin và yêu cầu có trước phát biểu VKS, trước nghị án sơ thẩm, được tái dựng từ bản án công bố. Loại ý kiến VKS, nhận định, quyết định và kết quả được kể lại ở bất kỳ vị trí nào. Với tài liệu không có phần VKS, kiểm tra ranh giới nội dung trước nghị án; không mặc định cắt theo một tiêu đề là đủ. Nếu thay đổi yêu cầu sau cutoff, phải rà soát sự tương ứng với đáp án.
+
+Sáu trường là quy ước bộ tham chiếu và điều kiện E1. E2 vẫn được tự tổ chức trường và được đánh giá theo nội dung, nguồn, phạm vi yêu cầu; không bị tính sai chỉ vì khác tên trường. Trong P0/P1/P2, giữ cùng yêu cầu tham chiếu để so sánh cách biểu diễn.
+
+`claim_samples_draft.jsonl` chỉ giữ input và thông tin quản lý; `labels_draft.jsonl` giữ đáp án riêng. Payload dự đoán được tạo bằng danh sách trường cho phép, không gửi toàn bộ record rồi yêu cầu model bỏ qua đáp án.
 
 ### Nhãn và từ chối dự đoán
 
@@ -284,25 +309,27 @@ Kết quả không cải thiện vẫn có thể có giá trị nếu thiết k�
 
 ### Trạng thái dữ liệu hiện tại
 
-Theo thông tin nhóm đã báo cáo, có **1.153 văn bản ứng viên từ nhóm 3.000 bản ghi**, kèm Markdown và JSONL. Đây là thông tin tiến độ, chưa phải kết quả kiểm kê lại trong README này. Chưa xác nhận tất cả đều đúng phạm vi, là vụ độc lập, đủ thông tin hoặc có nhãn chuẩn.
+Theo trạng thái hiện tại nhóm cung cấp, có **1.000 bản ghi ứng viên và 1.000 Markdown**. Số 1.153 thuộc đợt sàng lọc trước, không dùng làm số lượng hiện tại. Chưa kiểm kê lại nguồn hoặc xác nhận tất cả đều đúng phạm vi, là vụ độc lập, đủ thông tin và có nhãn chuẩn.
 
 Không gọi số ứng viên là số mẫu sạch. Cần cập nhật riêng: số văn bản hợp lệ, số vụ độc lập, số yêu cầu được xác nhận, phân bố nhãn và số trường hợp chưa xử lý.
 
-### Tổ chức dự án dự kiến
+### Tổ chức đầu ra dự kiến
 
 | Vị trí | Mục đích |
 |---|---|
-| `dataset/raw/` | Bản ghi gốc và thông tin nguồn; giữ nguyên |
+| `dataset/dataset.jsonl`, `dataset/markdown/` | Nguồn hiện có; giữ nguyên |
+| `dataset/raw/` | Đợt thu thập mới và thông tin nguồn, nếu triển khai |
 | `dataset/interim/` | Phân đoạn, sửa OCR có log và đầu ra trích xuất chưa xác nhận |
 | `dataset/annotations/` | Bản rà soát độc lập, phân xử và rubric |
+| `dataset/pilot/<run_id>/` | Nguồn đã phân đoạn, mẫu nháp, đáp án riêng, bảng rà soát và báo cáo pilot |
 | `dataset/processed/` | Dữ liệu được xác nhận, đầu vào dự đoán và target lưu tách |
 | `dataset/splits/` | Danh sách nhóm vụ train/validation/test |
-| `notebooks/` | Kiểm kê, chuẩn bị và kiểm tra kết quả |
+| `notebook/` | Kiểm kê, chuẩn bị và kiểm tra kết quả |
 | `prompts/` | Prompt có phiên bản cho từng tác vụ |
 | `runs/` | Cấu hình và đầu ra từng lượt chạy |
 | `reports/` | Bảng kết quả, ví dụ lỗi và phân tích |
 
-Bảng trên là đề xuất tổ chức, không khẳng định đã tạo hoặc di chuyển các thư mục trong máy nhóm.
+Chỉ tạo các thư mục đầu ra khi thực hiện tác vụ tương ứng; không cần tạo cả cấu trúc ngay. Không di chuyển nguồn hiện có để khớp bảng. Hướng dẫn cho agent nằm trong `AGENTS.md`, quy tắc nội dung trong `rule.md`; khi sửa phải kiểm tra ba tài liệu nhất quán.
 
 ## 16. Giới hạn và nguyên tắc công bố
 
@@ -318,6 +345,8 @@ Bảng trên là đề xuất tổ chức, không khẳng định đã tạo ho�
 > Nhóm dự kiến nghiên cứu quy trình LLM tổ chức dữ kiện và dự đoán kết quả từng yêu cầu trong tranh chấp đất đai Việt Nam. Các nghiên cứu trước đã có trích xuất, dự đoán và truy hồi căn cứ; nhóm tập trung vào việc so sánh cách biểu diễn đầu vào và đo ảnh hưởng của các lỗi như nhầm nguồn lời khai, bỏ sót thông tin hoặc mất điều kiện yêu cầu. Nhóm sẽ xây bộ tham chiếu có đối chiếu nguồn, giữ riêng dữ liệu kiểm thử và đánh giá cả nhãn lẫn căn cứ giải thích. Đóng góp dự kiến là dữ liệu có thể kiểm chứng và bằng chứng về phần nào của quá trình chuẩn bị đầu vào cần được cải thiện.
 
 ## References
+
+Danh mục kế thừa từ bản thảo đã thống nhất; lượt cập nhật README này không bổ sung nguồn hoặc kiểm chứng lại thông tin thư mục. Trước khi nộp bài, nhóm cần đối chiếu từng nguồn với bản gốc.
 
 [1] N. Guha et al., “LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models,” arXiv:2308.11462, 2023. <https://arxiv.org/abs/2308.11462>
 
