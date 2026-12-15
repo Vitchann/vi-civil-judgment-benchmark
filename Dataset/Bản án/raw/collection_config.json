@@ -1,0 +1,32 @@
+{
+  "dataset_id": "tmquan/cbba-toaan-gov-vn",
+  "source_revision": "8ace3afc9c974afd51e12dccbefd4b3ba54ce1ec",
+  "subset": "documents",
+  "split": "train",
+  "filter_version": "land_candidates_v1",
+  "land_terms": [
+    "tranh chap quyen su dung dat",
+    "tranh chap dat",
+    "doi lai dat",
+    "doi quyen su dung dat",
+    "ranh gioi",
+    "lan chiem",
+    "loi di",
+    "bat dong san lien ke",
+    "chuyen nhuong quyen su dung dat",
+    "tang cho quyen su dung dat",
+    "thua ke quyen su dung dat",
+    "chia di san",
+    "thue quyen su dung dat",
+    "giay chung nhan quyen su dung dat"
+  ],
+  "loan_title_pattern": "(?:v/v|ve viec|ve tranh chap|ve viec tranh chap)\\s*[:：]?\\s*[\\\"“]?\\s*(?:tranh chap\\s+)?(?:hop dong tin dung|hop dong vay|doi no vay)",
+  "allowed_codes": [
+    "DS-ST",
+    "TCDS-ST"
+  ],
+  "created_at": "2026-12-12T13:05:33.376552+00:00",
+  "sampling": "first_matching_records_in_source_order",
+  "target": 3000,
+  "max_scan_per_run": 500000
+}
